@@ -20,7 +20,7 @@ async function bootstrap() {
     .setTitle('Menugram API')
     .setDescription('Menugram backend API documentation')
     .setVersion('1.0')
-    .addBearerAuth() // Authorization: Bearer <token>
+    .addBearerAuth()
     .build();
 
   const document = SwaggerModule.createDocument(app, config);

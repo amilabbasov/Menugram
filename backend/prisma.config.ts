@@ -10,5 +10,6 @@ export default defineConfig({
 
   migrations: {
     path: "prisma/migrations",
+    seed: "ts-node --project tsconfig.json --esm prisma/seed.ts",
   },
 });
