@@ -42,4 +42,12 @@ export class RecipeDto {
   createdAt: Date;
 }
 
+export class IngredientDto {
+  @ApiProperty({ example: 1 })
+  id: number;
+
+  @ApiProperty({ example: 'soğan' })
+  name: string;
+}
+
 

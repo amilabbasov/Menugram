@@ -2,10 +2,10 @@ import { Controller, Get, Param, ParseIntPipe, Query } from '@nestjs/common';
 import { ApiExtraModels, ApiOkResponse, ApiOperation, ApiQuery, ApiTags, getSchemaPath } from '@nestjs/swagger';
 import { RecipesService } from './recipes.service';
 import { Public } from '../../common/decorators/public.decorator';
-import { RecipeDto, IngredientsDto, IngredientItemDto } from './dtos/recipe.dto';
+import { RecipeDto, IngredientsDto, IngredientItemDto, IngredientDto } from './dtos/recipe.dto';
 
 @ApiTags('Recipes')
-@ApiExtraModels(RecipeDto, IngredientsDto, IngredientItemDto)
+@ApiExtraModels(RecipeDto, IngredientsDto, IngredientItemDto, IngredientDto)
 @Controller('recipes')
 export class RecipesController {
   constructor(private readonly recipesService: RecipesService) { }
@@ -53,19 +53,48 @@ export class RecipesController {
   }
 
   @Public()
+  @Get('ingredients')
+  @ApiOperation({ summary: 'Get all available ingredients with IDs' })
+  @ApiOkResponse({
+    description: 'List of all ingredients',
+    schema: {
+      type: 'array',
+      items: { $ref: getSchemaPath(IngredientDto) },
+    },
+  })
+  getAllIngredients() {
+    return this.recipesService.getAllIngredients();
+  }
+
+  @Public()
   @Get('random')
-  @ApiOperation({ summary: 'Get a random recipe (optionally filtered by type)' })
+  @ApiOperation({
+    summary: 'Get a random recipe (optionally filtered by type and ingredients)',
+  })
   @ApiQuery({
     name: 'type',
     required: false,
     description: 'Recipe type: main, salad, soup',
   })
+  @ApiQuery({
+    name: 'ingredientIds',
+    required: false,
+    description: 'Comma-separated ingredient IDs to filter by',
+    type: String,
+  })
   @ApiOkResponse({
     description: 'Random recipe',
     schema: { $ref: getSchemaPath(RecipeDto) },
   })
-  findRandom(@Query('type') type?: string) {
-    return this.recipesService.findRandom(type);
+  findRandom(
+    @Query('type') type?: string,
+    @Query('ingredientIds') ingredientIdsStr?: string,
+  ) {
+    const ingredientIds = ingredientIdsStr
+      ? ingredientIdsStr.split(',').map((id) => parseInt(id.trim(), 10)).filter((id) => !isNaN(id))
+      : undefined;
+
+    return this.recipesService.findRandom(type, ingredientIds);
   }
 
   @Public()
