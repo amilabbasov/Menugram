@@ -1,6 +1,6 @@
 # Menugram
 
-"Bu gün nə bişirək?" sualına cavab verən sadə mobil app. Oflayn işləyir, hesab tələb etmir. Reseptlər app-in içindədir və internet olanda Supabase-dən gündə bir dəfə yenilənir.
+"Bu gün nə bişirək?" sualına cavab verən sadə mobil app. Oflayn işləyir, hesab tələb etmir. Reseptlər app-in içindədir və internet olanda Supabase-dən saatda ən çox bir dəfə yenilənir.
 
 - **Bu gün**: əsas yemək, şorba və salat təklifi
 - **Reseptlər**: axtarış, kateqoriyalar və evdə olan ərzaqlara görə seçim
@@ -32,6 +32,14 @@ Supabase olmadan da app içindəki reseptlərlə işləyir. Qoşmaq üçün:
 
 Reseptlər Supabase panelində redaktə olunur. Yeni resept `published` işarələnəndə app-də görünür, yeniliklər isə app-in növbəti açılışında tətbiq olunur. Mağazaya yeni versiya göndərməzdən əvvəl `npm run pull-catalog` ilə app-in içindəki nüsxəni yenilə.
 
+### Çoxlu resept əlavə etmək
+
+1. Reseptləri `content/<ad>.json` faylına yaz (nümunə: `content/caucasus.json`).
+2. `npm run build-seed -- <ad>` onları yoxlayır: dillər və rəqəmlər uyğundurmu, hər ərzaq istifadə olunurmu, toyuq və lobya üçün təhlükəsizlik qeydi varmı. Problem yoxdursa, `supabase/seeds/<ad>.sql` yaranır.
+3. `npx supabase db push --remote --include-seed` ilə bazaya yüklə.
+
+Bazada artıq olan reseptlər bu yolla dəyişmir, onları Supabase panelində redaktə et.
+
 ## Yoxlamaq
 
 ```sh
@@ -46,6 +54,7 @@ npm test
 - `src/components/`: təkrar istifadə olunan hissələr
 - `src/data/catalog.json`: app-lə gələn reseptlər və ərzaqlar. `id`-ləri dəyişmə, tarixçə onlara bağlıdır
 - `src/catalog.ts`: reseptlərin yüklənməsi və yenilənməsi
-- `supabase/`: baza sxemi və başlanğıc data
+- `content/`: reseptlərin mənbəyi (az, en, ru)
+- `supabase/`: baza sxemi və `content/`-dən yaradılan data
 - `src/recipes.ts`: axtarış, təsadüfi seçim, ərzaq uyğunluğu
 - `src/store.tsx`: telefonda saxlanan məlumat (AsyncStorage)

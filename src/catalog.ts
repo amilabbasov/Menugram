@@ -1,11 +1,11 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 
 import bundled from './data/catalog.json';
-import { dayKey } from './dates';
 import { type Catalog, recipeTypes } from './recipes';
 
 const CATALOG_KEY = 'catalog';
 const CHECKED_KEY = 'catalog-checked';
+const CHECK_INTERVAL = 60 * 60 * 1000;
 
 const url = process.env.EXPO_PUBLIC_SUPABASE_URL;
 const key = process.env.EXPO_PUBLIC_SUPABASE_KEY;
@@ -28,19 +28,20 @@ export async function loadCatalog(): Promise<Catalog> {
 }
 
 /**
- * Downloads the catalog at most once a day. It is used from the next app start,
+ * Downloads the catalog at most once an hour. It is used from the next app start,
  * so the lists never change while someone is reading them.
  */
 export async function refreshCatalog() {
   if (!url || !key) return;
   try {
-    if ((await AsyncStorage.getItem(CHECKED_KEY)) === dayKey()) return;
+    const checked = Number(await AsyncStorage.getItem(CHECKED_KEY));
+    if (Date.now() - checked < CHECK_INTERVAL) return;
     const response = await fetch(`${url}/rest/v1/rpc/catalog`, { headers: { apikey: key } });
     if (!response.ok) throw new Error(`Catalog request failed: ${response.status}`);
     const catalog = await response.json();
     if (!isCatalog(catalog)) throw new Error('Catalog response is incomplete');
     await AsyncStorage.setItem(CATALOG_KEY, JSON.stringify(catalog));
-    await AsyncStorage.setItem(CHECKED_KEY, dayKey());
+    await AsyncStorage.setItem(CHECKED_KEY, String(Date.now()));
   } catch (error) {
     // Offline or server trouble: keep the current catalog and retry on the next start.
     console.log('Catalog not refreshed:', error);

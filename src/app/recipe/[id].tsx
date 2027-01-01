@@ -4,7 +4,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { Button } from '@/components/Button';
 import { dayKey } from '@/dates';
-import { summary, typeLabels } from '@/recipes';
+import { cuisineLabel, summary, typeLabels } from '@/recipes';
 import { useStore } from '@/store';
 import { colors, space, text } from '@/theme';
 
@@ -24,7 +24,7 @@ export default function RecipeScreen() {
           {recipe.title.az}
         </Text>
         <Text style={styles.summary}>
-          {typeLabels[recipe.type]} · {summary(recipe)}
+          {[typeLabels[recipe.type], cuisineLabel(recipe), summary(recipe)].filter(Boolean).join(' · ')}
         </Text>
 
         <Text accessibilityRole="header" style={styles.heading}>

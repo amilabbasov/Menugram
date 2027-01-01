@@ -61,6 +61,7 @@ test('search ignores Azerbaijani letters and case', () => {
   const found = searchRecipes(recipes, 'SORBA');
   expect(found.length).toBeGreaterThan(0);
   expect(found).toEqual(searchRecipes(recipes, 'şorba'));
+  expect(searchRecipes(recipes, 'gürcü').some((r) => r.cuisine === 'georgian')).toBe(true);
   expect(searchRecipes(recipes, '', 'salad').every((r) => r.type === 'salad')).toBe(true);
 });
 

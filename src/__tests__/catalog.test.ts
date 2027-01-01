@@ -22,7 +22,7 @@ beforeEach(async () => {
   jest.spyOn(console, 'log').mockImplementation(() => {});
 });
 
-test('uses the bundled catalog until one is downloaded, then asks once a day', async () => {
+test('uses the bundled catalog until one is downloaded, then asks once an hour', async () => {
   const request = (globalThis.fetch = respond(true, updated));
   expect(await loadCatalog()).toEqual(bundled);
 
@@ -34,6 +34,11 @@ test('uses the bundled catalog until one is downloaded, then asks once a day', a
     headers: { apikey: 'key' },
   });
   expect(await loadCatalog()).toEqual(updated);
+
+  jest.spyOn(Date, 'now').mockReturnValue(Date.now() + 61 * 60 * 1000);
+  await refreshCatalog();
+  expect(request).toHaveBeenCalledTimes(2);
+  jest.restoreAllMocks();
 });
 
 test.each([

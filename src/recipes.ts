@@ -27,6 +27,15 @@ export const typeLabels: Record<RecipeType, string> = {
   salad: 'Salat',
 };
 
+const cuisineLabels: Record<string, string> = {
+  azerbaijani: 'Azərbaycan',
+  georgian: 'Gürcüstan',
+  'north-caucasian': 'Şimali Qafqaz',
+};
+
+/** Undefined for recipes without a cuisine, or with one this version doesn't know. */
+export const cuisineLabel = (recipe: Recipe) => cuisineLabels[recipe.cuisine ?? ''];
+
 export const summary = (recipe: Recipe) =>
   `${recipe.minutes} dəq · ${recipe.servings} nəfərlik`;
 
@@ -42,11 +51,14 @@ export const normalize = (value: string) =>
     .toLowerCase()
     .replace(/[əıöüğşç]/g, (letter) => plainLetters[letter]);
 
+/** Searches titles, types and cuisines, so "şorba" and "gürcü" also work. */
 export function searchRecipes(recipes: Recipe[], query: string, type?: RecipeType) {
   const needle = normalize(query);
-  return recipes.filter(
-    (recipe) => (!type || recipe.type === type) && normalize(recipe.title.az).includes(needle),
-  );
+  return recipes.filter((recipe) => {
+    if (type && recipe.type !== type) return false;
+    const searchable = [recipe.title.az, typeLabels[recipe.type], cuisineLabel(recipe) ?? ''];
+    return searchable.some((value) => normalize(value).includes(needle));
+  });
 }
 
 /** Picks a random recipe, avoiding the given ids unless nothing else is left. */
