@@ -16,7 +16,7 @@
     "android": {
       "package": "com.menugram.app",
       "adaptiveIcon": {
-        "backgroundColor": "#A3213A",
+        "backgroundColor": "#FFDFD4",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
@@ -29,7 +29,11 @@
         {
           "image": "./assets/splash-icon.png",
           "imageWidth": 160,
-          "backgroundColor": "#A3213A"
+          "backgroundColor": "#FFFFFF",
+          "dark": {
+            "image": "./assets/splash-icon-dark.png",
+            "backgroundColor": "#121211"
+          }
         }
       ],
       [
