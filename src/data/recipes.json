@@ -1,0 +1,5208 @@
+[
+ {
+  "id": 1,
+  "title": "Toyuq qovurma",
+  "type": "main",
+  "minutes": 30,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "toyuq filesi",
+    "amount": "500g"
+   },
+   {
+    "name": "soğan",
+    "amount": "2 ədəd"
+   },
+   {
+    "name": "bibər",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "duz",
+    "amount": "zövqə görə"
+   },
+   {
+    "name": "istiot",
+    "amount": "zövqə görə"
+   }
+  ],
+  "steps": [
+   "Toyuq doğranır.",
+   "Soğan qovrulur.",
+   "Üzərinə toyuq əlavə edilir və tam bişənə qədər qovrulur.",
+   "Bibər əlavə edilir və 5 dəqiqə daha bişirilir."
+  ]
+ },
+ {
+  "id": 2,
+  "title": "Noxudlu plov",
+  "type": "main",
+  "minutes": 60,
+  "servings": "4 nəfərlik",
+  "ingredients": [
+   {
+    "name": "düyü",
+    "amount": "2 stəkan"
+   },
+   {
+    "name": "noxud",
+    "amount": "1 stəkan"
+   },
+   {
+    "name": "kərə yağı",
+    "amount": "50g"
+   }
+  ],
+  "steps": [
+   "Noxud isladılır və bişirilir.",
+   "Düyü qaynadılır.",
+   "Qazana yağ qoyulub düyü və noxud qat-qat düzülür. 20 dəqiqə dəmlənir."
+  ]
+ },
+ {
+  "id": 3,
+  "title": "Toyuq əriştə yeməyi",
+  "type": "main",
+  "minutes": 25,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "əriştə",
+    "amount": "300g"
+   },
+   {
+    "name": "toyuq",
+    "amount": "400g"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 ədəd"
+   }
+  ],
+  "steps": [
+   "Toyuq bişirilir və didilir.",
+   "Soğan qovrulur.",
+   "Əriştə əlavə olunur.",
+   "Üzərinə toyuq və bulyon əlavə edilərək yumşalana qədər bişirilir."
+  ]
+ },
+ {
+  "id": 4,
+  "title": "Spagetti Bolognese",
+  "type": "main",
+  "minutes": 35,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "spagetti",
+    "amount": "300g"
+   },
+   {
+    "name": "mal əti qiyməsi",
+    "amount": "300g"
+   },
+   {
+    "name": "pomidor sousu",
+    "amount": "200ml"
+   }
+  ],
+  "steps": [
+   "Qiymə qovrulur.",
+   "Pomidor sousu əlavə olunur və 15 dəqiqə bişirilir.",
+   "Spagetti qaynadılır və sousla qarışdırılır."
+  ]
+ },
+ {
+  "id": 5,
+  "title": "Kartoflu toyuq sobada",
+  "type": "main",
+  "minutes": 60,
+  "servings": "4 nəfərlik",
+  "ingredients": [
+   {
+    "name": "toyuq budları",
+    "amount": "4 ədəd"
+   },
+   {
+    "name": "kartof",
+    "amount": "4 ədəd"
+   },
+   {
+    "name": "sarımsaq",
+    "amount": "3 diş"
+   }
+  ],
+  "steps": [
+   "Toyuq və kartof doğranır.",
+   "Duz, istiot və sarımsaqla qarışdırılır.",
+   "Sobada 45 dəqiqə bişirilir."
+  ]
+ },
+ {
+  "id": 6,
+  "title": "Düyülü küftə",
+  "type": "main",
+  "minutes": 40,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "qiymə",
+    "amount": "400g"
+   },
+   {
+    "name": "düyü",
+    "amount": "0.5 stəkan"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 ədəd"
+   }
+  ],
+  "steps": [
+   "Qiymə, düyü və rəndələnmiş soğan qarışdırılır.",
+   "Top şəklində hazırlanır və suda bişirilir."
+  ]
+ },
+ {
+  "id": 7,
+  "title": "Toyuqla qarabaşaq",
+  "type": "main",
+  "minutes": 25,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "qarabaşaq",
+    "amount": "1 stəkan"
+   },
+   {
+    "name": "toyuq filesi",
+    "amount": "300g"
+   }
+  ],
+  "steps": [
+   "Toyuq qovrulur, üzərinə qarabaşaq və su əlavə edilərək bişirilir."
+  ]
+ },
+ {
+  "id": 8,
+  "title": "Makaron kotletlə",
+  "type": "main",
+  "minutes": 20,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "makaron",
+    "amount": "300g"
+   },
+   {
+    "name": "kotlet",
+    "amount": "4 ədəd"
+   }
+  ],
+  "steps": [
+   "Makaron qaynadılır.",
+   "Kotlet ayrıca qızardılır.",
+   "Birlikdə servis olunur."
+  ]
+ },
+ {
+  "id": 9,
+  "title": "Basdırma",
+  "type": "main",
+  "minutes": 90,
+  "servings": "4 nəfərlik",
+  "ingredients": [
+   {
+    "name": "quzu əti",
+    "amount": "500g"
+   },
+   {
+    "name": "soğan",
+    "amount": "2 ədəd"
+   },
+   {
+    "name": "pomidor",
+    "amount": "2 ədəd"
+   }
+  ],
+  "steps": [
+   "Ət, soğan və pomidor qazana düzülür.",
+   "Aşağı odda 1 saat bişirilir."
+  ]
+ },
+ {
+  "id": 10,
+  "title": "Tərəvəzli toyuq wok",
+  "type": "main",
+  "minutes": 20,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "toyuq filesi",
+    "amount": "300g"
+   },
+   {
+    "name": "yerkökü",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "bibər",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "soya sousu",
+    "amount": "2 x.q."
+   }
+  ],
+  "steps": [
+   "Toyuq qovrulur, tərəvəzlər əlavə olunur.",
+   "Soya sousu ilə 10 dəqiqə bişirilir."
+  ]
+ },
+ {
+  "id": 11,
+  "title": "Ləvəngili toyuq filesi",
+  "type": "main",
+  "minutes": 35,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "toyuq filesi",
+    "amount": "500g"
+   },
+   {
+    "name": "qoz",
+    "amount": "100g"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "narşərab",
+    "amount": "2 x.q."
+   }
+  ],
+  "steps": [
+   "Toyuq filesi doğranır.",
+   "Qoz, soğan və narşərab blenderdən keçirilir.",
+   "Qarışıq toyuğa sürtülür və 20 dəqiqə sobada bişirilir."
+  ]
+ },
+ {
+  "id": 12,
+  "title": "Ətli lobya",
+  "type": "main",
+  "minutes": 50,
+  "servings": "4 nəfərlik",
+  "ingredients": [
+   {
+    "name": "qırmızı lobya",
+    "amount": "1 stəkan"
+   },
+   {
+    "name": "qiymə",
+    "amount": "300g"
+   },
+   {
+    "name": "pomidor pastası",
+    "amount": "1 x.q."
+   }
+  ],
+  "steps": [
+   "Lobya isladılıb bişirilir.",
+   "Qiymə qovrulur, pomidor pastası əlavə edilir.",
+   "Lobya ilə birlikdə 15 dəqiqə qaynadılır."
+  ]
+ },
+ {
+  "id": 13,
+  "title": "Fırında limonlu somon",
+  "type": "main",
+  "minutes": 20,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "somon file",
+    "amount": "2 ədəd"
+   },
+   {
+    "name": "limon",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "kərə yağı",
+    "amount": "20g"
+   }
+  ],
+  "steps": [
+   "Somon duzlanır.",
+   "Üzərinə limon dilimləri qoyulur.",
+   "Kərə yağı əlavə edilərək 15 dəqiqə sobada bişirilir."
+  ]
+ },
+ {
+  "id": 14,
+  "title": "Qovurma düyü ilə",
+  "type": "main",
+  "minutes": 55,
+  "servings": "4 nəfərlik",
+  "ingredients": [
+   {
+    "name": "quzu əti",
+    "amount": "400g"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "düyü",
+    "amount": "1.5 stəkan"
+   }
+  ],
+  "steps": [
+   "Ət qovrulur, soğan əlavə edilir.",
+   "Ayrı qazana düyü qoyulur.",
+   "Ət düyü ilə birlikdə servis edilir."
+  ]
+ },
+ {
+  "id": 15,
+  "title": "Pendirli toyuq rulosu",
+  "type": "main",
+  "minutes": 35,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "toyuq filesi",
+    "amount": "4 ədəd"
+   },
+   {
+    "name": "pendir",
+    "amount": "100g"
+   },
+   {
+    "name": "şüyüd",
+    "amount": "1 dəstə"
+   }
+  ],
+  "steps": [
+   "Toyuq filesi döyülür.",
+   "İçinə pendir və şüyüd qoyularaq bükülür.",
+   "Sobada 25 dəqiqə bişirilir."
+  ]
+ },
+ {
+  "id": 16,
+  "title": "Ətli kərəviz yeməyi",
+  "type": "main",
+  "minutes": 45,
+  "servings": "4 nəfərlik",
+  "ingredients": [
+   {
+    "name": "mal əti",
+    "amount": "400g"
+   },
+   {
+    "name": "kərəviz",
+    "amount": "2 ədəd"
+   },
+   {
+    "name": "yerkökü",
+    "amount": "1 ədəd"
+   }
+  ],
+  "steps": [
+   "Mal əti qovrulur.",
+   "Doğranmış kərəviz və yerkökü əlavə olunur. 30–35 dəqiqə bişirilir."
+  ]
+ },
+ {
+  "id": 17,
+  "title": "Tərəvəzli bulqur pilavı",
+  "type": "main",
+  "minutes": 20,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "bulqur",
+    "amount": "1 stəkan"
+   },
+   {
+    "name": "bibər",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "pomidor",
+    "amount": "1 ədəd"
+   }
+  ],
+  "steps": [
+   "Tərəvəzlər qovrulur.",
+   "Üzərinə bulqur və su əlavə edilərək yumşalana qədər bişirilir."
+  ]
+ },
+ {
+  "id": 18,
+  "title": "Kotlet kartof püresi ilə",
+  "type": "main",
+  "minutes": 40,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "qiymə",
+    "amount": "400g"
+   },
+   {
+    "name": "kartof",
+    "amount": "5 ədəd"
+   },
+   {
+    "name": "kərə yağı",
+    "amount": "30g"
+   }
+  ],
+  "steps": [
+   "Kotlet hazırlanır və qızardılır.",
+   "Kartof qaynadılır və püre halına gətirilir.",
+   "Birlikdə servis edilir."
+  ]
+ },
+ {
+  "id": 19,
+  "title": "Qaymaqda toyuq",
+  "type": "main",
+  "minutes": 25,
+  "servings": "2–3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "toyuq filesi",
+    "amount": "400g"
+   },
+   {
+    "name": "qaymaq",
+    "amount": "200ml"
+   },
+   {
+    "name": "sarımsaq",
+    "amount": "2 diş"
+   }
+  ],
+  "steps": [
+   "Toyuq qovrulur.",
+   "Qaymaq və sarımsaq əlavə edilərək 10 dəqiqə bişirilir."
+  ]
+ },
+ {
+  "id": 20,
+  "title": "Fesəli toyuqla",
+  "type": "main",
+  "minutes": 20,
+  "servings": "2–3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "lavaş",
+    "amount": "3 ədəd"
+   },
+   {
+    "name": "toyuq",
+    "amount": "300g"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 ədəd"
+   }
+  ],
+  "steps": [
+   "Toyuq və soğan qovrulur.",
+   "Lavaşa qoyularaq bükülür.",
+   "Sobada 10 dəqiqə qızardılır."
+  ]
+ },
+ {
+  "id": 21,
+  "title": "Ətli kartof yeməyi",
+  "type": "main",
+  "minutes": 50,
+  "servings": "4 nəfərlik",
+  "ingredients": [
+   {
+    "name": "mal əti",
+    "amount": "400g"
+   },
+   {
+    "name": "kartof",
+    "amount": "5 ədəd"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "tomat pastası",
+    "amount": "1 x.q."
+   }
+  ],
+  "steps": [
+   "Ət qovrulur, soğan əlavə edilir.",
+   "Kartoflar doğranıb əlavə olunur.",
+   "Su və tomat pastası əlavə edilərək 35–40 dəqiqə bişirilir."
+  ]
+ },
+ {
+  "id": 22,
+  "title": "Toyuq ləvəngi (sadə versiya)",
+  "type": "main",
+  "minutes": 60,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "toyuq",
+    "amount": "1 kiçik"
+   },
+   {
+    "name": "qoz",
+    "amount": "80g"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "narşərab",
+    "amount": "1 x.q."
+   }
+  ],
+  "steps": [
+   "Qoz və soğan blenderdən keçirilir, narşərabla qarışdırılır.",
+   "Toyuğun içinə doldurulur və 45 dəqiqə sobada bişirilir."
+  ]
+ },
+ {
+  "id": 23,
+  "title": "Mal əti stroqanof",
+  "type": "main",
+  "minutes": 30,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "mal filesi",
+    "amount": "300g"
+   },
+   {
+    "name": "qaymaq",
+    "amount": "150ml"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "göbələk",
+    "amount": "100g"
+   }
+  ],
+  "steps": [
+   "Ət nazik doğranır, qovrulur.",
+   "Soğan və göbələk əlavə edilir.",
+   "Qaymaq tökülür və 10 dəqiqə bişirilir."
+  ]
+ },
+ {
+  "id": 24,
+  "title": "Tərəvəzli kuskus toyuqla",
+  "type": "main",
+  "minutes": 25,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "kuskus",
+    "amount": "1 stəkan"
+   },
+   {
+    "name": "toyuq filesi",
+    "amount": "300g"
+   },
+   {
+    "name": "bibər",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "yerkökü",
+    "amount": "1 ədəd"
+   }
+  ],
+  "steps": [
+   "Toyuq qovrulur, tərəvəzlər əlavə olunur.",
+   "Kuskus qaynar su ilə dəmlənir və qarışdırılır."
+  ]
+ },
+ {
+  "id": 25,
+  "title": "Qaymaqlı göbələkli makaron",
+  "type": "main",
+  "minutes": 20,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "makaron",
+    "amount": "250g"
+   },
+   {
+    "name": "göbələk",
+    "amount": "150g"
+   },
+   {
+    "name": "qaymaq",
+    "amount": "150ml"
+   }
+  ],
+  "steps": [
+   "Göbələk qovrulur.",
+   "Qaymaq əlavə edilir.",
+   "Makaron qaynadılır və sousla qarışdırılır."
+  ]
+ },
+ {
+  "id": 26,
+  "title": "Fasulye tava (Türk mətbəxi)",
+  "type": "main",
+  "minutes": 35,
+  "servings": "4 nəfərlik",
+  "ingredients": [
+   {
+    "name": "yaşıl lobya",
+    "amount": "400g"
+   },
+   {
+    "name": "pomidor",
+    "amount": "2 ədəd"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 ədəd"
+   }
+  ],
+  "steps": [
+   "Lobya yağda qovrulur.",
+   "Soğan və pomidor əlavə olunur. 30 dəqiqə bişirilir."
+  ]
+ },
+ {
+  "id": 27,
+  "title": "Sobada krem souslu kartof",
+  "type": "main",
+  "minutes": 30,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "kartof",
+    "amount": "4 ədəd"
+   },
+   {
+    "name": "krem",
+    "amount": "200ml"
+   },
+   {
+    "name": "pendir",
+    "amount": "80g"
+   }
+  ],
+  "steps": [
+   "Kartof dilimlənir, krem və pendir əlavə olunub sobada 25 dəqiqə bişirilir."
+  ]
+ },
+ {
+  "id": 28,
+  "title": "Toyuqlu qreçka tavada",
+  "type": "main",
+  "minutes": 25,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "qarabaşaq (qreçka)",
+    "amount": "1 stəkan"
+   },
+   {
+    "name": "toyuq filesi",
+    "amount": "250g"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 ədəd"
+   }
+  ],
+  "steps": [
+   "Toyuq və soğan qovrulur.",
+   "Qreçka əlavə olunub su tökülür və bişirilir."
+  ]
+ },
+ {
+  "id": 29,
+  "title": "Ət qutabı (sadə ev versiyası)",
+  "type": "main",
+  "minutes": 15,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "lavaş",
+    "amount": "2 ədəd"
+   },
+   {
+    "name": "qiymə",
+    "amount": "200g"
+   },
+   {
+    "name": "soğan",
+    "amount": "1/2 ədəd"
+   }
+  ],
+  "steps": [
+   "Qiymə və soğan qovrulur.",
+   "Lavaşa qoyulub qatlanır və tavada qızardılır."
+  ]
+ },
+ {
+  "id": 30,
+  "title": "Toyuq danqalı (sadə versiya)",
+  "type": "main",
+  "minutes": 35,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "toyuq qanadları",
+    "amount": "8 ədəd"
+   },
+   {
+    "name": "soya sousu",
+    "amount": "2 x.q."
+   },
+   {
+    "name": "bal",
+    "amount": "1 x.q."
+   }
+  ],
+  "steps": [
+   "Qanadlar souslara bulandırılır və sobada 30 dəqiqə bişirilir."
+  ]
+ },
+ {
+  "id": 31,
+  "title": "Ətli badımcan dolması",
+  "type": "main",
+  "minutes": 60,
+  "servings": "4 nəfərlik",
+  "ingredients": [
+   {
+    "name": "badımcan",
+    "amount": "4 ədəd"
+   },
+   {
+    "name": "qiymə",
+    "amount": "300g"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "düyü",
+    "amount": "3 x.q."
+   }
+  ],
+  "steps": [
+   "Badımcan içi çıxarılır.",
+   "Qiymə, soğan və düyü qarışdırılır.",
+   "Badımcanlara doldurulur və 40 dəqiqə bişirilir."
+  ]
+ },
+ {
+  "id": 32,
+  "title": "Fırında toyuq budları (marinadlı)",
+  "type": "main",
+  "minutes": 55,
+  "servings": "3–4 nəfərlik",
+  "ingredients": [
+   {
+    "name": "toyuq budları",
+    "amount": "6 ədəd"
+   },
+   {
+    "name": "yoğurt",
+    "amount": "3 x.q."
+   },
+   {
+    "name": "paprika",
+    "amount": "1 ç.q."
+   },
+   {
+    "name": "sarıkök",
+    "amount": "1/2 ç.q."
+   }
+  ],
+  "steps": [
+   "Budlar yoğurt və ədviyyatlarla qarışdırılır. 45 dəqiqə sobada bişirilir."
+  ]
+ },
+ {
+  "id": 33,
+  "title": "Sarımsaqlı göbələkli toyuq",
+  "type": "main",
+  "minutes": 30,
+  "servings": "2–3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "toyuq filesi",
+    "amount": "350g"
+   },
+   {
+    "name": "göbələk",
+    "amount": "200g"
+   },
+   {
+    "name": "sarımsaq",
+    "amount": "3 diş"
+   },
+   {
+    "name": "krem",
+    "amount": "150ml"
+   }
+  ],
+  "steps": [
+   "Toyuq qovrulur.",
+   "Göbələk və sarımsaq əlavə edilir.",
+   "Krem əlavə olunub 10 dəqiqə bişirilir."
+  ]
+ },
+ {
+  "id": 34,
+  "title": "Sosiska ilə makaron gratin",
+  "type": "main",
+  "minutes": 30,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "makaron",
+    "amount": "300g"
+   },
+   {
+    "name": "sosiska",
+    "amount": "4 ədəd"
+   },
+   {
+    "name": "pendir",
+    "amount": "100g"
+   },
+   {
+    "name": "krem",
+    "amount": "100ml"
+   }
+  ],
+  "steps": [
+   "Makaron qaynadılır.",
+   "Sosiska doğranır.",
+   "Hamısı krem və pendirlə qarışdırılıb sobada 15 dəqiqə bişirilir."
+  ]
+ },
+ {
+  "id": 35,
+  "title": "Göbələkli qaymaqlı kotlet",
+  "type": "main",
+  "minutes": 45,
+  "servings": "4 nəfərlik",
+  "ingredients": [
+   {
+    "name": "qiymə",
+    "amount": "400g"
+   },
+   {
+    "name": "göbələk",
+    "amount": "150g"
+   },
+   {
+    "name": "qaymaq",
+    "amount": "150ml"
+   }
+  ],
+  "steps": [
+   "Kotletlər hazırlanır və qızardılır.",
+   "Göbələk qovrulur, qaymaq əlavə edilir və kotletlər sous ilə bişirilir."
+  ]
+ },
+ {
+  "id": 36,
+  "title": "Keto toyuq tava (pendirli)",
+  "type": "main",
+  "minutes": 20,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "toyuq filesi",
+    "amount": "300g"
+   },
+   {
+    "name": "pendir",
+    "amount": "80g"
+   },
+   {
+    "name": "kərə yağı",
+    "amount": "20g"
+   }
+  ],
+  "steps": [
+   "Toyuq qovrulur.",
+   "Üzərinə pendir əlavə edilir.",
+   "Kərə yağı ilə 5 dəqiqə bişirilir."
+  ]
+ },
+ {
+  "id": 37,
+  "title": "Qaymaqlı kartof toyuqla",
+  "type": "main",
+  "minutes": 35,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "kartof",
+    "amount": "4 ədəd"
+   },
+   {
+    "name": "toyuq filesi",
+    "amount": "250g"
+   },
+   {
+    "name": "qaymaq",
+    "amount": "200ml"
+   }
+  ],
+  "steps": [
+   "Toyuq qovrulur.",
+   "Kartof əlavə olunur.",
+   "Qaymaq tökülüb 20–25 dəqiqə bişirilir."
+  ]
+ },
+ {
+  "id": 38,
+  "title": "Əriştəli sulu toyuq yeməyi",
+  "type": "main",
+  "minutes": 40,
+  "servings": "4 nəfərlik",
+  "ingredients": [
+   {
+    "name": "toyuq",
+    "amount": "300g"
+   },
+   {
+    "name": "əriştə",
+    "amount": "1 stəkan"
+   },
+   {
+    "name": "yerkökü",
+    "amount": "1 ədəd"
+   }
+  ],
+  "steps": [
+   "Toyuq suda bişirilir.",
+   "Yerkökü doğranıb əlavə edilir.",
+   "Əriştə tökülür və 10 dəqiqə bişirilir."
+  ]
+ },
+ {
+  "id": 39,
+  "title": "Fırında pendirli brokoli toyuqla",
+  "type": "main",
+  "minutes": 30,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "brokoli",
+    "amount": "200g"
+   },
+   {
+    "name": "toyuq filesi",
+    "amount": "300g"
+   },
+   {
+    "name": "pendir",
+    "amount": "100g"
+   }
+  ],
+  "steps": [
+   "Toyuq qovrulur.",
+   "Brokoli əlavə olunur.",
+   "Pendir səpilərək sobada 15 dəqiqə bişirilir."
+  ]
+ },
+ {
+  "id": 40,
+  "title": "Türk usulu mənəmən (toyqlu versiya)",
+  "type": "main",
+  "minutes": 20,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "yumurta",
+    "amount": "3 ədəd"
+   },
+   {
+    "name": "pomidor",
+    "amount": "2 ədəd"
+   },
+   {
+    "name": "toyuq",
+    "amount": "150g"
+   }
+  ],
+  "steps": [
+   "Toyuq qovrulur.",
+   "Pomidor əlavə edilir.",
+   "Sonda yumurta vurulur və 5 dəqiqə bişirilir."
+  ]
+ },
+ {
+  "id": 41,
+  "title": "Qara lobya ilə toyuq qovurma",
+  "type": "main",
+  "minutes": 25,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "toyuq filesi",
+    "amount": "300g"
+   },
+   {
+    "name": "qara lobya (konserv)",
+    "amount": "1 banka"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 ədəd"
+   }
+  ],
+  "steps": [
+   "Toyuq qovrulur.",
+   "Soğan əlavə edilir.",
+   "Lobya tökülür və 10 dəqiqə birlikdə bişirilir."
+  ]
+ },
+ {
+  "id": 42,
+  "title": "Tərəvəzli toyuq sobada",
+  "type": "main",
+  "minutes": 60,
+  "servings": "4 nəfərlik",
+  "ingredients": [
+   {
+    "name": "toyuq budları",
+    "amount": "4 ədəd"
+   },
+   {
+    "name": "kartof",
+    "amount": "3 ədəd"
+   },
+   {
+    "name": "yerkökü",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "bibər",
+    "amount": "1 ədəd"
+   }
+  ],
+  "steps": [
+   "Bütün tərəvəzlər doğranır.",
+   "Toyuqla birlikdə ədviyyatlanıb sobada 45 dəqiqə bişirilir."
+  ]
+ },
+ {
+  "id": 43,
+  "title": "Ətli vermişel şorbası",
+  "type": "main",
+  "minutes": 40,
+  "servings": "4 nəfərlik",
+  "ingredients": [
+   {
+    "name": "mal əti",
+    "amount": "200g"
+   },
+   {
+    "name": "vermişel",
+    "amount": "1 ovuc"
+   },
+   {
+    "name": "kartof",
+    "amount": "2 ədəd"
+   }
+  ],
+  "steps": [
+   "Ət bişirilir.",
+   "Kartof əlavə olunur.",
+   "Son olaraq vermişel tökülür və yumşalana qədər bişirilir."
+  ]
+ },
+ {
+  "id": 44,
+  "title": "Sarımsaqlı pendirli toyuq döşü",
+  "type": "main",
+  "minutes": 25,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "toyuq filesi",
+    "amount": "2 ədəd"
+   },
+   {
+    "name": "pendir",
+    "amount": "80g"
+   },
+   {
+    "name": "sarımsaq",
+    "amount": "2 diş"
+   }
+  ],
+  "steps": [
+   "Toyuq döyülür.",
+   "Sarımsaq və pendir əlavə edilərək sobada 20 dəqiqə bişirilir."
+  ]
+ },
+ {
+  "id": 45,
+  "title": "Köri souslu toyuq (sadə)",
+  "type": "main",
+  "minutes": 20,
+  "servings": "2–3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "toyuq filesi",
+    "amount": "300g"
+   },
+   {
+    "name": "krem",
+    "amount": "150ml"
+   },
+   {
+    "name": "köri",
+    "amount": "1 ç.q."
+   }
+  ],
+  "steps": [
+   "Toyuq qovrulur.",
+   "Köri və krem əlavə edilir. 10 dəqiqə bişirilir."
+  ]
+ },
+ {
+  "id": 46,
+  "title": "Ətli kartof tushonka",
+  "type": "main",
+  "minutes": 25,
+  "servings": "4 nəfərlik",
+  "ingredients": [
+   {
+    "name": "tushonka (mal əti)",
+    "amount": "1 banka"
+   },
+   {
+    "name": "kartof",
+    "amount": "4 ədəd"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 ədəd"
+   }
+  ],
+  "steps": [
+   "Kartof və soğan qovrulur.",
+   "Üzərinə tushonka əlavə olunub 15 dəqiqə bişirilir."
+  ]
+ },
+ {
+  "id": 47,
+  "title": "Quzu əti ilə düyü plovu (sadə versiya)",
+  "type": "main",
+  "minutes": 70,
+  "servings": "4–5 nəfərlik",
+  "ingredients": [
+   {
+    "name": "quzu əti",
+    "amount": "400g"
+   },
+   {
+    "name": "düyü",
+    "amount": "2 stəkan"
+   },
+   {
+    "name": "kərə yağı",
+    "amount": "40g"
+   }
+  ],
+  "steps": [
+   "Düyü dəmlənir.",
+   "Ət ayrıca bişirilir və yağla qovrulur.",
+   "Birlikdə servis edilir."
+  ]
+ },
+ {
+  "id": 48,
+  "title": "Toyuq dolması (sadələşmiş)",
+  "type": "main",
+  "minutes": 30,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "toyuq filesi",
+    "amount": "300g"
+   },
+   {
+    "name": "düyü",
+    "amount": "4 x.q."
+   },
+   {
+    "name": "soğan",
+    "amount": "1/2 ədəd"
+   }
+  ],
+  "steps": [
+   "Düyü bişirilir və soğanla qovrulur.",
+   "Toyuqla qarışdırılıb 20 dəqiqə bişirilir."
+  ]
+ },
+ {
+  "id": 49,
+  "title": "Tərəvəzli bulud omleti",
+  "type": "main",
+  "minutes": 20,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "yumurta",
+    "amount": "4 ədəd"
+   },
+   {
+    "name": "bibər",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "şüyüd",
+    "amount": "1 ovuc"
+   }
+  ],
+  "steps": [
+   "Yumurtanın ağı çalınır.",
+   "Tərəvəzlər qarışdırılıb sobada 15 dəqiqə bişirilir."
+  ]
+ },
+ {
+  "id": 50,
+  "title": "Kuskuslu tərəvəz qovurma",
+  "type": "main",
+  "minutes": 25,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "kuskus",
+    "amount": "1 stəkan"
+   },
+   {
+    "name": "yerkökü",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "kabak",
+    "amount": "1 ədəd"
+   }
+  ],
+  "steps": [
+   "Tərəvəzlər qovrulur.",
+   "Kuskus dəmlənir və qarışdırılır."
+  ]
+ },
+ {
+  "id": 51,
+  "title": "Qaymaqlı toyuq penne",
+  "type": "main",
+  "minutes": 25,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "penne makaron",
+    "amount": "250g"
+   },
+   {
+    "name": "toyuq filesi",
+    "amount": "300g"
+   },
+   {
+    "name": "qaymaq",
+    "amount": "200ml"
+   }
+  ],
+  "steps": [
+   "Makaron qaynadılır.",
+   "Toyuq qovrulur və qaymaq əlavə olunur.",
+   "Hamısı birləşdirilir."
+  ]
+ },
+ {
+  "id": 52,
+  "title": "Noxudlu toyuq yeməyi",
+  "type": "main",
+  "minutes": 30,
+  "servings": "4 nəfərlik",
+  "ingredients": [
+   {
+    "name": "noxud (konserv)",
+    "amount": "1 banka"
+   },
+   {
+    "name": "toyuq budu",
+    "amount": "3 ədəd"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 ədəd"
+   }
+  ],
+  "steps": [
+   "Toyuq qovrulur.",
+   "Soğan əlavə olunur.",
+   "Noğud tökülüb 10 dəqiqə bişirilir."
+  ]
+ },
+ {
+  "id": 53,
+  "title": "Tərəvəzli yumurta dolması",
+  "type": "main",
+  "minutes": 20,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "yumurta",
+    "amount": "4 ədəd"
+   },
+   {
+    "name": "yerkökü",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "şüyüd",
+    "amount": "1 ovuc"
+   }
+  ],
+  "steps": [
+   "Yumurta bişirilir və içi çıxarılır.",
+   "Tərəvəzlər qarışdırılıb doldurulur."
+  ]
+ },
+ {
+  "id": 54,
+  "title": "Toyuq tandır (sadə ev versiyası)",
+  "type": "main",
+  "minutes": 70,
+  "servings": "3–4 nəfərlik",
+  "ingredients": [
+   {
+    "name": "toyuq budları",
+    "amount": "4 ədəd"
+   },
+   {
+    "name": "sarıkök",
+    "amount": "1 ç.q."
+   },
+   {
+    "name": "sarımsaq",
+    "amount": "3 diş"
+   }
+  ],
+  "steps": [
+   "Toyuq ədviyyatlarla qarışdırılır və sobada 1 saat bişirilir."
+  ]
+ },
+ {
+  "id": 55,
+  "title": "Kələm dolması (sadələşmiş)",
+  "type": "main",
+  "minutes": 55,
+  "servings": "5 nəfərlik",
+  "ingredients": [
+   {
+    "name": "kələm yarpağı",
+    "amount": "10 ədəd"
+   },
+   {
+    "name": "qiymə",
+    "amount": "300g"
+   },
+   {
+    "name": "düyü",
+    "amount": "4 x.q."
+   }
+  ],
+  "steps": [
+   "Qiymə və düyü qarışdırılır.",
+   "Kələmə bükülür və 40 dəqiqə bişirilir."
+  ]
+ },
+ {
+  "id": 56,
+  "title": "Əriştəli toyuq plovu",
+  "type": "main",
+  "minutes": 60,
+  "servings": "4 nəfərlik",
+  "ingredients": [
+   {
+    "name": "düyü",
+    "amount": "2 stəkan"
+   },
+   {
+    "name": "əriştə",
+    "amount": "1/2 stəkan"
+   },
+   {
+    "name": "toyuq",
+    "amount": "300g"
+   }
+  ],
+  "steps": [
+   "Toyuq ayrıca bişirilir.",
+   "Əriştə yağda qovrulur və düyü ilə dəmlənir.",
+   "Toyuqla servis edilir."
+  ]
+ },
+ {
+  "id": 57,
+  "title": "Pendirli kərəviz püresi ilə toyuq",
+  "type": "main",
+  "minutes": 35,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "kərəviz",
+    "amount": "2 ədəd"
+   },
+   {
+    "name": "pendir",
+    "amount": "50g"
+   },
+   {
+    "name": "toyuq filesi",
+    "amount": "250g"
+   }
+  ],
+  "steps": [
+   "Toyuq qovrulur.",
+   "Kərəviz bişirilib püre edilir və pendir əlavə olunur."
+  ]
+ },
+ {
+  "id": 58,
+  "title": "Göbələkli quinoa tava",
+  "type": "main",
+  "minutes": 25,
+  "servings": "2–3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "kinoa",
+    "amount": "1 stəkan"
+   },
+   {
+    "name": "göbələk",
+    "amount": "150g"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 ədəd"
+   }
+  ],
+  "steps": [
+   "Göbələk və soğan qovrulur.",
+   "Quinoa ayrıca bişirilir və qarışdırılır."
+  ]
+ },
+ {
+  "id": 59,
+  "title": "Ətli borş (sürətli versiya)",
+  "type": "main",
+  "minutes": 50,
+  "servings": "4 nəfərlik",
+  "ingredients": [
+   {
+    "name": "mal əti",
+    "amount": "300g"
+   },
+   {
+    "name": "çuğundur",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "kələm",
+    "amount": "1 stəkan doğranmış"
+   },
+   {
+    "name": "yerkökü",
+    "amount": "1 ədəd"
+   }
+  ],
+  "steps": [
+   "Ət bişirilir.",
+   "Tərəvəzlər rəndələnmiş şəkildə əlavə olunur və 20 dəqiqə bişirilir."
+  ]
+ },
+ {
+  "id": 60,
+  "title": "Toyuqlu lazanya (sadələşmiş tavada versiya)",
+  "type": "main",
+  "minutes": 20,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "lavaş",
+    "amount": "3 ədəd"
+   },
+   {
+    "name": "toyuq",
+    "amount": "250g"
+   },
+   {
+    "name": "pendir",
+    "amount": "100g"
+   },
+   {
+    "name": "pomidor sousu",
+    "amount": "150ml"
+   }
+  ],
+  "steps": [
+   "Toyuq qovrulur.",
+   "Lavaş qatları arasında sous və pendirlə birlikdə tavada 10 dəqiqə bişirilir."
+  ]
+ },
+ {
+  "id": 61,
+  "title": "Ətli tərəvəz qovurma (ev üsulu)",
+  "type": "main",
+  "minutes": 45,
+  "servings": "4 nəfərlik",
+  "ingredients": [
+   {
+    "name": "mal əti",
+    "amount": "350g"
+   },
+   {
+    "name": "kartof",
+    "amount": "2 ədəd"
+   },
+   {
+    "name": "badımcan",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "bibər",
+    "amount": "1 ədəd"
+   }
+  ],
+  "steps": [
+   "Ət qovrulur.",
+   "Ardınca kartof, badımcan və bibər əlavə olunaraq 20–25 dəqiqə bişirilir."
+  ]
+ },
+ {
+  "id": 62,
+  "title": "Fesəlili toyuq qovurma",
+  "type": "main",
+  "minutes": 20,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "toyuq filesi",
+    "amount": "300g"
+   },
+   {
+    "name": "lavaş",
+    "amount": "2 ədəd"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 ədəd"
+   }
+  ],
+  "steps": [
+   "Toyuq və soğan qovrulur.",
+   "Lavaş kəsilib əlavə edilir və 5 dəqiqə qovrulur."
+  ]
+ },
+ {
+  "id": 63,
+  "title": "Qatıqlı bulqur yeməyi",
+  "type": "main",
+  "minutes": 25,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "bulqur",
+    "amount": "1 stəkan"
+   },
+   {
+    "name": "qatıq",
+    "amount": "200g"
+   },
+   {
+    "name": "sarımsaq",
+    "amount": "2 diş"
+   }
+  ],
+  "steps": [
+   "Bulqur bişirilir.",
+   "Süzmə qatıq və sarımsaqla qarışdırılıb servis edilir."
+  ]
+ },
+ {
+  "id": 64,
+  "title": "Mal əti ilə düyü sıyığı",
+  "type": "main",
+  "minutes": 35,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "düyü",
+    "amount": "1 stəkan"
+   },
+   {
+    "name": "mal əti",
+    "amount": "200g"
+   },
+   {
+    "name": "kərə yağı",
+    "amount": "20g"
+   }
+  ],
+  "steps": [
+   "Ət qovrulur.",
+   "Düyü az suda bişirilir və yağ əlavə edilir.",
+   "Ət üzərinə qoyularaq servis edilir."
+  ]
+ },
+ {
+  "id": 65,
+  "title": "Kartoflu şorba (toyqlı)",
+  "type": "main",
+  "minutes": 35,
+  "servings": "4 nəfərlik",
+  "ingredients": [
+   {
+    "name": "toyuq",
+    "amount": "200g"
+   },
+   {
+    "name": "kartof",
+    "amount": "2 ədəd"
+   },
+   {
+    "name": "yerkökü",
+    "amount": "1 ədəd"
+   }
+  ],
+  "steps": [
+   "Toyuq suda bişirilir.",
+   "Kartof və yerkökü əlavə edilir. 15 dəqiqə bişirilir."
+  ]
+ },
+ {
+  "id": 66,
+  "title": "Kabab üslublu tavada qiymə",
+  "type": "main",
+  "minutes": 25,
+  "servings": "3–4 nəfərlik",
+  "ingredients": [
+   {
+    "name": "qiymə",
+    "amount": "400g"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "sarıkök",
+    "amount": "1 ç.q."
+   }
+  ],
+  "steps": [
+   "Qiymə ədviyyatlarla qarışdırılır və tavada kabab kimi qızardılır."
+  ]
+ },
+ {
+  "id": 67,
+  "title": "Sobada tərəvəzli toyuq kotleti",
+  "type": "main",
+  "minutes": 30,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "qiymə (toyuq)",
+    "amount": "350g"
+   },
+   {
+    "name": "yerkökü",
+    "amount": "1 ədəd sürtgəcdən keçirilmiş"
+   },
+   {
+    "name": "şüyüd",
+    "amount": "1 ovuc"
+   }
+  ],
+  "steps": [
+   "Hamısı qarışdırılır, kotlet formalaşdırılır və sobada 20 dəqiqə bişirilir."
+  ]
+ },
+ {
+  "id": 68,
+  "title": "Balıq kotleti (sadə)",
+  "type": "main",
+  "minutes": 20,
+  "servings": "2–3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "balıq filesi",
+    "amount": "300g"
+   },
+   {
+    "name": "yumurta",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "soğan",
+    "amount": "1/2 ədəd"
+   }
+  ],
+  "steps": [
+   "Balıq blenderdən keçirilir.",
+   "Digər ərzaqlarla qarışdırılıb yağda qızardılır."
+  ]
+ },
+ {
+  "id": 69,
+  "title": "Fıstıqlı köri toyuq",
+  "type": "main",
+  "minutes": 20,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "toyuq",
+    "amount": "300g"
+   },
+   {
+    "name": "fıstıq pastası",
+    "amount": "1 x.q."
+   },
+   {
+    "name": "köri",
+    "amount": "1 ç.q."
+   }
+  ],
+  "steps": [
+   "Toyuq qovrulur.",
+   "Köri və fıstıq pastası əlavə edilir. 10 dəqiqə bişirilir."
+  ]
+ },
+ {
+  "id": 70,
+  "title": "Ətli kuskus plovu",
+  "type": "main",
+  "minutes": 30,
+  "servings": "3–4 nəfərlik",
+  "ingredients": [
+   {
+    "name": "kuskus",
+    "amount": "1 stəkan"
+   },
+   {
+    "name": "mal əti",
+    "amount": "300g"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 ədəd"
+   }
+  ],
+  "steps": [
+   "Ət qovrulur.",
+   "Kuskus ayrıca dəmlənir və birləşdirilir."
+  ]
+ },
+ {
+  "id": 71,
+  "title": "Toyuqla mərci şorbası",
+  "type": "main",
+  "minutes": 40,
+  "servings": "4 nəfərlik",
+  "ingredients": [
+   {
+    "name": "qırmızı mərci",
+    "amount": "1 stəkan"
+   },
+   {
+    "name": "toyuq filesi",
+    "amount": "200g"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 ədəd"
+   }
+  ],
+  "steps": [
+   "Toyuq bişirilir.",
+   "Mərci və soğan əlavə edilir. 20 dəqiqə bişirilib blenderdən keçirilir."
+  ]
+ },
+ {
+  "id": 72,
+  "title": "Ətli düyü dolması (sadələşmiş)",
+  "type": "main",
+  "minutes": 55,
+  "servings": "3–4 nəfərlik",
+  "ingredients": [
+   {
+    "name": "üzüm yarpağı",
+    "amount": "20 ədəd"
+   },
+   {
+    "name": "qiymə",
+    "amount": "250g"
+   },
+   {
+    "name": "düyü",
+    "amount": "4 x.q."
+   }
+  ],
+  "steps": [
+   "Qiymə və düyü qarışdırılır, yarpaqlara bükülür və 35–40 dəqiqə bişirilir."
+  ]
+ },
+ {
+  "id": 73,
+  "title": "Toyuqla brokoli qovurma",
+  "type": "main",
+  "minutes": 20,
+  "servings": "2–3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "brokoli",
+    "amount": "200g"
+   },
+   {
+    "name": "toyuq filesi",
+    "amount": "300g"
+   },
+   {
+    "name": "kərə yağı",
+    "amount": "20g"
+   }
+  ],
+  "steps": [
+   "Toyuq qovrulur.",
+   "Brokoli əlavə olunur və 10 dəqiqə birlikdə bişirilir."
+  ]
+ },
+ {
+  "id": 74,
+  "title": "Tərəvəzli boranı",
+  "type": "main",
+  "minutes": 30,
+  "servings": "3–4 nəfərlik",
+  "ingredients": [
+   {
+    "name": "badımcan",
+    "amount": "2 ədəd"
+   },
+   {
+    "name": "pomidor",
+    "amount": "2 ədəd"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 ədəd"
+   }
+  ],
+  "steps": [
+   "Bütün tərəvəzlər doğranıb qovrulur və 25 dəqiqə bişirilir."
+  ]
+ },
+ {
+  "id": 75,
+  "title": "Toyuq kotleti düyü ilə",
+  "type": "main",
+  "minutes": 40,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "qiymə (toyuq)",
+    "amount": "350g"
+   },
+   {
+    "name": "düyü",
+    "amount": "1.5 stəkan"
+   },
+   {
+    "name": "yumurta",
+    "amount": "1 ədəd"
+   }
+  ],
+  "steps": [
+   "Kotlet hazırlanıb qızardılır.",
+   "Düyü dəmlənir və birlikdə servis edilir."
+  ]
+ },
+ {
+  "id": 76,
+  "title": "Qaymaqlı ispanaqlı makaron",
+  "type": "main",
+  "minutes": 20,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "makaron",
+    "amount": "250g"
+   },
+   {
+    "name": "ispanaq",
+    "amount": "100g"
+   },
+   {
+    "name": "qaymaq",
+    "amount": "150ml"
+   }
+  ],
+  "steps": [
+   "Makaron qaynadılır.",
+   "Qaymaq və ispanak tavada bişirilir, sonra makaron əlavə olunur."
+  ]
+ },
+ {
+  "id": 77,
+  "title": "Mal əti ilə yaşıl noxud qovurma",
+  "type": "main",
+  "minutes": 35,
+  "servings": "3–4 nəfərlik",
+  "ingredients": [
+   {
+    "name": "mal əti",
+    "amount": "300g"
+   },
+   {
+    "name": "yaşıl noxud",
+    "amount": "1 stəkan"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 ədəd"
+   }
+  ],
+  "steps": [
+   "Ət qovrulur.",
+   "Yaşıl noxud və soğan əlavə edilərək 25 dəqiqə bişirilir."
+  ]
+ },
+ {
+  "id": 78,
+  "title": "Yumurtalı tərəvəz tava",
+  "type": "main",
+  "minutes": 15,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "yumurta",
+    "amount": "3 ədəd"
+   },
+   {
+    "name": "kabak",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "pomidor",
+    "amount": "1 ədəd"
+   }
+  ],
+  "steps": [
+   "Tərəvəzlər qovrulur.",
+   "Üzərinə yumurta əlavə edilərək 5 dəqiqə bişirilir."
+  ]
+ },
+ {
+  "id": 79,
+  "title": "Toyuq ətli lavaş dürməsi",
+  "type": "main",
+  "minutes": 15,
+  "servings": "2–3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "lavaş",
+    "amount": "2 ədəd"
+   },
+   {
+    "name": "toyuq",
+    "amount": "250g"
+   },
+   {
+    "name": "salat yarpağı",
+    "amount": "1 ovuc"
+   }
+  ],
+  "steps": [
+   "Toyuq qovrulur.",
+   "Lavaşa tərəvəzlərlə birlikdə bükülür və yüngülcə tavada qızardılır."
+  ]
+ },
+ {
+  "id": 80,
+  "title": "Qarabaşaq (qreçka) əzələli yemək",
+  "type": "main",
+  "minutes": 30,
+  "servings": "2–3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "qreçka",
+    "amount": "1 stəkan"
+   },
+   {
+    "name": "mal əti",
+    "amount": "250g"
+   },
+   {
+    "name": "kərə yağı",
+    "amount": "20g"
+   }
+  ],
+  "steps": [
+   "Ət qovrulur.",
+   "Qreçka bişirilir və yağla qarışdırılıb birlikdə servis edilir."
+  ]
+ },
+ {
+  "id": 81,
+  "title": "Pomidorlu yumurta (sadə və tez)",
+  "type": "main",
+  "minutes": 10,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "yumurta",
+    "amount": "4 ədəd"
+   },
+   {
+    "name": "pomidor",
+    "amount": "2 ədəd"
+   },
+   {
+    "name": "kərə yağı",
+    "amount": "15g"
+   }
+  ],
+  "steps": [
+   "Pomidor qovrulur.",
+   "Yumurta əlavə olunub 5 dəqiqə bişirilir."
+  ]
+ },
+ {
+  "id": 82,
+  "title": "Toyuq şnitzel (ev versiyası)",
+  "type": "main",
+  "minutes": 20,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "toyuq filesi",
+    "amount": "3 nazik dilim"
+   },
+   {
+    "name": "yumurta",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "un",
+    "amount": "3 x.q."
+   },
+   {
+    "name": "çörək qırıntısı",
+    "amount": "3 x.q."
+   }
+  ],
+  "steps": [
+   "Toyuq döyülür, una, yumurtaya və çörək qırıntılarına batırılır və qızardılır."
+  ]
+ },
+ {
+  "id": 83,
+  "title": "Manqalüstü toyuq tavada",
+  "type": "main",
+  "minutes": 20,
+  "servings": "2–3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "toyuq bud filesi",
+    "amount": "300g"
+   },
+   {
+    "name": "manqal ədviyyatı",
+    "amount": "1 x.q."
+   },
+   {
+    "name": "soğan suyu",
+    "amount": "2 x.q."
+   }
+  ],
+  "steps": [
+   "Toyuq ədviyyat və soğan suyunda qarışdırılıb 15 dəqiqə qızardılır."
+  ]
+ },
+ {
+  "id": 84,
+  "title": "Ətli yarpaq dolması (mini porsiya)",
+  "type": "main",
+  "minutes": 50,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "üzüm yarpağı",
+    "amount": "15 ədəd"
+   },
+   {
+    "name": "qiymə",
+    "amount": "180g"
+   },
+   {
+    "name": "düyü",
+    "amount": "2 x.q."
+   }
+  ],
+  "steps": [
+   "İçlik hazırlanır, yarpaqlara bükülür və 35 dəqiqə bişirilir."
+  ]
+ },
+ {
+  "id": 85,
+  "title": "Balıq qovurma (sadə üsul)",
+  "type": "main",
+  "minutes": 15,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "balıq filesi",
+    "amount": "300g"
+   },
+   {
+    "name": "limon suyu",
+    "amount": "1 x.q."
+   },
+   {
+    "name": "un",
+    "amount": "2 x.q."
+   }
+  ],
+  "steps": [
+   "Balıq duzlanır, una batırılır və yağda qızardılır."
+  ]
+ },
+ {
+  "id": 86,
+  "title": "Spagetti bolonez (tez resept)",
+  "type": "main",
+  "minutes": 25,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "spagetti",
+    "amount": "250g"
+   },
+   {
+    "name": "qiymə",
+    "amount": "250g"
+   },
+   {
+    "name": "pomidor sousu",
+    "amount": "150ml"
+   }
+  ],
+  "steps": [
+   "Qiymə qovrulur, sous əlavə edilir.",
+   "Spagetti ilə qarışdırılır."
+  ]
+ },
+ {
+  "id": 87,
+  "title": "Qiyməli kartof püresi",
+  "type": "main",
+  "minutes": 35,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "kartof",
+    "amount": "4 ədəd"
+   },
+   {
+    "name": "qiymə",
+    "amount": "250g"
+   },
+   {
+    "name": "kərə yağı",
+    "amount": "20g"
+   }
+  ],
+  "steps": [
+   "Kartof püresi hazırlanır.",
+   "Qiymə qovrularaq üzərinə qoyulur."
+  ]
+ },
+ {
+  "id": 88,
+  "title": "Toyuqlu düyü sıyığı",
+  "type": "main",
+  "minutes": 30,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "düyü",
+    "amount": "1 stəkan"
+   },
+   {
+    "name": "toyuq",
+    "amount": "150g"
+   },
+   {
+    "name": "kərə yağı",
+    "amount": "15g"
+   }
+  ],
+  "steps": [
+   "Toyuq bişirilir.",
+   "Düyü az su ilə yumşaldılır və yağa qatılır."
+  ]
+ },
+ {
+  "id": 89,
+  "title": "Kabablı düyü (tava üsulu)",
+  "type": "main",
+  "minutes": 40,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "qiymə",
+    "amount": "250g"
+   },
+   {
+    "name": "düyü",
+    "amount": "1.5 stəkan"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 ədəd"
+   }
+  ],
+  "steps": [
+   "Qiymə kabab kimi qızardılır.",
+   "Düyü ayrıca hazırlanır və birlikdə servis edilir."
+  ]
+ },
+ {
+  "id": 90,
+  "title": "Toyuqlu lavaş pizza",
+  "type": "main",
+  "minutes": 12,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "lavaş",
+    "amount": "1 böyük"
+   },
+   {
+    "name": "toyuq",
+    "amount": "150g"
+   },
+   {
+    "name": "pendir",
+    "amount": "100g"
+   },
+   {
+    "name": "pomidor sousu",
+    "amount": "2 x.q."
+   }
+  ],
+  "steps": [
+   "Lavaşın üzərinə sous, toyuq və pendir qoyulur.",
+   "Sobada 8 dəqiqə bişirilir."
+  ]
+ },
+ {
+  "id": 91,
+  "title": "Kartof ilə toyuq sobada (klassik ev yeməyi)",
+  "type": "main",
+  "minutes": 60,
+  "servings": "4 nəfərlik",
+  "ingredients": [
+   {
+    "name": "kartof",
+    "amount": "4 ədəd"
+   },
+   {
+    "name": "toyuq budları",
+    "amount": "4 ədəd"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 ədəd"
+   }
+  ],
+  "steps": [
+   "Kartof və soğan doğranır.",
+   "Toyuqla birlikdə ədviyyatlanıb sobada 50 dəqiqə bişirilir."
+  ]
+ },
+ {
+  "id": 92,
+  "title": "Toyuqlu qarğıdalı qovurma",
+  "type": "main",
+  "minutes": 20,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "toyuq filesi",
+    "amount": "250g"
+   },
+   {
+    "name": "qarğıdalı konservi",
+    "amount": "1/2 banka"
+   },
+   {
+    "name": "bibər",
+    "amount": "1 ədəd"
+   }
+  ],
+  "steps": [
+   "Toyuq qovrulur.",
+   "Qarğıdalı və bibər əlavə edilir. 10 dəqiqə bişirilir."
+  ]
+ },
+ {
+  "id": 93,
+  "title": "Tərəvəzli noxud plovu",
+  "type": "main",
+  "minutes": 50,
+  "servings": "4 nəfərlik",
+  "ingredients": [
+   {
+    "name": "düyü",
+    "amount": "2 stəkan"
+   },
+   {
+    "name": "noxud",
+    "amount": "1 stəkan"
+   },
+   {
+    "name": "yerkökü",
+    "amount": "1 ədəd"
+   }
+  ],
+  "steps": [
+   "Düyü dəmlənir.",
+   "Noğud və yerkökü qovrulub düyüyə qatılır."
+  ]
+ },
+ {
+  "id": 94,
+  "title": "Pomidor sousunda küftə",
+  "type": "main",
+  "minutes": 30,
+  "servings": "3–4 nəfərlik",
+  "ingredients": [
+   {
+    "name": "qiymə",
+    "amount": "400g"
+   },
+   {
+    "name": "pomidor sousu",
+    "amount": "200ml"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 ədəd"
+   }
+  ],
+  "steps": [
+   "Küftələr hazırlanır və qovrulur.",
+   "Sous əlavə edilərək 15 dəqiqə bişirilir."
+  ]
+ },
+ {
+  "id": 95,
+  "title": "Qaymaqlı balıq file",
+  "type": "main",
+  "minutes": 15,
+  "servings": "2–3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "balıq filesi",
+    "amount": "300g"
+   },
+   {
+    "name": "qaymaq",
+    "amount": "150ml"
+   },
+   {
+    "name": "limon suyu",
+    "amount": "1 x.q."
+   }
+  ],
+  "steps": [
+   "Balıq yüngül qızardılır.",
+   "Qaymaq və limon suyu əlavə edilərək 7 dəqiqə bişirilir."
+  ]
+ },
+ {
+  "id": 96,
+  "title": "Toyuqlu düyü pilavı (mini versiya)",
+  "type": "main",
+  "minutes": 30,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "düyü",
+    "amount": "1 stəkan"
+   },
+   {
+    "name": "toyuq",
+    "amount": "150g"
+   },
+   {
+    "name": "kərə yağı",
+    "amount": "20g"
+   }
+  ],
+  "steps": [
+   "Düyü dəmlənir.",
+   "Toyuq qovrulur.",
+   "Birlikdə servis edilir."
+  ]
+ },
+ {
+  "id": 97,
+  "title": "Makaronlu toyuq salatı (isti yemək kimi)",
+  "type": "main",
+  "minutes": 25,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "makaron",
+    "amount": "200g"
+   },
+   {
+    "name": "toyuq filesi",
+    "amount": "200g"
+   },
+   {
+    "name": "yerkökü",
+    "amount": "1 ədəd"
+   }
+  ],
+  "steps": [
+   "Makaron qaynadılır.",
+   "Toyuq və yerkökü qovrulub qarışdırılır."
+  ]
+ },
+ {
+  "id": 98,
+  "title": "Kartoflu püreli toyuq kotleti",
+  "type": "main",
+  "minutes": 35,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "qiymə (toyuq)",
+    "amount": "300g"
+   },
+   {
+    "name": "kartof",
+    "amount": "4 ədəd"
+   },
+   {
+    "name": "kərə yağı",
+    "amount": "20g"
+   }
+  ],
+  "steps": [
+   "Kotlet qızardılır.",
+   "Kartof püresi hazırlanır.",
+   "Birlikdə servis edilir."
+  ]
+ },
+ {
+  "id": 99,
+  "title": "Toyuq tərəvəz sotəsi",
+  "type": "main",
+  "minutes": 20,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "toyuq",
+    "amount": "250g"
+   },
+   {
+    "name": "bibər",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "kabak",
+    "amount": "1 ədəd"
+   }
+  ],
+  "steps": [
+   "Toyuq və tərəvəzlər birlikdə qovrulur və 12 dəqiqə bişirilir."
+  ]
+ },
+ {
+  "id": 100,
+  "title": "Fıstıqlı krem souslu makaron",
+  "type": "main",
+  "minutes": 15,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "makaron",
+    "amount": "200g"
+   },
+   {
+    "name": "qaymaq",
+    "amount": "150ml"
+   },
+   {
+    "name": "fıstıq pastası",
+    "amount": "1 x.q."
+   }
+  ],
+  "steps": [
+   "Makaron qaynadılır.",
+   "Sous hazırlanır və makaronla birləşdirilir."
+  ]
+ },
+ {
+  "id": 101,
+  "title": "Payız salatı (yerkökü + alma)",
+  "type": "salad",
+  "minutes": 5,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "yerkökü",
+    "amount": "1 böyük"
+   },
+   {
+    "name": "alma",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "zeytun yağı",
+    "amount": "1 x.q."
+   }
+  ],
+  "steps": [
+   "Yerkökü və alma sürtgəcdən keçirilir.",
+   "Zeytun yağı və çimdik duz əlavə olunub qarışdırılır."
+  ]
+ },
+ {
+  "id": 102,
+  "title": "Kələm salatı (klassik)",
+  "type": "salad",
+  "minutes": 7,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "ağ kələm",
+    "amount": "200g"
+   },
+   {
+    "name": "yerkökü",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "sirkə",
+    "amount": "1 ç.q."
+   }
+  ],
+  "steps": [
+   "Kələm və yerkökü nazik doğranır.",
+   "Sirkə, duz və yağ ilə qarışdırılır."
+  ]
+ },
+ {
+  "id": 103,
+  "title": "Xiyar-pomidor salatı",
+  "type": "salad",
+  "minutes": 5,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "pomidor",
+    "amount": "2 ədəd"
+   },
+   {
+    "name": "xiyar",
+    "amount": "2 ədəd"
+   },
+   {
+    "name": "cəfəri",
+    "amount": "1 dəstə"
+   }
+  ],
+  "steps": [
+   "Bütün tərəvəzlər doğranır və duz, yağ ilə qarışdırılır."
+  ]
+ },
+ {
+  "id": 104,
+  "title": "Doritoslu toyuq salatı (restoran üslubu)",
+  "type": "salad",
+  "minutes": 15,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "toyuq filesi",
+    "amount": "150g"
+   },
+   {
+    "name": "qarğıdalı",
+    "amount": "3 x.q."
+   },
+   {
+    "name": "doritos chips",
+    "amount": "1 ovuc"
+   },
+   {
+    "name": "qatıq",
+    "amount": "2 x.q."
+   }
+  ],
+  "steps": [
+   "Toyuq qovrulur və doğranır.",
+   "Bütün məhsullar qatıqla qarışdırılır."
+  ]
+ },
+ {
+  "id": 105,
+  "title": "Avokadolu salat",
+  "type": "salad",
+  "minutes": 5,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "avokado",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "xiyar",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "limon suyu",
+    "amount": "1 ç.q."
+   }
+  ],
+  "steps": [
+   "Avokado və xiyar doğranır.",
+   "Limon suyu və duz əlavə olunur."
+  ]
+ },
+ {
+  "id": 106,
+  "title": "Göbələkli isti salat",
+  "type": "salad",
+  "minutes": 10,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "şampinyon",
+    "amount": "200g"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "kərə yağı",
+    "amount": "10g"
+   }
+  ],
+  "steps": [
+   "Göbələk və soğan yağda qovrulur.",
+   "İsti şəkildə servis edilir."
+  ]
+ },
+ {
+  "id": 107,
+  "title": "Pendirli yaşıl salat",
+  "type": "salad",
+  "minutes": 4,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "yaşıl yarpaqlı qarışıq",
+    "amount": "1 boşqab"
+   },
+   {
+    "name": "ağ pendir",
+    "amount": "50g"
+   },
+   {
+    "name": "zeytun yağı",
+    "amount": "1 x.q."
+   }
+  ],
+  "steps": [
+   "Yarpaqlar doğranır, pendir xırdalanır və yağla qarışdırılır."
+  ]
+ },
+ {
+  "id": 108,
+  "title": "Kartof salatı (yumurtalı)",
+  "type": "salad",
+  "minutes": 20,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "kartof",
+    "amount": "3 ədəd"
+   },
+   {
+    "name": "yumurta",
+    "amount": "2 ədəd"
+   },
+   {
+    "name": "mayonez",
+    "amount": "1 x.q."
+   }
+  ],
+  "steps": [
+   "Kartof və yumurta bişirilir, doğranır və mayonezlə qarışdırılır."
+  ]
+ },
+ {
+  "id": 109,
+  "title": "Qırmızı kələm salatı (fit versiya)",
+  "type": "salad",
+  "minutes": 5,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "qırmızı kələm",
+    "amount": "150g"
+   },
+   {
+    "name": "limon suyu",
+    "amount": "1 x.q."
+   },
+   {
+    "name": "zeytun yağı",
+    "amount": "1 x.q."
+   }
+  ],
+  "steps": [
+   "Kələm doğranır və sousla qarışdırılır."
+  ]
+ },
+ {
+  "id": 110,
+  "title": "Kinoalı tərəvəz salatı",
+  "type": "salad",
+  "minutes": 15,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "kinoa",
+    "amount": "1/2 stəkan"
+   },
+   {
+    "name": "xiyar",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "pomidor",
+    "amount": "1 ədəd"
+   }
+  ],
+  "steps": [
+   "Kinoa bişirilir, tərəvəzlərlə qarışdırılır və duz-yağ əlavə olunur."
+  ]
+ },
+ {
+  "id": 111,
+  "title": "Toyuqlu sezar salatı (sadələşdirilmiş)",
+  "type": "salad",
+  "minutes": 12,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "toyuq filesi",
+    "amount": "150g"
+   },
+   {
+    "name": "marul",
+    "amount": "1 bağlama"
+   },
+   {
+    "name": "ağ pendir",
+    "amount": "30g"
+   }
+  ],
+  "steps": [
+   "Toyuq qovrulur.",
+   "Marul və pendirlə birlikdə qarışdırılır."
+  ]
+ },
+ {
+  "id": 112,
+  "title": "Təzə göyərti salatı",
+  "type": "salad",
+  "minutes": 5,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "cəfəri",
+    "amount": "1 dəstə"
+   },
+   {
+    "name": "şüyüd",
+    "amount": "1/2 dəstə"
+   },
+   {
+    "name": "yaşıl soğan",
+    "amount": "1 dəstə"
+   }
+  ],
+  "steps": [
+   "Bütün göyərtilər xırda doğranır və qarışdırılır."
+  ]
+ },
+ {
+  "id": 113,
+  "title": "Yapon kələm salatı",
+  "type": "salad",
+  "minutes": 5,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "ağ kələm",
+    "amount": "150g"
+   },
+   {
+    "name": "soya sousu",
+    "amount": "1 x.q."
+   },
+   {
+    "name": "susam",
+    "amount": "1 ç.q."
+   }
+  ],
+  "steps": [
+   "Kələm incə doğranır.",
+   "Soya sousu və susamla qarışdırılır."
+  ]
+ },
+ {
+  "id": 114,
+  "title": "Narlı yaşıl salat",
+  "type": "salad",
+  "minutes": 4,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "marul",
+    "amount": "1 bağlama"
+   },
+   {
+    "name": "nar dənələri",
+    "amount": "4 x.q."
+   },
+   {
+    "name": "zeytun yağı",
+    "amount": "1 x.q."
+   }
+  ],
+  "steps": [
+   "Marul doğranır, nar əlavə olunur və yağla qarışdırılır."
+  ]
+ },
+ {
+  "id": 115,
+  "title": "Kartoflu vineqret salatı",
+  "type": "salad",
+  "minutes": 20,
+  "servings": "4 nəfərlik",
+  "ingredients": [
+   {
+    "name": "kartof",
+    "amount": "2 ədəd"
+   },
+   {
+    "name": "çuğundur (bişmiş)",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "turş xiyar",
+    "amount": "2 ədəd"
+   }
+  ],
+  "steps": [
+   "Bütün məhsullar kub şəklində doğranır və qarışdırılır."
+  ]
+ },
+ {
+  "id": 116,
+  "title": "Qara lobya salatı (protein yüksək)",
+  "type": "salad",
+  "minutes": 7,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "qara lobya (bişmiş)",
+    "amount": "1 stəkan"
+   },
+   {
+    "name": "qarğıdalı",
+    "amount": "2 x.q."
+   },
+   {
+    "name": "pomidor",
+    "amount": "1 ədəd"
+   }
+  ],
+  "steps": [
+   "Hamısı doğranıb qarışdırılır.",
+   "Limon suyu əlavə edilir."
+  ]
+ },
+ {
+  "id": 117,
+  "title": "Qızardılmış badımcan salatı",
+  "type": "salad",
+  "minutes": 15,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "badımcan",
+    "amount": "2 ədəd"
+   },
+   {
+    "name": "pomidor",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "sarımsaq",
+    "amount": "1 diş"
+   }
+  ],
+  "steps": [
+   "Badımcan qızardılır.",
+   "Pomidor və sarımsaqla qarışdırılır."
+  ]
+ },
+ {
+  "id": 118,
+  "title": "Mimoza (sadə variant)",
+  "type": "salad",
+  "minutes": 20,
+  "servings": "4 nəfərlik",
+  "ingredients": [
+   {
+    "name": "kartof",
+    "amount": "2 ədəd"
+   },
+   {
+    "name": "yumurta",
+    "amount": "2 ədəd"
+   },
+   {
+    "name": "ağ pendir",
+    "amount": "40g"
+   }
+  ],
+  "steps": [
+   "Məhsullar sürtgəcdən keçirilərək lay-lay düzülür."
+  ]
+ },
+ {
+  "id": 119,
+  "title": "Yerkökü + sarımsaq salatı",
+  "type": "salad",
+  "minutes": 5,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "yerkökü",
+    "amount": "2 ədəd"
+   },
+   {
+    "name": "sarımsaq",
+    "amount": "1 diş"
+   },
+   {
+    "name": "mayonez",
+    "amount": "1 x.q."
+   }
+  ],
+  "steps": [
+   "Yerkökü sürtgəcdən keçirilir.",
+   "Sarımsaq və mayonezlə qarışdırılır."
+  ]
+ },
+ {
+  "id": 120,
+  "title": "Fesleğenli mozzarella salatı (Caprese-style)",
+  "type": "salad",
+  "minutes": 5,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "mozarella",
+    "amount": "100g"
+   },
+   {
+    "name": "pomidor",
+    "amount": "1 böyük"
+   },
+   {
+    "name": "fesleğen",
+    "amount": "bir neçə yarpaq"
+   }
+  ],
+  "steps": [
+   "Pomidor və pendir doğranır.",
+   "Fesleğen əlavə olunur."
+  ]
+ },
+ {
+  "id": 121,
+  "title": "Qırmızı lobya salatı (Meksika üslubu)",
+  "type": "salad",
+  "minutes": 7,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "qırmızı lobya (bişmiş)",
+    "amount": "1 stəkan"
+   },
+   {
+    "name": "qarğıdalı",
+    "amount": "3 x.q."
+   },
+   {
+    "name": "yaşıl bibər",
+    "amount": "1 ədəd"
+   }
+  ],
+  "steps": [
+   "Lobya, qarğıdalı və doğranmış bibər limon suyu ilə qarışdırılır."
+  ]
+ },
+ {
+  "id": 122,
+  "title": "Yoğurtlu xiyar salatı (cacık-stil)",
+  "type": "salad",
+  "minutes": 5,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "xiyar",
+    "amount": "2 ədəd"
+   },
+   {
+    "name": "qatıq",
+    "amount": "4 x.q."
+   },
+   {
+    "name": "sarımsaq",
+    "amount": "1 diş"
+   }
+  ],
+  "steps": [
+   "Xiyar doğranır.",
+   "Qatıq və sarımsaqlə qarışdırılır."
+  ]
+ },
+ {
+  "id": 123,
+  "title": "Krepli toyuq salatı",
+  "type": "salad",
+  "minutes": 15,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "toyuq",
+    "amount": "150g"
+   },
+   {
+    "name": "yumurta",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "qarğıdalı",
+    "amount": "2 x.q."
+   }
+  ],
+  "steps": [
+   "Yumurtadan krep hazırlanır, doğranır.",
+   "Toyuqla qarışdırılır."
+  ]
+ },
+ {
+  "id": 124,
+  "title": "Çuğundur salatı (zeytun yağlı)",
+  "type": "salad",
+  "minutes": 10,
+  "servings": "2–3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "çuğundur (bişmiş)",
+    "amount": "1 böyük"
+   },
+   {
+    "name": "sarımsaq",
+    "amount": "1 diş"
+   },
+   {
+    "name": "zeytun yağı",
+    "amount": "1 x.q."
+   }
+  ],
+  "steps": [
+   "Çuğundur sürtgəcdən keçirilir, sarımsaq və yağ əlavə olunur."
+  ]
+ },
+ {
+  "id": 125,
+  "title": "Kök + qoz salatı",
+  "type": "salad",
+  "minutes": 5,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "yerkökü",
+    "amount": "2 ədəd"
+   },
+   {
+    "name": "qoz ləpəsi",
+    "amount": "2 x.q."
+   },
+   {
+    "name": "mayonez və ya qatıq",
+    "amount": "1 x.q."
+   }
+  ],
+  "steps": [
+   "Kök sürtgəcdən keçirilir, qoz və sous əlavə olunur."
+  ]
+ },
+ {
+  "id": 126,
+  "title": "Paxlalı yaşıl salat",
+  "type": "salad",
+  "minutes": 10,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "yaşıl lobya (bişmiş)",
+    "amount": "1 stəkan"
+   },
+   {
+    "name": "pomidor",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "limon suyu",
+    "amount": "1 x.q."
+   }
+  ],
+  "steps": [
+   "Bütün məhsullar doğranır və qarışdırılır."
+  ]
+ },
+ {
+  "id": 127,
+  "title": "Göyərti + yumurta salatı",
+  "type": "salad",
+  "minutes": 8,
+  "servings": "2–3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "yumurta",
+    "amount": "2 ədəd"
+   },
+   {
+    "name": "şüyüd",
+    "amount": "1 dəstə"
+   },
+   {
+    "name": "cəfəri",
+    "amount": "1 dəstə"
+   }
+  ],
+  "steps": [
+   "Yumurta bişirilir, göyərti ilə birlikdə doğranır."
+  ]
+ },
+ {
+  "id": 128,
+  "title": "Tay kokoslu kələm salatı",
+  "type": "salad",
+  "minutes": 6,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "ağ kələm",
+    "amount": "150g"
+   },
+   {
+    "name": "limon otu və ya limon suyu",
+    "amount": "1 ç.q."
+   },
+   {
+    "name": "kokos yongası",
+    "amount": "1 ç.q."
+   }
+  ],
+  "steps": [
+   "Kələm incə doğranır, kokos və limon ilə qarışdırılır."
+  ]
+ },
+ {
+  "id": 129,
+  "title": "Qarışıq tərəvəz salatı (fit)",
+  "type": "salad",
+  "minutes": 5,
+  "servings": "2–3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "xiyar",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "pomidor",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "kök",
+    "amount": "1 ədəd"
+   }
+  ],
+  "steps": [
+   "Tərəvəzlər doğranır və qarışdırılır."
+  ]
+ },
+ {
+  "id": 130,
+  "title": "Zeytunlu mediterran salatı",
+  "type": "salad",
+  "minutes": 6,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "qara zeytun",
+    "amount": "5-6 ədəd"
+   },
+   {
+    "name": "pomidor",
+    "amount": "2 ədəd"
+   },
+   {
+    "name": "feta pendiri",
+    "amount": "40g"
+   }
+  ],
+  "steps": [
+   "Bütün məhsullar doğranır.",
+   "Üzərinə zeytun yağı tökülür."
+  ]
+ },
+ {
+  "id": 131,
+  "title": "Alma + kök salatı (bal souslu)",
+  "type": "salad",
+  "minutes": 5,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "alma",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "yerkökü",
+    "amount": "1 böyük"
+   },
+   {
+    "name": "bal",
+    "amount": "1 ç.q."
+   }
+  ],
+  "steps": [
+   "Alma və kök sürtgəcdən keçirilir, bal ilə qarışdırılır."
+  ]
+ },
+ {
+  "id": 132,
+  "title": "Çuğundur + qatıq salatı",
+  "type": "salad",
+  "minutes": 8,
+  "servings": "2–3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "çuğundur (bişmiş)",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "qatıq",
+    "amount": "3 x.q."
+   },
+   {
+    "name": "sarımsaq",
+    "amount": "1 diş"
+   }
+  ],
+  "steps": [
+   "Çuğundur sürtgəcdən keçirilir, qatıq və sarımsaqlə qarışdırılır."
+  ]
+ },
+ {
+  "id": 133,
+  "title": "Yaşıl noxudlu salat",
+  "type": "salad",
+  "minutes": 10,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "yaşıl noxud (konserv)",
+    "amount": "5 x.q."
+   },
+   {
+    "name": "kartof (bişmiş)",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "yerkökü (bişmiş)",
+    "amount": "1 ədəd"
+   }
+  ],
+  "steps": [
+   "Hamısı kub doğranıb qarışdırılır."
+  ]
+ },
+ {
+  "id": 134,
+  "title": "Pendirli pomidor salatı",
+  "type": "salad",
+  "minutes": 4,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "pomidor",
+    "amount": "2 ədəd"
+   },
+   {
+    "name": "ağ pendir",
+    "amount": "50g"
+   },
+   {
+    "name": "zeytun yağı",
+    "amount": "1 ç.q."
+   }
+  ],
+  "steps": [
+   "Pomidor doğranır.",
+   "Pendir xırdalanıb üzərinə əlavə edilir."
+  ]
+ },
+ {
+  "id": 135,
+  "title": "Ətlik kələm salatı (proteinli)",
+  "type": "salad",
+  "minutes": 12,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "ağ kələm",
+    "amount": "150g"
+   },
+   {
+    "name": "qiymə (qovrulmuş)",
+    "amount": "120g"
+   },
+   {
+    "name": "limon suyu",
+    "amount": "1 x.q."
+   }
+  ],
+  "steps": [
+   "Kələm doğranır.",
+   "Qovrulmuş qiymə əlavə olunur."
+  ]
+ },
+ {
+  "id": 136,
+  "title": "Kuskuslu tərəvəz salatı",
+  "type": "salad",
+  "minutes": 10,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "kuskus",
+    "amount": "1/2 stəkan"
+   },
+   {
+    "name": "xiyar",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "qarğıdalı",
+    "amount": "2 x.q."
+   }
+  ],
+  "steps": [
+   "Kuskus isti su ilə şişdirilir.",
+   "Tərəvəzlərlə qarışdırılır."
+  ]
+ },
+ {
+  "id": 137,
+  "title": "Lobyalı acılı salat",
+  "type": "salad",
+  "minutes": 7,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "ağ lobya (bişmiş)",
+    "amount": "1 stəkan"
+   },
+   {
+    "name": "acı bibər",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "soğan",
+    "amount": "1/2 ədəd"
+   }
+  ],
+  "steps": [
+   "Soğan və bibər xırda doğranır.",
+   "Lobya ilə qarışdırılır."
+  ]
+ },
+ {
+  "id": 138,
+  "title": "Qaymaqlı göbələk salatı",
+  "type": "salad",
+  "minutes": 10,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "göbələk",
+    "amount": "150g"
+   },
+   {
+    "name": "qaymaq",
+    "amount": "1.5 x.q."
+   },
+   {
+    "name": "kərə yağı",
+    "amount": "10g"
+   }
+  ],
+  "steps": [
+   "Göbələk qovrulur və qaymaqla qarışdırılır."
+  ]
+ },
+ {
+  "id": 139,
+  "title": "Qarğıdalılı kələm salatı",
+  "type": "salad",
+  "minutes": 5,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "ağ kələm",
+    "amount": "200g"
+   },
+   {
+    "name": "qarğıdalı",
+    "amount": "3 x.q."
+   },
+   {
+    "name": "mayonez",
+    "amount": "1 x.q."
+   }
+  ],
+  "steps": [
+   "Kələm incə doğranır, qarğıdalı və mayonezlə qarışdırılır."
+  ]
+ },
+ {
+  "id": 140,
+  "title": "Narıncı vitamin salatı (kök + portağal)",
+  "type": "salad",
+  "minutes": 6,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "portağal",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "yerkökü",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "bal",
+    "amount": "1 ç.q."
+   }
+  ],
+  "steps": [
+   "Portağal doğranır.",
+   "Kök sürtgəcdən keçirilir.",
+   "Bal ilə qarışdırılır."
+  ]
+ },
+ {
+  "id": 141,
+  "title": "Paytaxt salatı (Azərbaycan üslubu)",
+  "type": "salad",
+  "minutes": 25,
+  "servings": "4 nəfərlik",
+  "ingredients": [
+   {
+    "name": "kartof",
+    "amount": "3 ədəd"
+   },
+   {
+    "name": "yerkökü",
+    "amount": "2 ədəd"
+   },
+   {
+    "name": "yumurta",
+    "amount": "3 ədəd"
+   },
+   {
+    "name": "toyuq və ya kolbasa",
+    "amount": "150g"
+   },
+   {
+    "name": "yaşıl noxud",
+    "amount": "4 x.q."
+   },
+   {
+    "name": "turş xiyar",
+    "amount": "2 ədəd"
+   },
+   {
+    "name": "mayonez",
+    "amount": "2 x.q."
+   }
+  ],
+  "steps": [
+   "Bişmiş kartof, yerkökü və yumurta doğranır.",
+   "Bütün məhsullar mayonezlə qarışdırılır."
+  ]
+ },
+ {
+  "id": 142,
+  "title": "Nar salatı",
+  "type": "salad",
+  "minutes": 5,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "nar dənələri",
+    "amount": "1 stəkan"
+   },
+   {
+    "name": "xiyar",
+    "amount": "2 ədəd"
+   },
+   {
+    "name": "cəfəri",
+    "amount": "1 dəstə"
+   },
+   {
+    "name": "zeytun yağı",
+    "amount": "1 x.q."
+   }
+  ],
+  "steps": [
+   "Xiyar və göyərti doğranır.",
+   "Nar əlavə edilir və yağla qarışdırılır."
+  ]
+ },
+ {
+  "id": 143,
+  "title": "Badımcan salatı (qızardılmış)",
+  "type": "salad",
+  "minutes": 15,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "badımcan",
+    "amount": "2 ədəd"
+   },
+   {
+    "name": "pomidor",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "sarımsaq",
+    "amount": "1 diş"
+   }
+  ],
+  "steps": [
+   "Badımcan qızardılır, pomidor və sarımsaqla qarışdırılır."
+  ]
+ },
+ {
+  "id": 144,
+  "title": "Qozlu çuğundur salatı",
+  "type": "salad",
+  "minutes": 10,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "çuğundur (bişmiş)",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "qoz",
+    "amount": "2 x.q."
+   },
+   {
+    "name": "sarımsaq",
+    "amount": "1 diş"
+   }
+  ],
+  "steps": [
+   "Çuğundur sürtgəcdən keçirilir və qoz-sarımsaq ilə qarışdırılır."
+  ]
+ },
+ {
+  "id": 145,
+  "title": "Toyuqlu nar salatı",
+  "type": "salad",
+  "minutes": 20,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "toyuq filesi",
+    "amount": "150g"
+   },
+   {
+    "name": "nar",
+    "amount": "1/2 stəkan"
+   },
+   {
+    "name": "mayonez",
+    "amount": "1 x.q."
+   }
+  ],
+  "steps": [
+   "Toyuq bişirilir və doğranır, nar və mayonezlə qarışdırılır."
+  ]
+ },
+ {
+  "id": 146,
+  "title": "Çoban salatı (Azərbaycan kənd salatı)",
+  "type": "salad",
+  "minutes": 5,
+  "servings": "2–3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "pomidor",
+    "amount": "2 ədəd"
+   },
+   {
+    "name": "xiyar",
+    "amount": "2 ədəd"
+   },
+   {
+    "name": "soğan",
+    "amount": "1/2 ədəd"
+   }
+  ],
+  "steps": [
+   "Bütün tərəvəzlər iri doğranır və qarışdırılır."
+  ]
+ },
+ {
+  "id": 147,
+  "title": "Kükü salatı (göyərti + yumurta)",
+  "type": "salad",
+  "minutes": 12,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "göyərti qarışığı",
+    "amount": "2 dəstə"
+   },
+   {
+    "name": "yumurta",
+    "amount": "2 ədəd"
+   },
+   {
+    "name": "qatıq",
+    "amount": "2 x.q."
+   }
+  ],
+  "steps": [
+   "Yumurta bişirilir və göyərti ilə qarışdırılır."
+  ]
+ },
+ {
+  "id": 148,
+  "title": "Sirkəli kələm turşusu salatı",
+  "type": "salad",
+  "minutes": 8,
+  "servings": "4 nəfərlik",
+  "ingredients": [
+   {
+    "name": "ağ kələm",
+    "amount": "200g"
+   },
+   {
+    "name": "sirkə",
+    "amount": "1 x.q."
+   },
+   {
+    "name": "kök",
+    "amount": "1 ədəd"
+   }
+  ],
+  "steps": [
+   "Kələm və kök doğranır, sirkə ilə qarışdırılır."
+  ]
+ },
+ {
+  "id": 149,
+  "title": "Pomidor + soğan “Şirvan salatı”",
+  "type": "salad",
+  "minutes": 4,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "pomidor",
+    "amount": "2 ədəd"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "sumaq",
+    "amount": "1 ç.q."
+   }
+  ],
+  "steps": [
+   "Pomidor və soğan doğranır, sumaq əlavə edilir."
+  ]
+ },
+ {
+  "id": 150,
+  "title": "Göy kələm + nar salatı",
+  "type": "salad",
+  "minutes": 7,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "qırmızı kələm",
+    "amount": "200g"
+   },
+   {
+    "name": "nar",
+    "amount": "1/2 stəkan"
+   },
+   {
+    "name": "limon suyu",
+    "amount": "1 x.q."
+   }
+  ],
+  "steps": [
+   "Kələm incə doğranır, nar əlavə edilir və limon suyu tökülür."
+  ]
+ },
+ {
+  "id": 151,
+  "title": "Göyərti + paxla salatı (yaz mövsümü)",
+  "type": "salad",
+  "minutes": 15,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "yaşıl paxla",
+    "amount": "1 stəkan"
+   },
+   {
+    "name": "şüyüd",
+    "amount": "1 dəstə"
+   },
+   {
+    "name": "cəfəri",
+    "amount": "1 dəstə"
+   }
+  ],
+  "steps": [
+   "Paxla bişirilir və göyərti ilə qarışdırılır."
+  ]
+ },
+ {
+  "id": 152,
+  "title": "Pomidor + pendir “Qonaq salatı”",
+  "type": "salad",
+  "minutes": 4,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "pomidor",
+    "amount": "2 ədəd"
+   },
+   {
+    "name": "ağ pendir",
+    "amount": "50g"
+   },
+   {
+    "name": "zeytun yağı",
+    "amount": "1 ç.q."
+   }
+  ],
+  "steps": [
+   "Pomidor doğranır, pendir xırdalanır və qarışdırılır."
+  ]
+ },
+ {
+  "id": 153,
+  "title": "Qarabağ salatı (klassik qarışıq göyərti)",
+  "type": "salad",
+  "minutes": 5,
+  "servings": "4 nəfərlik",
+  "ingredients": [
+   {
+    "name": "cəfəri",
+    "amount": "1 dəstə"
+   },
+   {
+    "name": "şüyüd",
+    "amount": "1 dəstə"
+   },
+   {
+    "name": "yaşıl soğan",
+    "amount": "1 dəstə"
+   }
+  ],
+  "steps": [
+   "Göyərtilər xırda doğranıb qarışdırılır."
+  ]
+ },
+ {
+  "id": 154,
+  "title": "Badımcan + pomidor “Qovurma salatı”",
+  "type": "salad",
+  "minutes": 15,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "badımcan",
+    "amount": "2 ədəd"
+   },
+   {
+    "name": "pomidor",
+    "amount": "2 ədəd"
+   },
+   {
+    "name": "kərə yağı",
+    "amount": "10g"
+   }
+  ],
+  "steps": [
+   "Badımcan qızardılır, pomidor qovrulur və birləşdirilir."
+  ]
+ },
+ {
+  "id": 155,
+  "title": "Kələm + kök “Şəki salatı”",
+  "type": "salad",
+  "minutes": 6,
+  "servings": "4 nəfərlik",
+  "ingredients": [
+   {
+    "name": "ağ kələm",
+    "amount": "200g"
+   },
+   {
+    "name": "yerkökü",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "mayonez",
+    "amount": "1 x.q."
+   }
+  ],
+  "steps": [
+   "Kələm incə doğranır, kök sürtgəcdən keçirilir."
+  ]
+ },
+ {
+  "id": 156,
+  "title": "Pomidor + xiyar “Ailə salatı”",
+  "type": "salad",
+  "minutes": 5,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "xiyar",
+    "amount": "2 ədəd"
+   },
+   {
+    "name": "pomidor",
+    "amount": "2 ədəd"
+   },
+   {
+    "name": "limon suyu",
+    "amount": "1 ç.q."
+   }
+  ],
+  "steps": [
+   "Tərəvəzlər doğranır, duz və limon əlavə olunur."
+  ]
+ },
+ {
+  "id": 157,
+  "title": "Kələm + nar + cəfəri festiv salatı",
+  "type": "salad",
+  "minutes": 7,
+  "servings": "4 nəfərlik",
+  "ingredients": [
+   {
+    "name": "ağ kələm",
+    "amount": "200g"
+   },
+   {
+    "name": "nar",
+    "amount": "1/2 stəkan"
+   },
+   {
+    "name": "cəfəri",
+    "amount": "1 dəstə"
+   }
+  ],
+  "steps": [
+   "Bütün məhsullar doğranır və qarışdırılır."
+  ]
+ },
+ {
+  "id": 158,
+  "title": "Qozlu kök salatı (klassik AZ variantı)",
+  "type": "salad",
+  "minutes": 5,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "kök",
+    "amount": "2 ədəd"
+   },
+   {
+    "name": "qoz",
+    "amount": "2 x.q."
+   },
+   {
+    "name": "mayonez və ya qatıq",
+    "amount": "1 x.q."
+   }
+  ],
+  "steps": [
+   "Kök sürtgəcdən keçirilir və qoz ilə qarışdırılır."
+  ]
+ },
+ {
+  "id": 159,
+  "title": "Pomidor + göyərti “Yay salatı”",
+  "type": "salad",
+  "minutes": 4,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "pomidor",
+    "amount": "2 ədəd"
+   },
+   {
+    "name": "cəfəri",
+    "amount": "1/2 dəstə"
+   },
+   {
+    "name": "şüyüd",
+    "amount": "1/2 dəstə"
+   }
+  ],
+  "steps": [
+   "Tərəvəzlər doğranır, zeytun yağı ilə qarışdırılır."
+  ]
+ },
+ {
+  "id": 160,
+  "title": "Düşbərə",
+  "type": "soup",
+  "minutes": 35,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "düşbərə xəmir",
+    "amount": "200g"
+   },
+   {
+    "name": "qiymə",
+    "amount": "100g"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 ədəd"
+   }
+  ],
+  "steps": [
+   "Qiymədən xırda içlik hazırlanır, xəmir kəsilib bükülür.",
+   "Qaynar suda bişirilir."
+  ]
+ },
+ {
+  "id": 161,
+  "title": "Əriştəli şorba",
+  "type": "soup",
+  "minutes": 20,
+  "servings": "4 nəfərlik",
+  "ingredients": [
+   {
+    "name": "əriştə",
+    "amount": "1 stəkan"
+   },
+   {
+    "name": "kartof",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "yerkökü",
+    "amount": "1 ədəd"
+   }
+  ],
+  "steps": [
+   "Tərəvəzlər bişirilir, əriştə əlavə olunur və yumşalana qədər qaynadılır."
+  ]
+ },
+ {
+  "id": 162,
+  "title": "Toyuq şorbası",
+  "type": "soup",
+  "minutes": 30,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "toyuq",
+    "amount": "150g"
+   },
+   {
+    "name": "kartof",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "şehriye",
+    "amount": "2 x.q."
+   }
+  ],
+  "steps": [
+   "Toyuq bişirilir, tərəvəzlər əlavə olunur.",
+   "Sonda əriştə tökülür."
+  ]
+ },
+ {
+  "id": 163,
+  "title": "Mərci şorbası (qırmızı)",
+  "type": "soup",
+  "minutes": 25,
+  "servings": "4 nəfərlik",
+  "ingredients": [
+   {
+    "name": "qırmızı mərci",
+    "amount": "1 stəkan"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "kərə yağı",
+    "amount": "10g"
+   }
+  ],
+  "steps": [
+   "Mərci bişirilir, blenderdən keçirilir və yağla qovrulmuş soğan əlavə olunur."
+  ]
+ },
+ {
+  "id": 164,
+  "title": "Dovğa",
+  "type": "soup",
+  "minutes": 40,
+  "servings": "5 nəfərlik",
+  "ingredients": [
+   {
+    "name": "qatıq",
+    "amount": "1L"
+   },
+   {
+    "name": "düyü",
+    "amount": "2 x.q."
+   },
+   {
+    "name": "ismadöyün, keşniş, şüyüd",
+    "amount": "1 dəstə qarışıq"
+   }
+  ],
+  "steps": [
+   "Qatıq su və yumurta ilə qarışdırılır, göyərti və düyü əlavə edilərək bişirilir."
+  ]
+ },
+ {
+  "id": 165,
+  "title": "Piti şorbası (sadə versiya)",
+  "type": "soup",
+  "minutes": 60,
+  "servings": "1–2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "quzu əti",
+    "amount": "150g"
+   },
+   {
+    "name": "noxud",
+    "amount": "2 x.q."
+   },
+   {
+    "name": "kartof",
+    "amount": "1 ədəd"
+   }
+  ],
+  "steps": [
+   "Ət və noğud bişirilir, sonda kartof əlavə olunur."
+  ]
+ },
+ {
+  "id": 166,
+  "title": "Yarpızlı kartof şorbası",
+  "type": "soup",
+  "minutes": 20,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "kartof",
+    "amount": "2 ədəd"
+   },
+   {
+    "name": "yarpız",
+    "amount": "1 ç.q."
+   },
+   {
+    "name": "kərə yağı",
+    "amount": "10g"
+   }
+  ],
+  "steps": [
+   "Kartof bişirilir, püre edilir və yarpız əlavə olunur."
+  ]
+ },
+ {
+  "id": 167,
+  "title": "Yoğurtlu xiyar şorbası (soyuq)",
+  "type": "soup",
+  "minutes": 5,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "qatıq",
+    "amount": "500ml"
+   },
+   {
+    "name": "xiyar",
+    "amount": "2 ədəd"
+   },
+   {
+    "name": "nanə",
+    "amount": "1 ç.q."
+   }
+  ],
+  "steps": [
+   "Qatıq sulandırılır, doğranmış xiyar və nanə əlavə edilir.",
+   "Soyuq servis olunur."
+  ]
+ },
+ {
+  "id": 168,
+  "title": "Toyuq əriştəli şorba",
+  "type": "soup",
+  "minutes": 25,
+  "servings": "4 nəfərlik",
+  "ingredients": [
+   {
+    "name": "toyuq",
+    "amount": "200g"
+   },
+   {
+    "name": "əriştə",
+    "amount": "1 stəkan"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 ədəd"
+   }
+  ],
+  "steps": [
+   "Toyuq bişirilir, doğranır və əriştə ilə birlikdə qaynadılır."
+  ]
+ },
+ {
+  "id": 169,
+  "title": "Sulu köftə şorbası",
+  "type": "soup",
+  "minutes": 35,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "qiymə",
+    "amount": "150g"
+   },
+   {
+    "name": "düyü",
+    "amount": "1 x.q."
+   },
+   {
+    "name": "kartof",
+    "amount": "1 ədəd"
+   }
+  ],
+  "steps": [
+   "Küftələr hazırlanır və suya atılır, tərəvəzlə birlikdə bişirilir."
+  ]
+ },
+ {
+  "id": 170,
+  "title": "Alma şorbası (şirin-turş)",
+  "type": "soup",
+  "minutes": 20,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "alma",
+    "amount": "2 ədəd"
+   },
+   {
+    "name": "kərə yağı",
+    "amount": "10g"
+   },
+   {
+    "name": "şəkər",
+    "amount": "zövqə görə"
+   },
+   {
+    "name": "duz",
+    "amount": "zövqə görə"
+   }
+  ],
+  "steps": [
+   "Alma bişirilir və blenderdən keçirilir."
+  ]
+ },
+ {
+  "id": 171,
+  "title": "Balqabaq şorbası",
+  "type": "soup",
+  "minutes": 30,
+  "servings": "4 nəfərlik",
+  "ingredients": [
+   {
+    "name": "balqabaq",
+    "amount": "300g"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "krem",
+    "amount": "50ml"
+   }
+  ],
+  "steps": [
+   "Balqabaq və soğan bişirilir, blenderdən keçirilir və krema əlavə olunur."
+  ]
+ },
+ {
+  "id": 172,
+  "title": "Pomidor şorbası",
+  "type": "soup",
+  "minutes": 20,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "pomidor",
+    "amount": "3 ədəd"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "kərə yağı",
+    "amount": "10g"
+   }
+  ],
+  "steps": [
+   "Pomidorlar bişirilir, blenderdən keçirilir və soğanla qaynadılır."
+  ]
+ },
+ {
+  "id": 173,
+  "title": "Noxud şorbası",
+  "type": "soup",
+  "minutes": 45,
+  "servings": "4 nəfərlik",
+  "ingredients": [
+   {
+    "name": "noxud",
+    "amount": "1 stəkan"
+   },
+   {
+    "name": "kartof",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "zirə",
+    "amount": "1 ç.q."
+   }
+  ],
+  "steps": [
+   "Noxud bişirilir, kartof əlavə olunur və zirə ilə dadlandırılır."
+  ]
+ },
+ {
+  "id": 174,
+  "title": "Tarhana şorbası (sadə versiya)",
+  "type": "soup",
+  "minutes": 15,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "tarhana qarışığı",
+    "amount": "2 x.q."
+   },
+   {
+    "name": "su və ya bulyon",
+    "amount": "4 stəkan"
+   },
+   {
+    "name": "kərə yağı",
+    "amount": "10g"
+   }
+  ],
+  "steps": [
+   "Tarhana suda açılır və qarışdıraraq qaynadılır."
+  ]
+ },
+ {
+  "id": 175,
+  "title": "Köksüz dovğa (asan üsul)",
+  "type": "soup",
+  "minutes": 25,
+  "servings": "4 nəfərlik",
+  "ingredients": [
+   {
+    "name": "qatıq",
+    "amount": "700ml"
+   },
+   {
+    "name": "kuru nanə",
+    "amount": "1 ç.q."
+   },
+   {
+    "name": "düyü",
+    "amount": "2 x.q."
+   }
+  ],
+  "steps": [
+   "Qatıq su ilə açılır, düyü və nanə əlavə edilir və bişirilir."
+  ]
+ },
+ {
+  "id": 176,
+  "title": "Lobya şorbası (sadə üsul)",
+  "type": "soup",
+  "minutes": 40,
+  "servings": "4 nəfərlik",
+  "ingredients": [
+   {
+    "name": "ağ lobya",
+    "amount": "1 stəkan"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "pomidor sousu",
+    "amount": "2 x.q."
+   }
+  ],
+  "steps": [
+   "Lobya bişirilir, soğan qovrulur, sous əlavə olunur və qaynadılır."
+  ]
+ },
+ {
+  "id": 177,
+  "title": "Göbələk şorbası (krema ilə)",
+  "type": "soup",
+  "minutes": 25,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "şampinyon",
+    "amount": "200g"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "krem",
+    "amount": "50ml"
+   }
+  ],
+  "steps": [
+   "Göbələk və soğan qovrulur, su əlavə edilərək qaynadılır, sonda krema qatılır."
+  ]
+ },
+ {
+  "id": 178,
+  "title": "Kabaçki şorbası (zucchini soup)",
+  "type": "soup",
+  "minutes": 20,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "kabak",
+    "amount": "2 ədəd"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "kərə yağı",
+    "amount": "10g"
+   }
+  ],
+  "steps": [
+   "Kabak və soğan bişirilir, blenderdən keçirilir."
+  ]
+ },
+ {
+  "id": 179,
+  "title": "Kərəviz şorbası (detoks)",
+  "type": "soup",
+  "minutes": 20,
+  "servings": "2–3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "kərəviz sapı",
+    "amount": "2 ədəd"
+   },
+   {
+    "name": "kartof",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "soğan",
+    "amount": "1/2 ədəd"
+   }
+  ],
+  "steps": [
+   "Bütün tərəvəzlər bişirilir, blenderdən keçirilir."
+  ]
+ },
+ {
+  "id": 180,
+  "title": "Toyuq bulyonu",
+  "type": "soup",
+  "minutes": 45,
+  "servings": "4 nəfərlik",
+  "ingredients": [
+   {
+    "name": "toyuq budu və ya toyuq filesi",
+    "amount": "300g"
+   },
+   {
+    "name": "su",
+    "amount": "1L"
+   },
+   {
+    "name": "duz",
+    "amount": "zövqə görə"
+   }
+  ],
+  "steps": [
+   "Toyuq uzun müddət qaynadılır, bulyon süzülür."
+  ]
+ },
+ {
+  "id": 181,
+  "title": "Şehriyəli tərəvəz şorbası",
+  "type": "soup",
+  "minutes": 20,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "şehriye",
+    "amount": "2 x.q."
+   },
+   {
+    "name": "kartof",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "yerkökü",
+    "amount": "1 ədəd"
+   }
+  ],
+  "steps": [
+   "Tərəvəzlər bişirilir, sonra şehriye əlavə olunur."
+  ]
+ },
+ {
+  "id": 182,
+  "title": "Ət bulyonu (quzu və ya mal əti)",
+  "type": "soup",
+  "minutes": 90,
+  "servings": "4–5 nəfərlik",
+  "ingredients": [
+   {
+    "name": "sümük və ətli parçalar",
+    "amount": "300g"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "duz",
+    "amount": "zövqə görə"
+   }
+  ],
+  "steps": [
+   "Ət və sümüklər uzun müddət qaynadılır və süzülür."
+  ]
+ },
+ {
+  "id": 183,
+  "title": "Kartof püresi şorbası (cream soup)",
+  "type": "soup",
+  "minutes": 25,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "kartof",
+    "amount": "3 ədəd"
+   },
+   {
+    "name": "kərə yağı",
+    "amount": "15g"
+   },
+   {
+    "name": "süd və ya krem",
+    "amount": "50ml"
+   }
+  ],
+  "steps": [
+   "Kartof bişirilir, blenderdən keçirilir və süd əlavə olunur."
+  ]
+ },
+ {
+  "id": 184,
+  "title": "Soğan şorbası (French-style sadələşdirilmiş)",
+  "type": "soup",
+  "minutes": 30,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "soğan",
+    "amount": "2 ədəd"
+   },
+   {
+    "name": "kərə yağı",
+    "amount": "10g"
+   },
+   {
+    "name": "un",
+    "amount": "1 ç.q."
+   }
+  ],
+  "steps": [
+   "Soğan çox yavaş qovrulur, un əlavə olunur və su ilə açılır."
+  ]
+ },
+ {
+  "id": 185,
+  "title": "Köftəli şehriye şorbası",
+  "type": "soup",
+  "minutes": 25,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "kiçik küftələr",
+    "amount": "150g"
+   },
+   {
+    "name": "şehriye",
+    "amount": "2 x.q."
+   },
+   {
+    "name": "soğan suyu",
+    "amount": "1 x.q."
+   }
+  ],
+  "steps": [
+   "Küftələr qaynar suya əlavə edilir, sonra şehriye tökülür."
+  ]
+ },
+ {
+  "id": 186,
+  "title": "Ədviyyatlı pomidor şorbası",
+  "type": "soup",
+  "minutes": 20,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "pomidor",
+    "amount": "4 ədəd"
+   },
+   {
+    "name": "bibər",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "kərə yağı",
+    "amount": "10g"
+   }
+  ],
+  "steps": [
+   "Pomidor və bibər bişirilir, blenderdən keçirilir."
+  ]
+ },
+ {
+  "id": 187,
+  "title": "Balqabaqlı krem şorbası (şirin notlu)",
+  "type": "soup",
+  "minutes": 25,
+  "servings": "4 nəfərlik",
+  "ingredients": [
+   {
+    "name": "balqabaq",
+    "amount": "300g"
+   },
+   {
+    "name": "süd və ya krem",
+    "amount": "50ml"
+   },
+   {
+    "name": "muskat",
+    "amount": "1 çimdik"
+   }
+  ],
+  "steps": [
+   "Bişmiş balqabaq blenderdən keçirilir və ədviyyat əlavə olunur."
+  ]
+ },
+ {
+  "id": 188,
+  "title": "Şirvana məxsus “Şorba” (kənd üsulu)",
+  "type": "soup",
+  "minutes": 45,
+  "servings": "3–4 nəfərlik",
+  "ingredients": [
+   {
+    "name": "quzu əti",
+    "amount": "200g"
+   },
+   {
+    "name": "kartof",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "düyü",
+    "amount": "1 x.q."
+   }
+  ],
+  "steps": [
+   "Ət bişirilir, kartof və düyü əlavə olunur."
+  ]
+ },
+ {
+  "id": 189,
+  "title": "Makaronlu tomat şorbası",
+  "type": "soup",
+  "minutes": 20,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "balaca makaron",
+    "amount": "1/2 stəkan"
+   },
+   {
+    "name": "pomidor sousu",
+    "amount": "3 x.q."
+   },
+   {
+    "name": "soğan",
+    "amount": "1/2 ədəd"
+   }
+  ],
+  "steps": [
+   "Soğan qovrulur, sous əlavə olunur və makaronla qaynadılır."
+  ]
+ },
+ {
+  "id": 190,
+  "title": "Kərəviz kökü şorbası",
+  "type": "soup",
+  "minutes": 20,
+  "servings": "2–3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "kərəviz kökü",
+    "amount": "150g"
+   },
+   {
+    "name": "kartof",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "yağ",
+    "amount": "10g"
+   }
+  ],
+  "steps": [
+   "Hamısı bişirilir və blenderdən keçirilir."
+  ]
+ },
+ {
+  "id": 191,
+  "title": "Yumurtalı un şorbası (sadə ev şorbası)",
+  "type": "soup",
+  "minutes": 10,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "un",
+    "amount": "1 x.q."
+   },
+   {
+    "name": "yumurta",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "kərə yağı",
+    "amount": "10g"
+   }
+  ],
+  "steps": [
+   "Un yağda qovrulur, yumurta əlavə edilir və su ilə açılır."
+  ]
+ },
+ {
+  "id": 192,
+  "title": "Miş-miş şorbası (Azərbaycan bölgə yeməyi)",
+  "type": "soup",
+  "minutes": 35,
+  "servings": "4 nəfərlik",
+  "ingredients": [
+   {
+    "name": "quru meyvə qarışığı",
+    "amount": "1 stəkan"
+   },
+   {
+    "name": "düyü",
+    "amount": "1 x.q."
+   },
+   {
+    "name": "şəkər",
+    "amount": "zövqə görə"
+   }
+  ],
+  "steps": [
+   "Quru meyvələr qaynadılır və düyü əlavə olunur."
+  ]
+ },
+ {
+  "id": 193,
+  "title": "İspanaqlı şorba",
+  "type": "soup",
+  "minutes": 20,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "ispanaq",
+    "amount": "1 bağlama"
+   },
+   {
+    "name": "kartof",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "soğan",
+    "amount": "1/2 ədəd"
+   }
+  ],
+  "steps": [
+   "Tərəvəzlər bişirilir və blenderdən keçirilir."
+  ]
+ },
+ {
+  "id": 194,
+  "title": "Balıq şorbası (sadə)",
+  "type": "soup",
+  "minutes": 25,
+  "servings": "3–4 nəfərlik",
+  "ingredients": [
+   {
+    "name": "balıq filesi",
+    "amount": "200g"
+   },
+   {
+    "name": "kartof",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 ədəd"
+   }
+  ],
+  "steps": [
+   "Balıq və tərəvəzlər birlikdə qaynadılır."
+  ]
+ },
+ {
+  "id": 195,
+  "title": "Mərcimək + düyü şorbası",
+  "type": "soup",
+  "minutes": 25,
+  "servings": "4 nəfərlik",
+  "ingredients": [
+   {
+    "name": "qırmızı mərci",
+    "amount": "1 stəkan"
+   },
+   {
+    "name": "düyü",
+    "amount": "1 x.q."
+   },
+   {
+    "name": "soğan",
+    "amount": "1 ədəd"
+   }
+  ],
+  "steps": [
+   "Mərci və düyü birlikdə bişirilir, blenderdən keçirilir."
+  ]
+ },
+ {
+  "id": 196,
+  "title": "Kuskus şorbası (Türk tərzi)",
+  "type": "soup",
+  "minutes": 15,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "kuskus makaronu",
+    "amount": "1 stəkan"
+   },
+   {
+    "name": "pomidor sousu",
+    "amount": "1 x.q."
+   },
+   {
+    "name": "kərə yağı",
+    "amount": "10g"
+   }
+  ],
+  "steps": [
+   "Kuskus qaynadılır, sonda sous və yağ əlavə edilir."
+  ]
+ },
+ {
+  "id": 197,
+  "title": "Nərgiz şorbası (yumurtalı südlü)",
+  "type": "soup",
+  "minutes": 12,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "süd",
+    "amount": "300ml"
+   },
+   {
+    "name": "yumurta",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "un",
+    "amount": "1 ç.q."
+   }
+  ],
+  "steps": [
+   "Un qovrulur, südlə açılır, yumurta əlavə edilir və qaynadılır."
+  ]
+ },
+ {
+  "id": 198,
+  "title": "Qatıqlı düyü şorbası",
+  "type": "soup",
+  "minutes": 20,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "qatıq",
+    "amount": "400ml"
+   },
+   {
+    "name": "düyü",
+    "amount": "1 x.q."
+   },
+   {
+    "name": "yumurta",
+    "amount": "1 ədəd"
+   }
+  ],
+  "steps": [
+   "Qatıq yumurta ilə çalınır, düyü əlavə olunur və bişirilir."
+  ]
+ },
+ {
+  "id": 199,
+  "title": "Şüyüdlü kartof şorbası",
+  "type": "soup",
+  "minutes": 18,
+  "servings": "2–3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "kartof",
+    "amount": "2 ədəd"
+   },
+   {
+    "name": "şüyüd",
+    "amount": "1 dəstə"
+   },
+   {
+    "name": "kərə yağı",
+    "amount": "10g"
+   }
+  ],
+  "steps": [
+   "Kartoflar bişirilir, şüyüd və yağ əlavə olunur."
+  ]
+ },
+ {
+  "id": 200,
+  "title": "Tərəvəzli toyuq bulyonu",
+  "type": "soup",
+  "minutes": 30,
+  "servings": "4 nəfərlik",
+  "ingredients": [
+   {
+    "name": "toyuq",
+    "amount": "200g"
+   },
+   {
+    "name": "yerkökü",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "kərəviz sapı",
+    "amount": "1 ədəd"
+   }
+  ],
+  "steps": [
+   "Toyuq bişirilir, tərəvəzlər doğranıb əlavə edilir."
+  ]
+ },
+ {
+  "id": 201,
+  "title": "Kələm şorbası (dietik)",
+  "type": "soup",
+  "minutes": 25,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "ağ kələm",
+    "amount": "200g"
+   },
+   {
+    "name": "yerkökü",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 ədəd"
+   }
+  ],
+  "steps": [
+   "Hamısı birlikdə bişirilir, istəyə görə blenderdən keçirilə bilər."
+  ]
+ },
+ {
+  "id": 202,
+  "title": "Sadə noxud püresi şorbası",
+  "type": "soup",
+  "minutes": 35,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "noxud (bişmiş)",
+    "amount": "1 stəkan"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "zərdəçal",
+    "amount": "1 ç.q."
+   }
+  ],
+  "steps": [
+   "Noxud bişirilir və blenderdən keçirilir, ədviyyat əlavə olunur."
+  ]
+ },
+ {
+  "id": 203,
+  "title": "Kremli ispanaq şorbası",
+  "type": "soup",
+  "minutes": 20,
+  "servings": "2–3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "ispanaq",
+    "amount": "150g"
+   },
+   {
+    "name": "krem",
+    "amount": "50ml"
+   },
+   {
+    "name": "soğan",
+    "amount": "1/2 ədəd"
+   }
+  ],
+  "steps": [
+   "Ispanaq və soğan bişirilir, krem əlavə edilərək blenderdən keçirilir."
+  ]
+ },
+ {
+  "id": 204,
+  "title": "Qarabaşaq şorbası",
+  "type": "soup",
+  "minutes": 25,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "qarabaşaq",
+    "amount": "1/2 stəkan"
+   },
+   {
+    "name": "kartof",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "yerkökü",
+    "amount": "1 ədəd"
+   }
+  ],
+  "steps": [
+   "Tərəvəzlər bişirilir, qarabaşaq əlavə olunur."
+  ]
+ },
+ {
+  "id": 205,
+  "title": "Sarımsaq souslu pomidor şorbası",
+  "type": "soup",
+  "minutes": 18,
+  "servings": "2 nəfərlik",
+  "ingredients": [
+   {
+    "name": "pomidor",
+    "amount": "3 ədəd"
+   },
+   {
+    "name": "sarımsaq",
+    "amount": "2 diş"
+   },
+   {
+    "name": "kərə yağı",
+    "amount": "5g"
+   }
+  ],
+  "steps": [
+   "Pomidor bişirilir və sarımsaq əlavə olunaraq blenderdən keçirilir."
+  ]
+ },
+ {
+  "id": 206,
+  "title": "Kuskuslu tərəvəz şorbası",
+  "type": "soup",
+  "minutes": 20,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "kuskus",
+    "amount": "3 x.q."
+   },
+   {
+    "name": "kartof",
+    "amount": "1 ədəd"
+   },
+   {
+    "name": "yerkökü",
+    "amount": "1 ədəd"
+   }
+  ],
+  "steps": [
+   "Tərəvəzlər bişirilir, kuskus əlavə olunur."
+  ]
+ },
+ {
+  "id": 207,
+  "title": "Zəncəfilli toyuq şorbası (immunitet)",
+  "type": "soup",
+  "minutes": 25,
+  "servings": "3 nəfərlik",
+  "ingredients": [
+   {
+    "name": "toyuq",
+    "amount": "150g"
+   },
+   {
+    "name": "zəncəfil",
+    "amount": "1 ç.q."
+   },
+   {
+    "name": "limon suyu",
+    "amount": "1 ç.q."
+   }
+  ],
+  "steps": [
+   "Toyuq bişirilir, zəncəfil və limon suyu əlavə olunur."
+  ]
+ }
+]
