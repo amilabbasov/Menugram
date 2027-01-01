@@ -16,11 +16,15 @@ export const isCatalog = (value: any): value is Catalog =>
   Array.isArray(value?.recipes) &&
   recipeTypes.every((type) => value.recipes.some((recipe: any) => recipe.type === type));
 
-/** The last downloaded catalog, or the one shipped with the app. */
+/**
+ * The last downloaded catalog, or the one shipped with the app. A download made before
+ * the app was updated is dropped, because the shipped catalog is newer.
+ */
 export async function loadCatalog(): Promise<Catalog> {
   try {
     const saved = JSON.parse((await AsyncStorage.getItem(CATALOG_KEY)) ?? 'null');
-    if (isCatalog(saved)) return saved;
+    if (isCatalog(saved?.catalog) && saved.bundled === bundled.version) return saved.catalog;
+    await AsyncStorage.removeItem(CHECKED_KEY);
   } catch {
     // Unreadable data: use the bundled catalog.
   }
@@ -40,7 +44,7 @@ export async function refreshCatalog() {
     if (!response.ok) throw new Error(`Catalog request failed: ${response.status}`);
     const catalog = await response.json();
     if (!isCatalog(catalog)) throw new Error('Catalog response is incomplete');
-    await AsyncStorage.setItem(CATALOG_KEY, JSON.stringify(catalog));
+    await AsyncStorage.setItem(CATALOG_KEY, JSON.stringify({ bundled: bundled.version, catalog }));
     await AsyncStorage.setItem(CHECKED_KEY, String(Date.now()));
   } catch (error) {
     // Offline or server trouble: keep the current catalog and retry on the next start.

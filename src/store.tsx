@@ -4,7 +4,16 @@ import { AppState } from 'react-native';
 
 import { loadCatalog, refreshCatalog } from './catalog';
 import { dayKey, daysAgo } from './dates';
-import { type Catalog, pickRandom, type Recipe, type RecipeType } from './recipes';
+import type { Quantity } from './quantity';
+import {
+  type Catalog,
+  pickRandom,
+  type Recipe,
+  type RecipeType,
+  recipeTypes,
+  suggestions,
+} from './recipes';
+import { addItem, addRecipes, restoreItems, setAmount, type ShoppingItem } from './shopping';
 
 const STORAGE_KEY = 'menugram';
 const REPEAT_AFTER_DAYS = 7;
@@ -32,26 +41,47 @@ type State = {
   history: HistoryEntry[];
   /** Ingredient ids. */
   pantry: string[];
+  /** Recipe ids. */
+  favorites: number[];
+  /** Ids of recipes that are never suggested, though they stay in the list. */
+  hidden: number[];
+  /** How long today's dishes may take. */
+  maxMinutes?: number;
+  shopping: ShoppingItem[];
 };
 
-function pick(recipes: Recipe[], type: RecipeType, history: HistoryEntry[], current?: number) {
+const toggle = <T,>(list: T[], item: T) =>
+  list.includes(item) ? list.filter((other) => other !== item) : [...list, item];
+
+type Choosing = Pick<State, 'history' | 'favorites' | 'hidden' | 'maxMinutes'>;
+
+function pick(recipes: Recipe[], type: RecipeType, state: Choosing, current?: number) {
   const since = daysAgo(REPEAT_AFTER_DAYS);
-  const avoid = history.filter((entry) => entry.day > since).map((entry) => entry.recipeId);
-  if (current) avoid.push(current);
-  return pickRandom(recipes, type, avoid).id;
+  const recent = state.history.filter((entry) => entry.day > since).map((e) => e.recipeId);
+  return pickRandom(recipes, type, { ...state, current, recent }).id;
 }
 
-const newMenu = (recipes: Recipe[], history: HistoryEntry[], current?: Menu): Menu => ({
-  main: pick(recipes, 'main', history, current?.main),
-  soup: pick(recipes, 'soup', history, current?.soup),
-  salad: pick(recipes, 'salad', history, current?.salad),
+const newMenu = (recipes: Recipe[], state: Choosing, current?: Menu): Menu => ({
+  main: pick(recipes, 'main', state, current?.main),
+  soup: pick(recipes, 'soup', state, current?.soup),
+  salad: pick(recipes, 'salad', state, current?.salad),
 });
+
+/** Replaces only the dishes that can no longer be suggested. */
+function keepSuitable(recipes: Recipe[], state: State): State {
+  const menu = { ...state.menu };
+  for (const type of recipeTypes) {
+    const suitable = suggestions(recipes, type, state).some(({ id }) => id === menu[type]);
+    if (!suitable) menu[type] = pick(recipes, type, state, menu[type]);
+  }
+  return { ...state, menu };
+}
 
 /** Starts a new menu when the calendar day has changed. */
 const forToday = (recipes: Recipe[], state: State): State =>
   state.menuDay === dayKey()
     ? state
-    : { ...state, menu: newMenu(recipes, state.history, state.menu), menuDay: dayKey() };
+    : { ...state, menu: newMenu(recipes, state, state.menu), menuDay: dayKey() };
 
 function restore({ ingredients, recipes }: Catalog, saved: string | null): State {
   let parsed: Partial<State> = {};
@@ -60,13 +90,16 @@ function restore({ ingredients, recipes }: Catalog, saved: string | null): State
   } catch {
     // Unreadable data: start fresh.
   }
-  const { menu, history = [], pantry = [] } = parsed;
+  const { menu, history = [], pantry = [], favorites = [], hidden = [], shopping = [] } = parsed;
+  const choosing = { history, favorites, hidden, maxMinutes: parsed.maxMinutes };
   const exists = (id: number) => recipes.some((recipe) => recipe.id === id);
   const menuIsValid = menu && exists(menu.main) && exists(menu.soup) && exists(menu.salad);
 
   return forToday(recipes, {
-    menu: menuIsValid ? menu : newMenu(recipes, history),
+    menu: menuIsValid ? menu : newMenu(recipes, choosing),
     menuDay: (menuIsValid && parsed.menuDay) || dayKey(),
+    ...choosing,
+    shopping,
     // Entries saved by earlier versions have no title yet.
     history: history.map((entry) => {
       const recipe = recipes.find(({ id }) => id === entry.recipeId);
@@ -91,9 +124,9 @@ function storeValue(
     changeDish: (type: RecipeType) =>
       setState((s) => ({
         ...s,
-        menu: { ...s.menu, [type]: pick(recipes, type, s.history, s.menu[type]) },
+        menu: { ...s.menu, [type]: pick(recipes, type, s, s.menu[type]) },
       })),
-    changeMenu: () => setState((s) => ({ ...s, menu: newMenu(recipes, s.history, s.menu) })),
+    changeMenu: () => setState((s) => ({ ...s, menu: newMenu(recipes, s, s.menu) })),
     addToHistory: (recipe: Recipe) =>
       setState((s) => ({ ...s, history: [historyEntry(recipe, dayKey()), ...s.history] })),
     removeFromHistory: (recipeId: number, day: string) =>
@@ -101,14 +134,37 @@ function storeValue(
         ...s,
         history: s.history.filter((e) => e.recipeId !== recipeId || e.day !== day),
       })),
+    restoreHistory: (history: HistoryEntry[]) => setState((s) => ({ ...s, history })),
     togglePantry: (id: string) =>
+      setState((s) => ({ ...s, pantry: toggle(s.pantry, id) })),
+    setPantry: (pantry: string[]) => setState((s) => ({ ...s, pantry })),
+    setMaxMinutes: (maxMinutes?: number) =>
+      setState((s) => keepSuitable(recipes, { ...s, maxMinutes })),
+    toggleFavorite: (id: number) =>
+      setState((s) => ({ ...s, favorites: toggle(s.favorites, id) })),
+    toggleHidden: (id: number) =>
+      setState((s) => keepSuitable(recipes, { ...s, hidden: toggle(s.hidden, id) })),
+    /** Adds the missing ingredients of recipes, or a single item. */
+    addToShopping: (added: Recipe[] | ShoppingItem) =>
       setState((s) => ({
         ...s,
-        pantry: s.pantry.includes(id)
-          ? s.pantry.filter((item) => item !== id)
-          : [...s.pantry, id],
+        shopping: Array.isArray(added)
+          ? addRecipes(s.shopping, added, s.pantry, catalog)
+          : addItem(s.shopping, added),
       })),
-    clearPantry: () => setState((s) => ({ ...s, pantry: [] })),
+    toggleBought: (key: string) =>
+      setState((s) => ({
+        ...s,
+        shopping: s.shopping.map((item) =>
+          item.key === key ? { ...item, bought: !item.bought } : item,
+        ),
+      })),
+    setShoppingAmount: (key: string, amount?: Quantity) =>
+      setState((s) => ({ ...s, shopping: setAmount(s.shopping, key, amount) })),
+    removeFromShopping: (keys: string[]) =>
+      setState((s) => ({ ...s, shopping: s.shopping.filter(({ key }) => !keys.includes(key)) })),
+    restoreShopping: (previous: ShoppingItem[]) =>
+      setState((s) => ({ ...s, shopping: restoreItems(s.shopping, previous) })),
   };
 }
 

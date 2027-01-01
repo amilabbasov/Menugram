@@ -8,6 +8,7 @@ import {
   pickRandom,
   type Recipe,
   searchRecipes,
+  suggestions,
 } from '../recipes';
 import { languages } from '../strings';
 
@@ -84,10 +85,26 @@ test('search ignores Azerbaijani letters and case', () => {
   expect(searchRecipes(recipes, '', 'salad').every((r) => r.type === 'salad')).toBe(true);
 });
 
-test('random pick avoids ids, but still returns one when all are avoided', () => {
+test('random pick avoids recent dishes, but still returns one when all are recent', () => {
   const soups = recipes.filter((r) => r.type === 'soup').map((r) => r.id);
-  expect(pickRandom(recipes, 'soup', soups.slice(1)).id).toBe(soups[0]);
-  expect(soups).toContain(pickRandom(recipes, 'soup', soups).id);
+  expect(pickRandom(recipes, 'soup', { recent: soups.slice(1) }).id).toBe(soups[0]);
+  expect(soups).toContain(pickRandom(recipes, 'soup', { recent: soups }).id);
+});
+
+test('suggestions respect the time limit and hidden dishes while any are left', () => {
+  const slow = [90, 50, 70, 60].map((minutes, index) => ({
+    ...recipe(index + 4, ['rice']),
+    minutes,
+  }));
+  const list = [recipe(1, ['rice']), recipe(3, ['rice']), ...slow];
+  const ids = (preferences: Parameters<typeof suggestions>[2]) =>
+    suggestions(list, 'main', preferences).map((r) => r.id);
+  expect(ids({ maxMinutes: 30 })).toEqual([1, 3]);
+  expect(ids({ maxMinutes: 30, hidden: [1] })).toEqual([3]);
+  // Nothing is quick enough: the three quickest.
+  expect(ids({ maxMinutes: 30, hidden: [1, 3] })).toEqual([5, 7, 6]);
+  // With only one other dish left, a recent one is better than the same one again.
+  expect(pickRandom(list, 'main', { maxMinutes: 30, current: 1, recent: [3] }).id).toBe(3);
 });
 
 test('pantry match lists missing ingredients, fewest first', () => {

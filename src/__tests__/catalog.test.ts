@@ -41,6 +41,17 @@ test('uses the bundled catalog until one is downloaded, then asks once an hour',
   jest.restoreAllMocks();
 });
 
+test('a catalog downloaded before an app update gives way to the shipped one', async () => {
+  const saved = { bundled: 'older', catalog: updated };
+  await AsyncStorage.setItem('catalog', JSON.stringify(saved));
+  await AsyncStorage.setItem('catalog-checked', String(Date.now()));
+  const request = (globalThis.fetch = respond(true, updated));
+
+  expect(await loadCatalog()).toEqual(bundled);
+  await refreshCatalog();
+  expect(request).toHaveBeenCalledTimes(1);
+});
+
 test.each([
   ['offline', () => jest.fn().mockRejectedValue(new Error('offline'))],
   ['a server error', () => respond(false, {})],

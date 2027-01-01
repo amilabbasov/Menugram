@@ -1,14 +1,22 @@
 import { StyleSheet, TextInput, View } from 'react-native';
 
+import { useStrings } from '@/settings';
 import { radius, space, themed, useTheme } from '@/theme';
 
 import { Icon } from './Icon';
+import { IconButton } from './IconButton';
 
-type Props = { value: string; onChangeText: (value: string) => void; placeholder: string };
+type Props = {
+  value: string;
+  onChangeText: (value: string) => void;
+  placeholder: string;
+  autoFocus?: boolean;
+};
 
 export function SearchInput(props: Props) {
   const styles = useStyles();
   const { colors } = useTheme();
+  const { t } = useStrings();
   return (
     <View style={styles.box}>
       <Icon name="search" size={20} color={colors.muted} />
@@ -16,11 +24,13 @@ export function SearchInput(props: Props) {
         {...props}
         accessibilityLabel={props.placeholder}
         autoCorrect={false}
-        clearButtonMode="while-editing"
         placeholderTextColor={colors.muted}
         returnKeyType="search"
         style={styles.input}
       />
+      {props.value !== '' && (
+        <IconButton icon="close" label={t.clear} onPress={() => props.onChangeText('')} />
+      )}
     </View>
   );
 }
@@ -31,7 +41,7 @@ const useStyles = themed(({ colors }) =>
       flexDirection: 'row',
       alignItems: 'center',
       gap: space.s,
-      paddingHorizontal: space.m,
+      paddingLeft: space.m,
       borderRadius: radius.full,
       backgroundColor: colors.fill,
     },

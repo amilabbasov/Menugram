@@ -7,7 +7,14 @@ import { Icon } from '@/components/Icon';
 import { RecipeRow } from '@/components/RecipeRow';
 import { SearchInput } from '@/components/SearchInput';
 import { Touchable } from '@/components/Touchable';
-import { matchPantry, type RecipeType, recipeTypes, searchRecipes } from '@/recipes';
+import {
+  fitsTime,
+  matchPantry,
+  type RecipeType,
+  recipeTypes,
+  searchRecipes,
+  timeLimits,
+} from '@/recipes';
 import { useStrings } from '@/settings';
 import { useStore } from '@/store';
 import { radius, space, themed, useTheme } from '@/theme';
@@ -20,16 +27,23 @@ export default function RecipesScreen() {
   const { text, typeColors } = useTheme();
   const { t, local } = useStrings();
   const padding = useTabPadding();
-  const { catalog, pantry } = useStore();
+  const { catalog, pantry, favorites } = useStore();
   const [query, setQuery] = useState('');
   const [type, setType] = useState<RecipeType>();
+  const [maxMinutes, setMaxMinutes] = useState<number>();
+  const [onlyFavorites, setOnlyFavorites] = useState(false);
 
   // Chips and the search box respond at once; the slower list catches up after them.
   const shownQuery = useDeferredValue(query);
   const shownType = useDeferredValue(type);
+  const shownMinutes = useDeferredValue(maxMinutes);
+  const shownFavorites = useDeferredValue(onlyFavorites ? favorites : undefined);
 
   const rows = useMemo(() => {
-    const found = searchRecipes(catalog.recipes, shownQuery, shownType);
+    const found = searchRecipes(catalog.recipes, shownQuery, shownType).filter(
+      (recipe) =>
+        fitsTime(recipe, shownMinutes) && (shownFavorites?.includes(recipe.id) ?? true),
+    );
     if (pantry.length === 0) {
       return found.map((recipe) => ({
         recipe,
@@ -40,7 +54,7 @@ export default function RecipesScreen() {
       recipe,
       detail: missing.length === 0 ? t.haveAll : `${t.missing}: ${missing.map(local).join(', ')}`,
     }));
-  }, [catalog, shownQuery, shownType, pantry, t, local]);
+  }, [catalog, shownQuery, shownType, shownMinutes, shownFavorites, pantry, t, local]);
 
   return (
     <FlatList
@@ -64,6 +78,21 @@ export default function RecipesScreen() {
                 label={t.filters[filter ?? 'all']}
                 selected={type === filter}
                 onPress={() => setType(filter)}
+              />
+            ))}
+          </View>
+          <View style={[styles.filters, styles.moreFilters]}>
+            <Chip
+              label={t.favorites}
+              selected={onlyFavorites}
+              onPress={() => setOnlyFavorites(!onlyFavorites)}
+            />
+            {timeLimits.map((limit) => (
+              <Chip
+                key={limit}
+                label={t.upTo(limit)}
+                selected={maxMinutes === limit}
+                onPress={() => setMaxMinutes(maxMinutes === limit ? undefined : limit)}
               />
             ))}
           </View>
@@ -92,6 +121,7 @@ const useStyles = themed(({ text, typeColors }) =>
     content: { paddingHorizontal: space.m, paddingBottom: space.l },
     header: { gap: space.m, marginBottom: space.s },
     filters: { flexDirection: 'row', flexWrap: 'wrap', gap: space.s },
+    moreFilters: { marginTop: -space.s },
     pantry: {
       flexDirection: 'row',
       alignItems: 'center',

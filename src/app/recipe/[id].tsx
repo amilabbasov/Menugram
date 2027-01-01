@@ -4,7 +4,9 @@ import { StatusBar } from 'expo-status-bar';
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
+import { AddToListButton } from '@/components/AddToListButton';
 import { Button } from '@/components/Button';
+import { IconButton } from '@/components/IconButton';
 import { dayKey } from '@/dates';
 import { useStrings } from '@/settings';
 import { useStore } from '@/store';
@@ -15,12 +17,15 @@ export default function RecipeScreen() {
   const { text, typeColors } = useTheme();
   const { t, local } = useStrings();
   const { id } = useLocalSearchParams<{ id: string }>();
-  const { getRecipe, isCookedToday, addToHistory, removeFromHistory } = useStore();
+  const store = useStore();
+  const { getRecipe, isCookedToday, addToHistory, removeFromHistory } = store;
   const recipe = getRecipe(Number(id));
 
   if (!recipe) return <Text style={styles.notFound}>{t.recipeNotFound}</Text>;
 
   const cooked = isCookedToday(recipe.id);
+  const isFavorite = store.favorites.includes(recipe.id);
+  const isHidden = store.hidden.includes(recipe.id);
   const color = typeColors[recipe.type];
 
   const toggleCooked = () => {
@@ -39,6 +44,17 @@ export default function RecipeScreen() {
         options={{
           headerStyle: { backgroundColor: color.background },
           headerTintColor: color.text,
+          headerRight: () => (
+            <IconButton
+              icon={isFavorite ? 'heart' : 'heart-outline'}
+              label={isFavorite ? t.removeFavorite : t.addFavorite}
+              color={color.text}
+              onPress={() => {
+                Haptics.selectionAsync();
+                store.toggleFavorite(recipe.id);
+              }}
+            />
+          ),
         }}
       />
       <ScrollView contentContainerStyle={styles.content}>
@@ -63,6 +79,9 @@ export default function RecipeScreen() {
             <Text style={styles.amount}>{local(amount)}</Text>
           </View>
         ))}
+        <View style={styles.action}>
+          <AddToListButton secondary recipes={[recipe]} label={t.addIngredients} />
+        </View>
 
         <Text accessibilityRole="header" style={styles.heading}>
           {t.steps}
@@ -75,6 +94,13 @@ export default function RecipeScreen() {
             <Text style={styles.stepText}>{step}</Text>
           </View>
         ))}
+        <View style={styles.action}>
+          <Button
+            secondary
+            label={isHidden ? t.unhide : t.hide}
+            onPress={() => store.toggleHidden(recipe.id)}
+          />
+        </View>
       </ScrollView>
       <View style={styles.footer}>
         <Button
@@ -113,6 +139,7 @@ const useStyles = themed(({ colors, text }) =>
     },
     name: { ...text.body, flex: 1 },
     amount: { ...text.body, flexShrink: 1, color: colors.muted, textAlign: 'right' },
+    action: { marginTop: space.m },
     step: { flexDirection: 'row', gap: 14, paddingVertical: 10 },
     number: {
       minWidth: 30,

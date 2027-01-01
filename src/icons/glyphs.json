@@ -1,13 +1,19 @@
 {
   "Ionicons": {
+    "add": 61699,
     "basket": 61819,
     "checkmark": 61981,
     "checkmark-circle": 61982,
     "chevron-forward": 62011,
+    "close": 62026,
     "ellipse-outline": 62156,
+    "heart": 62314,
+    "heart-outline": 62327,
     "refresh": 62740,
+    "remove": 62752,
     "search": 62815,
     "settings-outline": 62828,
+    "share-outline": 62834,
     "trash-outline": 62966
   },
   "MaterialCommunityIcons": {

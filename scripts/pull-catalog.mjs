@@ -13,6 +13,6 @@ if (!recipes?.length) throw new Error('No published recipes, nothing was changed
 const lines = (rows) => `[\n${rows.map((row) => `  ${JSON.stringify(row)}`).join(',\n')}\n]`;
 await writeFile(
   new URL('../src/data/catalog.json', import.meta.url),
-  `{"ingredients": ${lines(ingredients)},\n"recipes": ${lines(recipes)}}\n`,
+  `{"version": "${new Date().toISOString()}",\n"ingredients": ${lines(ingredients)},\n"recipes": ${lines(recipes)}}\n`,
 );
 console.log(`Saved ${recipes.length} recipes and ${ingredients.length} ingredients`);

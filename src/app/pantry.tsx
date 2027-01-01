@@ -15,7 +15,7 @@ export default function PantryScreen() {
   const styles = useStyles();
   const { colors, text } = useTheme();
   const { t, local, language } = useStrings();
-  const { catalog, pantry, togglePantry, clearPantry } = useStore();
+  const { catalog, pantry, togglePantry, setPantry } = useStore();
   const [query, setQuery] = useState('');
   // Selected items come first. The order is fixed on open so rows don't jump when tapped.
   const [ordered] = useState(() => {
@@ -60,7 +60,7 @@ export default function PantryScreen() {
         }}
       />
       <View style={styles.footer}>
-        {pantry.length > 0 && <Button secondary label={t.clear} onPress={clearPantry} />}
+        {pantry.length > 0 && <Button secondary label={t.clear} onPress={() => setPantry([])} />}
         <View style={styles.done}>
           <Button
             label={pantry.length > 0 ? `${t.showRecipes} (${pantry.length})` : t.close}

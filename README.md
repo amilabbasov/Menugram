@@ -2,8 +2,9 @@
 
 "Bu gün nə bişirək?" sualına cavab verən sadə mobil app. Oflayn işləyir, hesab tələb etmir. Reseptlər app-in içindədir və internet olanda Supabase-dən saatda ən çox bir dəfə yenilənir.
 
-- **Bu gün**: əsas yemək, şorba və salat təklifi
-- **Reseptlər**: axtarış, kateqoriyalar və evdə olan ərzaqlara görə seçim
+- **Bu gün**: əsas yemək, şorba və salat təklifi, istəsən vaxta görə
+- **Reseptlər**: axtarış, kateqoriyalar, vaxt, sevimlilər və evdə olan ərzaqlara görə seçim
+- **Siyahı**: reseptlərdən yığılan və paylaşıla bilən alış siyahısı
 - **Tarixçə**: bişirilən yeməklər
 - **Ayarlar**: dil (az, en, ru) və açıq/tünd görünüş, susmaya görə sistemdəki kimi
 
@@ -70,6 +71,8 @@ npx eas-cli build -p all --profile production      # mağazalar üçün
 - `content/`: reseptlərin mənbəyi (az, en, ru)
 - `supabase/`: baza sxemi və `content/`-dən yaradılan data
 - `src/recipes.ts`: axtarış, təsadüfi seçim, ərzaq uyğunluğu
+- `src/shopping.ts`: alış siyahısının məntiqi
+- `src/icons/`: app-in ikonları, `npm run build-icons` yaradır
 - `src/strings.ts`: interfeysin mətnləri üç dildə
 - `src/theme.ts`: açıq və tünd rənglər
 - `src/settings.tsx`: seçilmiş dil və görünüş

@@ -19,7 +19,11 @@ import { TypeIcon } from './TypeIcon';
 
 const CHANGE_SIZE = 48;
 
-type Props = { recipe: Recipe; onChange: () => void };
+type Props = {
+  recipe: Recipe;
+  /** Missing when there is no other dish to offer. */
+  onChange?: () => void;
+};
 
 /** One dish of today's menu. Its text slides and the icon turns when the dish changes. */
 export function DishCard({ recipe, onChange }: Props) {
@@ -64,10 +68,12 @@ export function DishCard({ recipe, onChange }: Props) {
       </Touchable>
       <View style={styles.changeArea}>
         <Touchable
+          disabled={!onChange}
+          accessibilityState={{ disabled: !onChange }}
           accessibilityLabel={`${t.change}: ${t.types[recipe.type]}`}
           onPress={onChange}
           pressedScale={0.88}
-          style={[styles.change, { backgroundColor: color.soft }]}>
+          style={[styles.change, { backgroundColor: color.soft }, !onChange && styles.disabled]}>
           <Animated.View style={turnStyle}>
             <Icon name="refresh" size={22} color={color.strong} />
           </Animated.View>
@@ -101,6 +107,7 @@ const useStyles = themed(({ text }) =>
       justifyContent: 'center',
       pointerEvents: 'box-none',
     },
+    disabled: { opacity: 0.4 },
     change: {
       width: CHANGE_SIZE,
       height: CHANGE_SIZE,

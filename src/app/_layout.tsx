@@ -44,6 +44,7 @@ function Screens() {
         <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
         <Stack.Screen name="recipe/[id]" options={{ title: '' }} />
         <Stack.Screen name="pantry" options={{ title: t.pantry, presentation: 'modal' }} />
+        <Stack.Screen name="add-item" options={{ title: t.addItem, presentation: 'modal' }} />
         <Stack.Screen name="settings" options={{ title: t.settings, presentation: 'modal' }} />
       </Stack>
     </ThemeProvider>

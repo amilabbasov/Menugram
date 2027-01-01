@@ -6,8 +6,10 @@ import subsetFont from 'subset-font';
 
 const icons = {
   Ionicons: [
-    'basket', 'checkmark', 'checkmark-circle', 'chevron-forward', 'ellipse-outline',
-    'refresh', 'search', 'settings-outline', 'trash-outline',
+    'add', 'basket', 'checkmark', 'checkmark-circle', 'chevron-forward', 'close',
+    'ellipse-outline',
+    'heart', 'heart-outline', 'refresh', 'remove', 'search', 'settings-outline', 'share-outline',
+    'trash-outline',
   ],
   MaterialCommunityIcons: ['bowl-mix', 'leaf', 'pot-steam'],
 };
