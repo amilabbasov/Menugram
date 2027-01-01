@@ -35,7 +35,8 @@ export function SettingsProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     loadChoices().then((loaded) => {
       // Native parts, such as the keyboard and the tab bar, follow this too.
-      if (loaded.scheme) Appearance.setColorScheme(loaded.scheme);
+      // Without 'auto', Android misses system changes while the app is open.
+      Appearance.setColorScheme(loaded.scheme ?? 'auto');
       setChoices(loaded);
     });
   }, []);

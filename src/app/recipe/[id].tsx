@@ -1,6 +1,5 @@
 import * as Haptics from 'expo-haptics';
 import { Stack, useLocalSearchParams } from 'expo-router';
-import { StatusBar } from 'expo-status-bar';
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
@@ -14,7 +13,7 @@ import { radius, space, themed, useTheme } from '@/theme';
 
 export default function RecipeScreen() {
   const styles = useStyles();
-  const { text, typeColors } = useTheme();
+  const { colors, text, typeColors } = useTheme();
   const { t, local } = useStrings();
   const { id } = useLocalSearchParams<{ id: string }>();
   const store = useStore();
@@ -39,16 +38,14 @@ export default function RecipeScreen() {
 
   return (
     <SafeAreaView edges={['bottom']} style={styles.screen}>
-      <StatusBar style={color.statusBar} />
       <Stack.Screen
         options={{
-          headerStyle: { backgroundColor: color.background },
-          headerTintColor: color.text,
+          headerStyle: { backgroundColor: color.surface },
           headerRight: () => (
             <IconButton
               icon={isFavorite ? 'heart' : 'heart-outline'}
               label={isFavorite ? t.removeFavorite : t.addFavorite}
-              color={color.text}
+              color={colors.text}
               onPress={() => {
                 Haptics.selectionAsync();
                 store.toggleFavorite(recipe.id);
@@ -58,14 +55,14 @@ export default function RecipeScreen() {
         }}
       />
       <ScrollView contentContainerStyle={styles.content}>
-        <View style={[styles.hero, { backgroundColor: color.background }]}>
-          <Text accessibilityRole="header" style={[text.title, { color: color.text }]}>
+        <View style={[styles.hero, { backgroundColor: color.surface }]}>
+          <Text accessibilityRole="header" style={text.title}>
             {local(recipe.title)}
           </Text>
-          <Text style={[styles.summary, { color: color.text }]}>
+          <Text style={styles.summary}>
             {[t.types[recipe.type], t.cuisines[recipe.cuisine ?? '']].filter(Boolean).join(' · ')}
           </Text>
-          <Text style={[styles.summary, { color: color.text }]}>
+          <Text style={styles.summary}>
             {t.summary(recipe.minutes, recipe.servings)}
           </Text>
         </View>
@@ -88,7 +85,7 @@ export default function RecipeScreen() {
         </Text>
         {local(recipe.steps).map((step, index) => (
           <View key={index} style={styles.step}>
-            <View style={[styles.number, { backgroundColor: color.soft }]}>
+            <View style={[styles.number, { backgroundColor: color.surface }]}>
               <Text style={[styles.numberText, { color: color.strong }]}>{index + 1}</Text>
             </View>
             <Text style={styles.stepText}>{step}</Text>
@@ -106,7 +103,6 @@ export default function RecipeScreen() {
         <Button
           secondary={cooked}
           label={cooked ? `${t.cookedToday} ✓` : t.cooked}
-          color={color}
           onPress={toggleCooked}
         />
       </View>
@@ -128,7 +124,7 @@ const useStyles = themed(({ colors, text }) =>
       borderBottomLeftRadius: radius.l,
       borderBottomRightRadius: radius.l,
     },
-    summary: { ...text.small, fontWeight: '500', marginTop: space.xs },
+    summary: { ...text.small, fontWeight: '500', color: colors.text, marginTop: space.xs },
     heading: { ...text.heading, marginTop: space.xl, marginBottom: space.s },
     ingredient: {
       flexDirection: 'row',

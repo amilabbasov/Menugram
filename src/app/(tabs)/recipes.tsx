@@ -128,7 +128,7 @@ const useStyles = themed(({ text, typeColors }) =>
       gap: 14,
       padding: space.m,
       borderRadius: radius.l,
-      backgroundColor: typeColors.salad.soft,
+      backgroundColor: typeColors.salad.surface,
     },
     pantryTexts: { flex: 1 },
     pantryTitle: { ...text.body, fontWeight: '600', color: typeColors.salad.strong },

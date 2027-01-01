@@ -3,30 +3,30 @@ import { useColorScheme } from 'react-native';
 import type { RecipeType } from './recipes';
 
 type TypeColor = {
-  background: string;
-  text: string;
-  soft: string;
+  /** A quiet tint behind cards, headers and icons. */
+  surface: string;
+  /** Icons and short labels on the surface. */
   strong: string;
-  statusBar: 'light' | 'dark';
 };
 
 const light = {
   colors: {
     background: '#FFFFFF',
-    text: '#1D1917',
-    muted: '#6F6863',
-    line: '#ECE9E7',
-    fill: '#F4F2F1',
-    accent: '#A3213A',
+    text: '#191918',
+    muted: '#6B6A66',
+    line: '#E9E8E4',
+    fill: '#F3F3F0',
+    /** Main buttons are ink, so the dishes bring the only color. */
+    accent: '#191918',
     onAccent: '#FFFFFF',
-    /** The accent for text and icons on the background. */
-    tint: '#A3213A',
+    /** Highlights selected icons and tabs. */
+    tint: '#C8381D',
   },
-  /** Each kind of dish has its own color: pomegranate, saffron and fresh herbs. */
+  /** Each kind of dish has its own color: tomato, butter and fresh herbs. */
   typeColors: {
-    main: { background: '#A3213A', text: '#FFFFFF', soft: '#FBE9EC', strong: '#A3213A', statusBar: 'light' },
-    soup: { background: '#F6B93B', text: '#3A2400', soft: '#FFF2D6', strong: '#8A5600', statusBar: 'dark' },
-    salad: { background: '#1F6B48', text: '#FFFFFF', soft: '#E3F2EA', strong: '#1F6B48', statusBar: 'light' },
+    main: { surface: '#FFDFD4', strong: '#B03218' },
+    soup: { surface: '#FFEBA8', strong: '#7D5200' },
+    salad: { surface: '#D9EEC6', strong: '#2C6527' },
   } as Record<RecipeType, TypeColor>,
 };
 
@@ -34,19 +34,19 @@ type Palette = typeof light;
 
 const dark: Palette = {
   colors: {
-    background: '#141110',
-    text: '#F5F1EF',
-    muted: '#A79E99',
-    line: '#2F2A28',
-    fill: '#272220',
-    accent: '#B32A45',
-    onAccent: '#FFFFFF',
-    tint: '#F58CA0',
+    background: '#121211',
+    text: '#F4F3EF',
+    muted: '#A3A19B',
+    line: '#2C2B29',
+    fill: '#242422',
+    accent: '#F4F3EF',
+    onAccent: '#191918',
+    tint: '#FF9478',
   },
   typeColors: {
-    main: { background: '#98203A', text: '#FFFFFF', soft: '#3E1A22', strong: '#F79BAC', statusBar: 'light' },
-    soup: { background: '#E3A62F', text: '#2E1C00', soft: '#3B2B0E', strong: '#F6C35C', statusBar: 'dark' },
-    salad: { background: '#1F6B48', text: '#FFFFFF', soft: '#16321F', strong: '#86D6AB', statusBar: 'light' },
+    main: { surface: '#45241B', strong: '#FFA48C' },
+    soup: { surface: '#3F3214', strong: '#F7CF66' },
+    salad: { surface: '#25391F', strong: '#A9DC8F' },
   },
 };
 

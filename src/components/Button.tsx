@@ -8,16 +8,14 @@ type Props = {
   label: string;
   onPress: () => void;
   secondary?: boolean;
-  /** Replaces the accent color. */
-  color?: { background: string; text: string };
 };
 
-export function Button({ label, onPress, secondary, color }: Props) {
+export function Button({ label, onPress, secondary }: Props) {
   const styles = useStyles();
   const { colors } = useTheme();
   const tint = secondary
     ? { background: colors.fill, text: colors.text }
-    : (color ?? { background: colors.accent, text: colors.onAccent });
+    : { background: colors.accent, text: colors.onAccent };
 
   return (
     <Touchable onPress={onPress} style={[styles.button, { backgroundColor: tint.background }]}>

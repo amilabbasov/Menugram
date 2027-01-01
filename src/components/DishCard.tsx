@@ -18,6 +18,7 @@ import { Touchable } from './Touchable';
 import { TypeIcon } from './TypeIcon';
 
 const CHANGE_SIZE = 48;
+const PICTURE_SIZE = 116;
 
 type Props = {
   recipe: Recipe;
@@ -28,7 +29,7 @@ type Props = {
 /** One dish of today's menu. Its text slides and the icon turns when the dish changes. */
 export function DishCard({ recipe, onChange }: Props) {
   const styles = useStyles();
-  const { typeColors } = useTheme();
+  const { colors, typeColors } = useTheme();
   const { t, local } = useStrings();
   const color = typeColors[recipe.type];
   const turns = useSharedValue(0);
@@ -45,25 +46,23 @@ export function DishCard({ recipe, onChange }: Props) {
   }));
 
   return (
-    <View>
+    <View style={styles.container}>
       <Touchable
         onPress={() => router.push(`/recipe/${recipe.id}`)}
         pressedScale={0.98}
-        style={[styles.card, { backgroundColor: color.background }]}>
-        <View style={styles.type}>
-          <TypeIcon type={recipe.type} size={18} color={color.text} />
-          <Text style={[styles.label, { color: color.text }]}>{t.types[recipe.type]}</Text>
+        style={[styles.card, { backgroundColor: color.surface }]}>
+        <View style={styles.picture}>
+          <TypeIcon type={recipe.type} size={PICTURE_SIZE} color={color.strong} />
         </View>
+        <Text style={[styles.type, { color: color.strong }]}>{t.types[recipe.type]}</Text>
         <Animated.View
           key={recipe.id}
           entering={FadeInDown.duration(280)}
           exiting={FadeOutUp.duration(140)}>
-          <Text numberOfLines={2} style={[styles.title, { color: color.text }]}>
+          <Text numberOfLines={2} style={styles.title}>
             {local(recipe.title)}
           </Text>
-          <Text style={[styles.label, { color: color.text }]}>
-            {t.summary(recipe.minutes, recipe.servings)}
-          </Text>
+          <Text style={styles.summary}>{t.summary(recipe.minutes, recipe.servings)}</Text>
         </Animated.View>
       </Touchable>
       <View style={styles.changeArea}>
@@ -73,9 +72,9 @@ export function DishCard({ recipe, onChange }: Props) {
           accessibilityLabel={`${t.change}: ${t.types[recipe.type]}`}
           onPress={onChange}
           pressedScale={0.88}
-          style={[styles.change, { backgroundColor: color.soft }, !onChange && styles.disabled]}>
+          style={[styles.change, !onChange && styles.disabled]}>
           <Animated.View style={turnStyle}>
-            <Icon name="refresh" size={22} color={color.strong} />
+            <Icon name="refresh" size={22} color={colors.text} />
           </Animated.View>
         </Touchable>
       </View>
@@ -83,30 +82,25 @@ export function DishCard({ recipe, onChange }: Props) {
   );
 }
 
-const useStyles = themed(({ text }) =>
+const useStyles = themed(({ colors, text }) =>
   StyleSheet.create({
+    // Cards share the free height of the screen.
+    container: { flexGrow: 1 },
     card: {
+      flexGrow: 1,
       // Fits a two-line title, so cards keep their size when the dish changes.
-      minHeight: 134,
-      justifyContent: 'center',
-      gap: space.xs,
-      paddingVertical: space.m,
-      paddingLeft: 20,
-      paddingRight: 20 + CHANGE_SIZE + space.m,
+      minHeight: 148,
+      justifyContent: 'space-between',
+      gap: space.m,
+      padding: 20,
       borderRadius: radius.l,
       overflow: 'hidden',
     },
-    type: { flexDirection: 'row', alignItems: 'center', gap: 6 },
-    label: { ...text.small, fontWeight: '500' },
-    title: { ...text.heading, lineHeight: 27, marginBottom: space.xs },
-    changeArea: {
-      position: 'absolute',
-      top: 0,
-      bottom: 0,
-      right: 20,
-      justifyContent: 'center',
-      pointerEvents: 'box-none',
-    },
+    picture: { position: 'absolute', right: -8, bottom: -16, opacity: 0.13 },
+    type: { ...text.small, fontWeight: '700', marginRight: CHANGE_SIZE },
+    title: { ...text.heading, fontSize: 24, lineHeight: 29, letterSpacing: -0.5 },
+    summary: { ...text.small, fontWeight: '500', color: colors.text, marginTop: space.xs },
+    changeArea: { position: 'absolute', top: 12, right: 12 },
     disabled: { opacity: 0.4 },
     change: {
       width: CHANGE_SIZE,
@@ -114,6 +108,7 @@ const useStyles = themed(({ text }) =>
       alignItems: 'center',
       justifyContent: 'center',
       borderRadius: radius.full,
+      backgroundColor: colors.background,
     },
   }),
 );

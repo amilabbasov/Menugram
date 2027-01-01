@@ -30,7 +30,7 @@ export const RecipeRow = memo(function RecipeRow({ recipe, detail, action, disab
         disabled={disabled}
         onPress={() => router.push(`/recipe/${recipe.id}`)}
         style={({ pressed }) => [styles.main, pressed && styles.pressed]}>
-        <View style={[styles.icon, { backgroundColor: color.soft }]}>
+        <View style={[styles.icon, { backgroundColor: color.surface }]}>
           <TypeIcon type={recipe.type} size={24} color={color.strong} />
         </View>
         <View style={styles.texts}>

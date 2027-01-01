@@ -82,7 +82,7 @@ export default function TodayScreen() {
 
 const useStyles = themed(({ text }) =>
   StyleSheet.create({
-    content: { paddingHorizontal: space.m, paddingBottom: space.l, gap: 12 },
+    content: { flexGrow: 1, paddingHorizontal: space.m, paddingBottom: space.l, gap: 12 },
     header: {
       flexDirection: 'row',
       alignItems: 'center',
