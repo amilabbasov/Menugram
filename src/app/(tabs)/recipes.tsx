@@ -1,6 +1,6 @@
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { router } from 'expo-router';
-import { useMemo, useState } from 'react';
+import { useDeferredValue, useMemo, useState } from 'react';
 import { FlatList, StyleSheet, Text, View } from 'react-native';
 
 import { Chip } from '@/components/Chip';
@@ -25,8 +25,12 @@ export default function RecipesScreen() {
   const [query, setQuery] = useState('');
   const [type, setType] = useState<RecipeType>();
 
+  // Chips and the search box respond at once; the slower list catches up after them.
+  const shownQuery = useDeferredValue(query);
+  const shownType = useDeferredValue(type);
+
   const rows = useMemo(() => {
-    const found = searchRecipes(catalog.recipes, query, type);
+    const found = searchRecipes(catalog.recipes, shownQuery, shownType);
     if (pantry.length === 0) {
       return found.map((recipe) => ({ recipe, detail: summary(recipe) }));
     }
@@ -34,7 +38,7 @@ export default function RecipesScreen() {
       recipe,
       detail: missing.length === 0 ? 'Hamısı var' : `Çatmır: ${missing.join(', ')}`,
     }));
-  }, [catalog, query, type, pantry]);
+  }, [catalog, shownQuery, shownType, pantry]);
 
   return (
     <FlatList

@@ -12,9 +12,9 @@ export default function HistoryScreen() {
   const padding = useTabPadding();
   const { history, getRecipe, removeFromHistory } = useStore();
 
-  const sections: { day: string; data: Recipe[] }[] = [];
-  for (const { recipeId, day } of history) {
-    const recipe = getRecipe(recipeId);
+  const sections: { day: string; data: Pick<Recipe, 'id' | 'type' | 'title'>[] }[] = [];
+  for (const { recipeId, day, title, type } of history) {
+    const recipe = getRecipe(recipeId) ?? (title && type && { id: recipeId, title, type });
     if (!recipe) continue;
     const section = sections.find((item) => item.day === day);
     if (section) section.data.push(recipe);
@@ -45,6 +45,7 @@ export default function HistoryScreen() {
         <RecipeRow
           recipe={item}
           detail={typeLabels[item.type]}
+          disabled={!getRecipe(item.id)}
           action={
             <IconButton
               icon="trash-outline"

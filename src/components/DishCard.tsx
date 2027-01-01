@@ -16,6 +16,8 @@ import { radius, space, text, typeColors } from '@/theme';
 import { Touchable } from './Touchable';
 import { TypeIcon } from './TypeIcon';
 
+const CHANGE_SIZE = 48;
+
 type Props = { recipe: Recipe; onChange: () => void };
 
 /** One dish of today's menu. Its text slides and the icon turns when the dish changes. */
@@ -41,7 +43,7 @@ export function DishCard({ recipe, onChange }: Props) {
         pressedScale={0.98}
         style={[styles.card, { backgroundColor: color.background }]}>
         <View style={styles.type}>
-          <TypeIcon type={recipe.type} size={20} color={color.text} />
+          <TypeIcon type={recipe.type} size={18} color={color.text} />
           <Text style={[styles.label, { color: color.text }]}>{typeLabels[recipe.type]}</Text>
         </View>
         <Animated.View
@@ -54,37 +56,47 @@ export function DishCard({ recipe, onChange }: Props) {
           <Text style={[styles.label, { color: color.text }]}>{summary(recipe)}</Text>
         </Animated.View>
       </Touchable>
-      <Touchable
-        accessibilityLabel={`Dəyiş: ${typeLabels[recipe.type]}`}
-        onPress={onChange}
-        pressedScale={0.88}
-        style={[styles.change, { backgroundColor: color.soft }]}>
-        <Animated.View style={turnStyle}>
-          <Ionicons name="refresh" size={22} color={color.strong} />
-        </Animated.View>
-      </Touchable>
+      <View style={styles.changeArea}>
+        <Touchable
+          accessibilityLabel={`Dəyiş: ${typeLabels[recipe.type]}`}
+          onPress={onChange}
+          pressedScale={0.88}
+          style={[styles.change, { backgroundColor: color.soft }]}>
+          <Animated.View style={turnStyle}>
+            <Ionicons name="refresh" size={22} color={color.strong} />
+          </Animated.View>
+        </Touchable>
+      </View>
     </View>
   );
 }
 
 const styles = StyleSheet.create({
   card: {
-    minHeight: 152,
-    justifyContent: 'space-between',
-    gap: space.m,
-    padding: 20,
+    // Fits a two-line title, so cards keep their size when the dish changes.
+    minHeight: 134,
+    justifyContent: 'center',
+    gap: space.xs,
+    paddingVertical: space.m,
+    paddingLeft: 20,
+    paddingRight: 20 + CHANGE_SIZE + space.m,
     borderRadius: radius.l,
     overflow: 'hidden',
   },
-  type: { flexDirection: 'row', alignItems: 'center', gap: space.s, paddingRight: 52 },
+  type: { flexDirection: 'row', alignItems: 'center', gap: 6 },
   label: { ...text.small, fontWeight: '500' },
-  title: { ...text.heading, fontSize: 26, lineHeight: 31, marginBottom: 2 },
-  change: {
+  title: { ...text.heading, lineHeight: 27, marginBottom: space.xs },
+  changeArea: {
     position: 'absolute',
-    top: 14,
-    right: 14,
-    width: 46,
-    height: 46,
+    top: 0,
+    bottom: 0,
+    right: 20,
+    justifyContent: 'center',
+    pointerEvents: 'box-none',
+  },
+  change: {
+    width: CHANGE_SIZE,
+    height: CHANGE_SIZE,
     alignItems: 'center',
     justifyContent: 'center',
     borderRadius: radius.full,

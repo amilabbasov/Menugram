@@ -1,23 +1,31 @@
 import { router } from 'expo-router';
-import type { ReactNode } from 'react';
-import { StyleSheet, Text, View } from 'react-native';
+import { memo, type ReactNode } from 'react';
+import { Pressable, StyleSheet, Text, View } from 'react-native';
 
 import type { Recipe } from '@/recipes';
 import { radius, space, text, typeColors } from '@/theme';
 
-import { Touchable } from './Touchable';
 import { TypeIcon } from './TypeIcon';
 
-type Props = { recipe: Recipe; detail: string; action?: ReactNode };
+type Props = {
+  recipe: Pick<Recipe, 'id' | 'type' | 'title'>;
+  detail: string;
+  action?: ReactNode;
+  /** For a recipe that can no longer be opened. */
+  disabled?: boolean;
+};
 
-export function RecipeRow({ recipe, detail, action }: Props) {
+/** Memoized, so a list only renders the rows that changed. */
+export const RecipeRow = memo(function RecipeRow({ recipe, detail, action, disabled }: Props) {
   const color = typeColors[recipe.type];
   return (
     <View style={styles.row}>
-      <Touchable
+      {/* Not a Touchable: an animated style per row makes long lists slow to render. */}
+      <Pressable
+        accessibilityRole="button"
+        disabled={disabled}
         onPress={() => router.push(`/recipe/${recipe.id}`)}
-        pressedScale={0.98}
-        style={styles.main}>
+        style={({ pressed }) => [styles.main, pressed && styles.pressed]}>
         <View style={[styles.icon, { backgroundColor: color.soft }]}>
           <TypeIcon type={recipe.type} size={24} color={color.strong} />
         </View>
@@ -25,15 +33,16 @@ export function RecipeRow({ recipe, detail, action }: Props) {
           <Text style={styles.title}>{recipe.title.az}</Text>
           <Text style={text.small}>{detail}</Text>
         </View>
-      </Touchable>
+      </Pressable>
       {action}
     </View>
   );
-}
+});
 
 const styles = StyleSheet.create({
   row: { flexDirection: 'row', alignItems: 'center' },
   main: { flex: 1, flexDirection: 'row', alignItems: 'center', gap: 14, paddingVertical: 10 },
+  pressed: { opacity: 0.5 },
   icon: {
     width: 52,
     height: 52,

@@ -25,7 +25,7 @@ export default function RecipeScreen() {
       removeFromHistory(recipe.id, dayKey());
     } else {
       Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success);
-      addToHistory(recipe.id);
+      addToHistory(recipe);
     }
   };
 

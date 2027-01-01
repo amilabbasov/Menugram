@@ -10,7 +10,20 @@ const STORAGE_KEY = 'menugram';
 const REPEAT_AFTER_DAYS = 7;
 
 type Menu = Record<RecipeType, number>;
-type HistoryEntry = { recipeId: number; day: string };
+type HistoryEntry = {
+  recipeId: number;
+  day: string;
+  /** Copied from the recipe, so the entry outlives a recipe removed from the catalog. */
+  title?: Recipe['title'];
+  type?: RecipeType;
+};
+
+const historyEntry = ({ id, title, type }: Recipe, day: string): HistoryEntry => ({
+  recipeId: id,
+  day,
+  title,
+  type,
+});
 
 type State = {
   menu: Menu;
@@ -54,7 +67,11 @@ function restore({ ingredients, recipes }: Catalog, saved: string | null): State
   return forToday(recipes, {
     menu: menuIsValid ? menu : newMenu(recipes, history),
     menuDay: (menuIsValid && parsed.menuDay) || dayKey(),
-    history,
+    // Entries saved by earlier versions have no title yet.
+    history: history.map((entry) => {
+      const recipe = recipes.find(({ id }) => id === entry.recipeId);
+      return recipe && !entry.title ? historyEntry(recipe, entry.day) : entry;
+    }),
     pantry: pantry.filter((id) => ingredients.some((ingredient) => ingredient.id === id)),
   });
 }
@@ -77,8 +94,8 @@ function storeValue(
         menu: { ...s.menu, [type]: pick(recipes, type, s.history, s.menu[type]) },
       })),
     changeMenu: () => setState((s) => ({ ...s, menu: newMenu(recipes, s.history, s.menu) })),
-    addToHistory: (recipeId: number) =>
-      setState((s) => ({ ...s, history: [{ recipeId, day: dayKey() }, ...s.history] })),
+    addToHistory: (recipe: Recipe) =>
+      setState((s) => ({ ...s, history: [historyEntry(recipe, dayKey()), ...s.history] })),
     removeFromHistory: (recipeId: number, day: string) =>
       setState((s) => ({
         ...s,
@@ -115,7 +132,9 @@ export function StoreProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     if (!catalog) return;
     const subscription = AppState.addEventListener('change', (status) => {
-      if (status === 'active') setState((s) => s && forToday(catalog.recipes, s));
+      if (status !== 'active') return;
+      setState((s) => s && forToday(catalog.recipes, s));
+      refreshCatalog();
     });
     return () => subscription.remove();
   }, [catalog]);

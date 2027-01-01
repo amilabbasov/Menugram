@@ -56,6 +56,7 @@ export function searchRecipes(recipes: Recipe[], query: string, type?: RecipeTyp
   const needle = normalize(query);
   return recipes.filter((recipe) => {
     if (type && recipe.type !== type) return false;
+    if (!needle) return true;
     const searchable = [recipe.title.az, typeLabels[recipe.type], cuisineLabel(recipe) ?? ''];
     return searchable.some((value) => normalize(value).includes(needle));
   });

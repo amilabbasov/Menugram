@@ -48,6 +48,18 @@ npm run lint
 npm test
 ```
 
+## Build
+
+[EAS Build](https://docs.expo.dev/build/introduction/) istifadə olunur, profillər `eas.json`-dadır:
+
+```sh
+npx eas-cli build -p android --profile preview     # telefona birbaşa qurulan APK
+npx eas-cli build -p ios --profile simulator       # iOS simulyatoru üçün
+npx eas-cli build -p all --profile production      # mağazalar üçün
+```
+
+`.env.local` build-ə düşmür. Supabase ünvanı və açarı EAS-dadır, dəyişəndə orada da yenilə: `npx eas-cli env:set`.
+
 ## Struktur
 
 - `src/app/`: ekranlar (Expo Router)
