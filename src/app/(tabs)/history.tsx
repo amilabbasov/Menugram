@@ -3,12 +3,16 @@ import { SectionList, StyleSheet, Text } from 'react-native';
 import { IconButton } from '@/components/IconButton';
 import { RecipeRow } from '@/components/RecipeRow';
 import { dayLabel } from '@/dates';
-import { type Recipe, typeLabels } from '@/recipes';
+import type { Recipe } from '@/recipes';
+import { useStrings } from '@/settings';
 import { useStore } from '@/store';
-import { colors, space, text } from '@/theme';
+import { space, themed, useTheme } from '@/theme';
 import { useTabPadding } from '@/useTabPadding';
 
 export default function HistoryScreen() {
+  const styles = useStyles();
+  const { text } = useTheme();
+  const { t, local } = useStrings();
   const padding = useTabPadding();
   const { history, getRecipe, removeFromHistory } = useStore();
 
@@ -30,26 +34,26 @@ export default function HistoryScreen() {
       stickySectionHeadersEnabled={false}
       ListHeaderComponent={
         <Text accessibilityRole="header" style={text.title}>
-          Tarixçə
+          {t.history}
         </Text>
       }
       ListEmptyComponent={
         <Text style={styles.empty}>
-          Hələ heç nə yoxdur. Resepti açıb “Bişirdim” düyməsinə bas, burada görünəcək.
+          {t.historyEmpty}
         </Text>
       }
       renderSectionHeader={({ section }) => (
-        <Text style={styles.day}>{dayLabel(section.day)}</Text>
+        <Text style={styles.day}>{dayLabel(section.day, t)}</Text>
       )}
       renderItem={({ item, section }) => (
         <RecipeRow
           recipe={item}
-          detail={typeLabels[item.type]}
+          detail={t.types[item.type]}
           disabled={!getRecipe(item.id)}
           action={
             <IconButton
               icon="trash-outline"
-              label={`Tarixçədən sil: ${item.title.az}`}
+              label={`${t.removeFromHistory}: ${local(item.title)}`}
               onPress={() => removeFromHistory(item.id, section.day)}
             />
           }
@@ -59,8 +63,10 @@ export default function HistoryScreen() {
   );
 }
 
-const styles = StyleSheet.create({
-  content: { padding: space.m },
-  day: { ...text.heading, marginTop: space.l, marginBottom: space.xs },
-  empty: { ...text.body, color: colors.muted, marginTop: space.m },
-});
+const useStyles = themed(({ colors, text }) =>
+  StyleSheet.create({
+    content: { padding: space.m },
+    day: { ...text.heading, marginTop: space.l, marginBottom: space.xs },
+    empty: { ...text.body, color: colors.muted, marginTop: space.m },
+  }),
+);

@@ -5,6 +5,7 @@
 - **Bu gün**: əsas yemək, şorba və salat təklifi
 - **Reseptlər**: axtarış, kateqoriyalar və evdə olan ərzaqlara görə seçim
 - **Tarixçə**: bişirilən yeməklər
+- **Ayarlar**: dil (az, en, ru) və açıq/tünd görünüş, susmaya görə sistemdəki kimi
 
 ## İşə salmaq
 
@@ -69,4 +70,7 @@ npx eas-cli build -p all --profile production      # mağazalar üçün
 - `content/`: reseptlərin mənbəyi (az, en, ru)
 - `supabase/`: baza sxemi və `content/`-dən yaradılan data
 - `src/recipes.ts`: axtarış, təsadüfi seçim, ərzaq uyğunluğu
+- `src/strings.ts`: interfeysin mətnləri üç dildə
+- `src/theme.ts`: açıq və tünd rənglər
+- `src/settings.tsx`: seçilmiş dil və görünüş
 - `src/store.tsx`: telefonda saxlanan məlumat (AsyncStorage)

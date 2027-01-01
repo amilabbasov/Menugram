@@ -1,12 +1,13 @@
 import { StyleSheet, Text } from 'react-native';
 
-import { colors, radius, text } from '@/theme';
+import { radius, themed } from '@/theme';
 
 import { Touchable } from './Touchable';
 
 type Props = { label: string; selected: boolean; onPress: () => void };
 
 export function Chip({ label, selected, onPress }: Props) {
+  const styles = useStyles();
   return (
     <Touchable
       accessibilityState={{ selected }}
@@ -18,15 +19,17 @@ export function Chip({ label, selected, onPress }: Props) {
   );
 }
 
-const styles = StyleSheet.create({
-  chip: {
-    minHeight: 40,
-    paddingHorizontal: 16,
-    justifyContent: 'center',
-    borderRadius: radius.full,
-    backgroundColor: colors.fill,
-  },
-  selected: { backgroundColor: colors.text },
-  label: { ...text.small, fontWeight: '600', color: colors.text },
-  selectedLabel: { color: colors.background },
-});
+const useStyles = themed(({ colors, text }) =>
+  StyleSheet.create({
+    chip: {
+      minHeight: 40,
+      paddingHorizontal: 16,
+      justifyContent: 'center',
+      borderRadius: radius.full,
+      backgroundColor: colors.fill,
+    },
+    selected: { backgroundColor: colors.text },
+    label: { ...text.small, fontWeight: '600', color: colors.text },
+    selectedLabel: { color: colors.background },
+  }),
+);

@@ -6,16 +6,19 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { Button } from '@/components/Button';
 import { dayKey } from '@/dates';
-import { cuisineLabel, summary, typeLabels } from '@/recipes';
+import { useStrings } from '@/settings';
 import { useStore } from '@/store';
-import { colors, radius, space, text, typeColors } from '@/theme';
+import { radius, space, themed, useTheme } from '@/theme';
 
 export default function RecipeScreen() {
+  const styles = useStyles();
+  const { text, typeColors } = useTheme();
+  const { t, local } = useStrings();
   const { id } = useLocalSearchParams<{ id: string }>();
   const { getRecipe, isCookedToday, addToHistory, removeFromHistory } = useStore();
   const recipe = getRecipe(Number(id));
 
-  if (!recipe) return <Text style={styles.notFound}>Resept tapılmadı.</Text>;
+  if (!recipe) return <Text style={styles.notFound}>{t.recipeNotFound}</Text>;
 
   const cooked = isCookedToday(recipe.id);
   const color = typeColors[recipe.type];
@@ -41,28 +44,30 @@ export default function RecipeScreen() {
       <ScrollView contentContainerStyle={styles.content}>
         <View style={[styles.hero, { backgroundColor: color.background }]}>
           <Text accessibilityRole="header" style={[text.title, { color: color.text }]}>
-            {recipe.title.az}
+            {local(recipe.title)}
           </Text>
           <Text style={[styles.summary, { color: color.text }]}>
-            {[typeLabels[recipe.type], cuisineLabel(recipe)].filter(Boolean).join(' · ')}
+            {[t.types[recipe.type], t.cuisines[recipe.cuisine ?? '']].filter(Boolean).join(' · ')}
           </Text>
-          <Text style={[styles.summary, { color: color.text }]}>{summary(recipe)}</Text>
+          <Text style={[styles.summary, { color: color.text }]}>
+            {t.summary(recipe.minutes, recipe.servings)}
+          </Text>
         </View>
 
         <Text accessibilityRole="header" style={styles.heading}>
-          Ərzaqlar
+          {t.ingredients}
         </Text>
         {recipe.ingredients.map(({ name, amount }, index) => (
           <View key={index} style={styles.ingredient}>
-            <Text style={styles.name}>{name.az}</Text>
-            <Text style={styles.amount}>{amount.az}</Text>
+            <Text style={styles.name}>{local(name)}</Text>
+            <Text style={styles.amount}>{local(amount)}</Text>
           </View>
         ))}
 
         <Text accessibilityRole="header" style={styles.heading}>
-          Hazırlanması
+          {t.steps}
         </Text>
-        {recipe.steps.az.map((step, index) => (
+        {local(recipe.steps).map((step, index) => (
           <View key={index} style={styles.step}>
             <View style={[styles.number, { backgroundColor: color.soft }]}>
               <Text style={[styles.numberText, { color: color.strong }]}>{index + 1}</Text>
@@ -74,7 +79,7 @@ export default function RecipeScreen() {
       <View style={styles.footer}>
         <Button
           secondary={cooked}
-          label={cooked ? 'Bu gün bişirilib ✓' : 'Bişirdim'}
+          label={cooked ? `${t.cookedToday} ✓` : t.cooked}
           color={color}
           onPress={toggleCooked}
         />
@@ -83,40 +88,42 @@ export default function RecipeScreen() {
   );
 }
 
-const styles = StyleSheet.create({
-  screen: { flex: 1 },
-  content: { paddingHorizontal: space.m, paddingBottom: space.m },
-  hero: {
-    marginHorizontal: -space.m,
-    // Keeps the color behind the title when the page is pulled down.
-    marginTop: -600,
-    paddingTop: 600 + space.s,
-    paddingHorizontal: 20,
-    paddingBottom: space.l,
-    borderBottomLeftRadius: radius.l,
-    borderBottomRightRadius: radius.l,
-  },
-  summary: { ...text.small, fontWeight: '500', marginTop: space.xs },
-  heading: { ...text.heading, marginTop: space.xl, marginBottom: space.s },
-  ingredient: {
-    flexDirection: 'row',
-    gap: space.m,
-    paddingVertical: 10,
-    borderBottomWidth: StyleSheet.hairlineWidth,
-    borderColor: colors.line,
-  },
-  name: { ...text.body, flex: 1 },
-  amount: { ...text.body, flexShrink: 1, color: colors.muted, textAlign: 'right' },
-  step: { flexDirection: 'row', gap: 14, paddingVertical: 10 },
-  number: {
-    minWidth: 30,
-    height: 30,
-    alignItems: 'center',
-    justifyContent: 'center',
-    borderRadius: radius.full,
-  },
-  numberText: { ...text.small, fontWeight: '700' },
-  stepText: { ...text.body, flex: 1, marginTop: 3 },
-  footer: { padding: space.m, paddingBottom: space.s },
-  notFound: { ...text.body, padding: space.l, textAlign: 'center' },
-});
+const useStyles = themed(({ colors, text }) =>
+  StyleSheet.create({
+    screen: { flex: 1 },
+    content: { paddingHorizontal: space.m, paddingBottom: space.m },
+    hero: {
+      marginHorizontal: -space.m,
+      // Keeps the color behind the title when the page is pulled down.
+      marginTop: -600,
+      paddingTop: 600 + space.s,
+      paddingHorizontal: 20,
+      paddingBottom: space.l,
+      borderBottomLeftRadius: radius.l,
+      borderBottomRightRadius: radius.l,
+    },
+    summary: { ...text.small, fontWeight: '500', marginTop: space.xs },
+    heading: { ...text.heading, marginTop: space.xl, marginBottom: space.s },
+    ingredient: {
+      flexDirection: 'row',
+      gap: space.m,
+      paddingVertical: 10,
+      borderBottomWidth: StyleSheet.hairlineWidth,
+      borderColor: colors.line,
+    },
+    name: { ...text.body, flex: 1 },
+    amount: { ...text.body, flexShrink: 1, color: colors.muted, textAlign: 'right' },
+    step: { flexDirection: 'row', gap: 14, paddingVertical: 10 },
+    number: {
+      minWidth: 30,
+      height: 30,
+      alignItems: 'center',
+      justifyContent: 'center',
+      borderRadius: radius.full,
+    },
+    numberText: { ...text.small, fontWeight: '700' },
+    stepText: { ...text.body, flex: 1, marginTop: 3 },
+    footer: { padding: space.m, paddingBottom: space.s },
+    notFound: { ...text.body, padding: space.l, textAlign: 'center' },
+  }),
+);

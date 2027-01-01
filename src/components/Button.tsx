@@ -1,6 +1,6 @@
 import { StyleSheet, Text } from 'react-native';
 
-import { colors, radius, space, text } from '@/theme';
+import { radius, space, themed, useTheme } from '@/theme';
 
 import { Touchable } from './Touchable';
 
@@ -13,6 +13,8 @@ type Props = {
 };
 
 export function Button({ label, onPress, secondary, color }: Props) {
+  const styles = useStyles();
+  const { colors } = useTheme();
   const tint = secondary
     ? { background: colors.fill, text: colors.text }
     : (color ?? { background: colors.accent, text: colors.onAccent });
@@ -24,13 +26,15 @@ export function Button({ label, onPress, secondary, color }: Props) {
   );
 }
 
-const styles = StyleSheet.create({
-  button: {
-    minHeight: 54,
-    paddingHorizontal: space.l,
-    alignItems: 'center',
-    justifyContent: 'center',
-    borderRadius: radius.full,
-  },
-  label: { ...text.body, fontWeight: '600' },
-});
+const useStyles = themed(({ text }) =>
+  StyleSheet.create({
+    button: {
+      minHeight: 54,
+      paddingHorizontal: space.l,
+      alignItems: 'center',
+      justifyContent: 'center',
+      borderRadius: radius.full,
+    },
+    label: { ...text.body, fontWeight: '600' },
+  }),
+);

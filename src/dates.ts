@@ -1,7 +1,4 @@
-const months = [
-  'yanvar', 'fevral', 'mart', 'aprel', 'may', 'iyun',
-  'iyul', 'avqust', 'sentyabr', 'oktyabr', 'noyabr', 'dekabr',
-];
+import type { Strings } from './strings';
 
 /** Local calendar day as YYYY-MM-DD. */
 export function dayKey(date = new Date()) {
@@ -16,10 +13,10 @@ export function daysAgo(count: number) {
   return dayKey(date);
 }
 
-export function dayLabel(key: string) {
-  if (key === dayKey()) return 'Bu gün';
-  if (key === daysAgo(1)) return 'Dünən';
+export function dayLabel(key: string, t: Strings) {
+  if (key === dayKey()) return t.today;
+  if (key === daysAgo(1)) return t.yesterday;
   const [year, month, day] = key.split('-').map(Number);
-  const label = `${day} ${months[month - 1]}`;
+  const label = `${day} ${t.months[month - 1]}`;
   return year === new Date().getFullYear() ? label : `${label} ${year}`;
 }

@@ -5,7 +5,7 @@
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "automatic",
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.menugram.app",
@@ -30,6 +30,16 @@
           "image": "./assets/splash-icon.png",
           "imageWidth": 160,
           "backgroundColor": "#A3213A"
+        }
+      ],
+      [
+        "expo-localization",
+        {
+          "supportedLocales": [
+            "az",
+            "en",
+            "ru"
+          ]
         }
       ]
     ],

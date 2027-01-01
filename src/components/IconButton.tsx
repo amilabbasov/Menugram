@@ -1,21 +1,22 @@
-import Ionicons from '@expo/vector-icons/Ionicons';
 import type { ComponentProps } from 'react';
 import { StyleSheet } from 'react-native';
 
-import { colors } from '@/theme';
+import { useTheme } from '@/theme';
 
+import { Icon } from './Icon';
 import { Touchable } from './Touchable';
 
 type Props = {
-  icon: ComponentProps<typeof Ionicons>['name'];
+  icon: ComponentProps<typeof Icon>['name'];
   label: string;
   onPress: () => void;
 };
 
 export function IconButton({ icon, label, onPress }: Props) {
+  const { colors } = useTheme();
   return (
     <Touchable accessibilityLabel={label} onPress={onPress} pressedScale={0.85} style={styles.button}>
-      <Ionicons name={icon} size={20} color={colors.muted} />
+      <Icon name={icon} size={20} color={colors.muted} />
     </Touchable>
   );
 }

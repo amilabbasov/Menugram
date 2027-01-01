@@ -1,25 +1,24 @@
-import Ionicons from '@expo/vector-icons/Ionicons';
 import { router } from 'expo-router';
 import { useDeferredValue, useMemo, useState } from 'react';
 import { FlatList, StyleSheet, Text, View } from 'react-native';
 
 import { Chip } from '@/components/Chip';
+import { Icon } from '@/components/Icon';
 import { RecipeRow } from '@/components/RecipeRow';
 import { SearchInput } from '@/components/SearchInput';
 import { Touchable } from '@/components/Touchable';
-import { matchPantry, type RecipeType, searchRecipes, summary } from '@/recipes';
+import { matchPantry, type RecipeType, recipeTypes, searchRecipes } from '@/recipes';
+import { useStrings } from '@/settings';
 import { useStore } from '@/store';
-import { radius, space, text, typeColors } from '@/theme';
+import { radius, space, themed, useTheme } from '@/theme';
 import { useTabPadding } from '@/useTabPadding';
 
-const filters: { label: string; type?: RecipeType }[] = [
-  { label: 'Hamısı' },
-  { label: 'Əsas', type: 'main' },
-  { label: 'Şorba', type: 'soup' },
-  { label: 'Salat', type: 'salad' },
-];
+const filters = [undefined, ...recipeTypes];
 
 export default function RecipesScreen() {
+  const styles = useStyles();
+  const { text, typeColors } = useTheme();
+  const { t, local } = useStrings();
   const padding = useTabPadding();
   const { catalog, pantry } = useStore();
   const [query, setQuery] = useState('');
@@ -32,13 +31,16 @@ export default function RecipesScreen() {
   const rows = useMemo(() => {
     const found = searchRecipes(catalog.recipes, shownQuery, shownType);
     if (pantry.length === 0) {
-      return found.map((recipe) => ({ recipe, detail: summary(recipe) }));
+      return found.map((recipe) => ({
+        recipe,
+        detail: t.summary(recipe.minutes, recipe.servings),
+      }));
     }
     return matchPantry(found, pantry, catalog.ingredients).map(({ recipe, missing }) => ({
       recipe,
-      detail: missing.length === 0 ? 'Hamısı var' : `Çatmır: ${missing.join(', ')}`,
+      detail: missing.length === 0 ? t.haveAll : `${t.missing}: ${missing.map(local).join(', ')}`,
     }));
-  }, [catalog, shownQuery, shownType, pantry]);
+  }, [catalog, shownQuery, shownType, pantry, t, local]);
 
   return (
     <FlatList
@@ -52,16 +54,16 @@ export default function RecipesScreen() {
       ListHeaderComponent={
         <View style={styles.header}>
           <Text accessibilityRole="header" style={text.title}>
-            Reseptlər
+            {t.recipes}
           </Text>
-          <SearchInput value={query} onChangeText={setQuery} placeholder="Resept axtar" />
+          <SearchInput value={query} onChangeText={setQuery} placeholder={t.searchRecipes} />
           <View style={styles.filters}>
             {filters.map((filter) => (
               <Chip
-                key={filter.label}
-                label={filter.label}
-                selected={type === filter.type}
-                onPress={() => setType(filter.type)}
+                key={filter ?? 'all'}
+                label={t.filters[filter ?? 'all']}
+                selected={type === filter}
+                onPress={() => setType(filter)}
               />
             ))}
           </View>
@@ -69,38 +71,38 @@ export default function RecipesScreen() {
             onPress={() => router.push('/pantry')}
             pressedScale={0.98}
             style={styles.pantry}>
-            <Ionicons name="basket" size={26} color={typeColors.salad.strong} />
+            <Icon name="basket" size={26} color={typeColors.salad.strong} />
             <View style={styles.pantryTexts}>
-              <Text style={styles.pantryTitle}>Evdə nə var?</Text>
+              <Text style={styles.pantryTitle}>{t.pantry}</Text>
               <Text style={styles.pantryDetail}>
-                {pantry.length > 0
-                  ? `${pantry.length} ərzaq seçilib`
-                  : 'Ərzaqları seç, uyğun reseptləri gör'}
+                {pantry.length > 0 ? t.pantryCount(pantry.length) : t.pantryHint}
               </Text>
             </View>
-            <Ionicons name="chevron-forward" size={20} color={typeColors.salad.strong} />
+            <Icon name="chevron-forward" size={20} color={typeColors.salad.strong} />
           </Touchable>
         </View>
       }
-      ListEmptyComponent={<Text style={styles.empty}>Uyğun resept tapılmadı.</Text>}
+      ListEmptyComponent={<Text style={styles.empty}>{t.noRecipes}</Text>}
     />
   );
 }
 
-const styles = StyleSheet.create({
-  content: { paddingHorizontal: space.m, paddingBottom: space.l },
-  header: { gap: space.m, marginBottom: space.s },
-  filters: { flexDirection: 'row', flexWrap: 'wrap', gap: space.s },
-  pantry: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 14,
-    padding: space.m,
-    borderRadius: radius.l,
-    backgroundColor: typeColors.salad.soft,
-  },
-  pantryTexts: { flex: 1 },
-  pantryTitle: { ...text.body, fontWeight: '600', color: typeColors.salad.strong },
-  pantryDetail: { ...text.small, color: typeColors.salad.strong },
-  empty: { ...text.small, paddingVertical: space.l, textAlign: 'center' },
-});
+const useStyles = themed(({ text, typeColors }) =>
+  StyleSheet.create({
+    content: { paddingHorizontal: space.m, paddingBottom: space.l },
+    header: { gap: space.m, marginBottom: space.s },
+    filters: { flexDirection: 'row', flexWrap: 'wrap', gap: space.s },
+    pantry: {
+      flexDirection: 'row',
+      alignItems: 'center',
+      gap: 14,
+      padding: space.m,
+      borderRadius: radius.l,
+      backgroundColor: typeColors.salad.soft,
+    },
+    pantryTexts: { flex: 1 },
+    pantryTitle: { ...text.body, fontWeight: '600', color: typeColors.salad.strong },
+    pantryDetail: { ...text.small, color: typeColors.salad.strong },
+    empty: { ...text.small, paddingVertical: space.l, textAlign: 'center' },
+  }),
+);

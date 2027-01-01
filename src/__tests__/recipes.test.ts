@@ -9,6 +9,7 @@ import {
   type Recipe,
   searchRecipes,
 } from '../recipes';
+import { languages } from '../strings';
 
 jest.mock('@react-native-async-storage/async-storage', () =>
   jest.requireActual('@react-native-async-storage/async-storage/jest/async-storage-mock'),
@@ -51,6 +52,24 @@ test('bundled catalog is complete', () => {
   }
 });
 
+test('bundled catalog is translated', () => {
+  for (const language of languages) {
+    expect(ingredients.filter((item) => !item.name[language])).toEqual([]);
+    for (const r of recipes) {
+      expect(r.title[language]).toBeTruthy();
+      expect(r.steps[language]).toHaveLength(r.steps.az.length);
+      expect(r.ingredients.every((i) => i.name[language] && i.amount[language])).toBe(true);
+    }
+  }
+});
+
+test('search works in every language', () => {
+  const georgian = recipes.filter((r) => r.cuisine === 'georgian');
+  for (const query of ['gürcü', 'georgia', 'ГРУЗИЯ']) {
+    expect(searchRecipes(recipes, query)).toEqual(expect.arrayContaining(georgian));
+  }
+});
+
 test('incomplete downloads are rejected', () => {
   expect(isCatalog(null)).toBe(false);
   expect(isCatalog({ ingredients: [], recipes: [] })).toBe(false);
@@ -78,7 +97,7 @@ test('pantry match lists missing ingredients, fewest first', () => {
     recipe(3, ['apple']),
   ];
   const found = matchPantry(list, ['rice'], pantryItems);
-  expect(found.map((m) => [m.recipe.id, m.missing])).toEqual([
+  expect(found.map((m) => [m.recipe.id, m.missing.map((name) => name.az)])).toEqual([
     [2, []],
     [1, ['onion', 'potato']],
   ]);
@@ -90,6 +109,6 @@ test('one alternative is enough', () => {
 });
 
 test('pantry choices leave out staples and unused ingredients', () => {
-  const choices = pantryChoices({ ingredients: pantryItems, recipes: [recipe(1, ['rice'], ['salt'])] });
+  const choices = pantryChoices({ ingredients: pantryItems, recipes: [recipe(1, ['rice'], ['salt'])] }, 'az');
   expect(choices.map((item) => item.id)).toEqual(['rice']);
 });

@@ -1,0 +1,18 @@
+{
+  "Ionicons": {
+    "basket": 61819,
+    "checkmark": 61981,
+    "checkmark-circle": 61982,
+    "chevron-forward": 62011,
+    "ellipse-outline": 62156,
+    "refresh": 62740,
+    "search": 62815,
+    "settings-outline": 62828,
+    "trash-outline": 62966
+  },
+  "MaterialCommunityIcons": {
+    "bowl-mix": 984599,
+    "leaf": 983850,
+    "pot-steam": 984666
+  }
+}
