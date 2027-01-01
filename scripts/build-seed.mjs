@@ -44,6 +44,7 @@ const words = {
   'tomato-paste': ['tomato paste'],
   'white-cheese': ['cheese'],
   suluguni: ['cheese'],
+  zucchini: ['courgette'],
   cilantro: ['cilantro', 'herbs', 'greens'],
   dill: ['dill', 'herbs', 'greens'],
   mint: ['mint', 'herbs', 'greens'],
@@ -98,7 +99,10 @@ for (const recipe of recipes) {
 
   // Food safety.
   if (ids.includes('chicken') && !steps.includes('74°C')) report('chicken without 74°C');
-  if (ids.includes('red-beans') && !/boil hard for 10 minutes/.test(steps)) report('beans need a hard boil');
+  const rawBeans = recipe.ingredients.some(
+    (item) => item.any.includes('red-beans') && !/canned/.test(item.name.en),
+  );
+  if (rawBeans && !/boil hard for 10 minutes/.test(steps)) report('beans need a hard boil');
 }
 
 if (problems.length > 0) {
@@ -109,7 +113,7 @@ if (problems.length > 0) {
 const text = (value) => (value === null ? 'null' : `'${String(value).replaceAll("'", "''")}'`);
 const json = (value) => text(JSON.stringify(value));
 const insert = (table, columns, rows) =>
-  `insert into public.${table} (${columns}) values\n${rows.map((row) => `  (${row.join(', ')})`).join(',\n')}\non conflict (id) do nothing;\n`;
+  rows.length === 0 ? '' : `insert into public.${table} (${columns}) values\n${rows.map((row) => `  (${row.join(', ')})`).join(',\n')}\non conflict (id) do nothing;\n`;
 
 await writeFile(
   new URL(`supabase/seeds/${name}.sql`, root),
