@@ -4,12 +4,12 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { Button } from '@/components/Button';
 import { IconButton } from '@/components/IconButton';
-import { getRecipe, recipeTypes, summary, typeLabels } from '@/recipes';
+import { recipeTypes, summary, typeLabels } from '@/recipes';
 import { useStore } from '@/store';
 import { colors, radius, space, text } from '@/theme';
 
 export default function TodayScreen() {
-  const { menu, changeDish, changeMenu } = useStore();
+  const { menu, getRecipe, changeDish, changeMenu } = useStore();
 
   return (
     <SafeAreaView edges={['top']} style={styles.screen}>
@@ -27,7 +27,7 @@ export default function TodayScreen() {
                 onPress={() => router.push(`/recipe/${recipe.id}`)}
                 style={({ pressed }) => [styles.dish, pressed && styles.pressed]}>
                 <Text style={text.small}>{typeLabels[type]}</Text>
-                <Text style={text.heading}>{recipe.title}</Text>
+                <Text style={text.heading}>{recipe.title.az}</Text>
                 <Text style={text.small}>{summary(recipe)}</Text>
               </Pressable>
               <IconButton

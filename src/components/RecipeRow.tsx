@@ -14,7 +14,7 @@ export function RecipeRow({ recipe, detail, action }: Props) {
         accessibilityRole="button"
         onPress={() => router.push(`/recipe/${recipe.id}`)}
         style={({ pressed }) => [styles.main, pressed && styles.pressed]}>
-        <Text style={styles.title}>{recipe.title}</Text>
+        <Text style={styles.title}>{recipe.title.az}</Text>
         <Text style={text.small}>{detail}</Text>
       </Pressable>
       {action}

@@ -1,18 +1,23 @@
-import data from './data/recipes.json';
-
 export type RecipeType = 'main' | 'soup' | 'salad';
+
+/** Text in every available language. Azerbaijani is always there. */
+type Localized<T = string> = { az: T; en?: T; ru?: T };
+
+export type Ingredient = { id: string; name: Localized; staple: boolean };
 
 export type Recipe = {
   id: number;
-  title: string;
   type: RecipeType;
+  cuisine: string | null;
   minutes: number;
   servings: string;
-  ingredients: { name: string; amount: string }[];
-  steps: string[];
+  title: Localized;
+  /** "any" holds ingredient ids, each of which is enough on its own. */
+  ingredients: { any: string[]; name: Localized; amount: Localized }[];
+  steps: Localized<string[]>;
 };
 
-export const recipes = data as Recipe[];
+export type Catalog = { ingredients: Ingredient[]; recipes: Recipe[] };
 
 export const recipeTypes: RecipeType[] = ['main', 'soup', 'salad'];
 
@@ -22,11 +27,8 @@ export const typeLabels: Record<RecipeType, string> = {
   salad: 'Salat',
 };
 
-const byId = new Map(recipes.map((recipe) => [recipe.id, recipe]));
-
-export const getRecipe = (id: number) => byId.get(id);
-
-export const summary = (recipe: Recipe) => `${recipe.minutes} dəq · ${recipe.servings}`;
+export const summary = (recipe: Recipe) =>
+  `${recipe.minutes} dəq · ${recipe.servings} nəfərlik`;
 
 const plainLetters: Record<string, string> = {
   ə: 'e', ı: 'i', ö: 'o', ü: 'u', ğ: 'g', ş: 's', ç: 'c',
@@ -40,65 +42,43 @@ export const normalize = (value: string) =>
     .toLowerCase()
     .replace(/[əıöüğşç]/g, (letter) => plainLetters[letter]);
 
-export function searchRecipes(query: string, type?: RecipeType) {
+export function searchRecipes(recipes: Recipe[], query: string, type?: RecipeType) {
   const needle = normalize(query);
   return recipes.filter(
-    (recipe) => (!type || recipe.type === type) && normalize(recipe.title).includes(needle),
+    (recipe) => (!type || recipe.type === type) && normalize(recipe.title.az).includes(needle),
   );
 }
 
 /** Picks a random recipe, avoiding the given ids unless nothing else is left. */
-export function pickRandom(type: RecipeType, avoid: number[] = []) {
+export function pickRandom(recipes: Recipe[], type: RecipeType, avoid: number[] = []) {
   const all = recipes.filter((recipe) => recipe.type === type);
   const fresh = all.filter((recipe) => !avoid.includes(recipe.id));
   const pool = fresh.length > 0 ? fresh : all;
   return pool[Math.floor(Math.random() * pool.length)];
 }
 
-// Assumed to be in every kitchen.
-const staples = ['duz', 'istiot', 'su'];
-
-/**
- * "a, b" needs both; "a və ya b" needs either one. Notes in brackets are ignored.
- * Returns one list of alternatives per required item.
- */
-const parseIngredient = (name: string) =>
-  name
-    .replace(/\s*\([^)]*\)/g, '')
-    .split(', ')
-    .map((item) => item.split(' və ya '));
-
-/** Every ingredient the user can choose from, without staples. */
-export const allIngredients = [
-  ...new Set(
-    recipes.flatMap((recipe) =>
-      recipe.ingredients.flatMap(({ name }) => parseIngredient(name).flat()),
-    ),
-  ),
-]
-  .filter((name) => !staples.includes(name))
-  .sort((a, b) => (normalize(a) < normalize(b) ? -1 : 1));
-
-export type PantryMatch = { recipe: Recipe; missing: string[] };
+/** Ingredients the user can choose from: used in a recipe and not a staple, by name. */
+export function pantryChoices({ ingredients, recipes }: Catalog) {
+  const used = new Set(recipes.flatMap((r) => r.ingredients.flatMap((item) => item.any)));
+  return ingredients
+    .filter((ingredient) => used.has(ingredient.id) && !ingredient.staple)
+    .sort((a, b) => (normalize(a.name.az) < normalize(b.name.az) ? -1 : 1));
+}
 
 /** Recipes that use at least one pantry item, fewest missing ingredients first. */
-export function matchPantry(list: Recipe[], pantry: string[]): PantryMatch[] {
-  const owned = new Set(pantry);
+export function matchPantry(recipes: Recipe[], pantry: string[], ingredients: Ingredient[]) {
+  const staples = ingredients.filter((item) => item.staple).map((item) => item.id);
   const available = new Set([...pantry, ...staples]);
 
-  return list
+  return recipes
     .filter((recipe) =>
-      recipe.ingredients.some(({ name }) =>
-        parseIngredient(name).flat().some((item) => owned.has(item)),
-      ),
+      recipe.ingredients.some((item) => item.any.some((id) => pantry.includes(id))),
     )
     .map((recipe) => ({
       recipe,
-      missing: recipe.ingredients.flatMap(({ name }) =>
-        parseIngredient(name)
-          .filter((options) => !options.some((item) => available.has(item)))
-          .map((options) => options.join(' və ya ')),
-      ),
+      missing: recipe.ingredients
+        .filter((item) => !item.any.some((id) => available.has(id)))
+        .map((item) => item.name.az),
     }))
     .sort((a, b) => a.missing.length - b.missing.length);
 }

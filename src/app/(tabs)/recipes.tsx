@@ -19,20 +19,20 @@ const filters: { label: string; type?: RecipeType }[] = [
 ];
 
 export default function RecipesScreen() {
-  const { pantry } = useStore();
+  const { catalog, pantry } = useStore();
   const [query, setQuery] = useState('');
   const [type, setType] = useState<RecipeType>();
 
   const rows = useMemo(() => {
-    const found = searchRecipes(query, type);
+    const found = searchRecipes(catalog.recipes, query, type);
     if (pantry.length === 0) {
       return found.map((recipe) => ({ recipe, detail: summary(recipe) }));
     }
-    return matchPantry(found, pantry).map(({ recipe, missing }) => ({
+    return matchPantry(found, pantry, catalog.ingredients).map(({ recipe, missing }) => ({
       recipe,
       detail: missing.length === 0 ? 'Hamısı var' : `Çatmır: ${missing.join(', ')}`,
     }));
-  }, [query, type, pantry]);
+  }, [catalog, query, type, pantry]);
 
   return (
     <SafeAreaView edges={['top']} style={styles.screen}>

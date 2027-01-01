@@ -2,8 +2,9 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { createContext, type ReactNode, useContext, useEffect, useState } from 'react';
 import { AppState } from 'react-native';
 
+import { loadCatalog, refreshCatalog } from './catalog';
 import { dayKey, daysAgo } from './dates';
-import { getRecipe, pickRandom, type RecipeType } from './recipes';
+import { type Catalog, pickRandom, type Recipe, type RecipeType } from './recipes';
 
 const STORAGE_KEY = 'menugram';
 const REPEAT_AFTER_DAYS = 7;
@@ -16,59 +17,66 @@ type State = {
   menuDay: string;
   /** Newest first, at most one entry per recipe per day. */
   history: HistoryEntry[];
+  /** Ingredient ids. */
   pantry: string[];
 };
 
-function pick(type: RecipeType, history: HistoryEntry[], current?: number) {
+function pick(recipes: Recipe[], type: RecipeType, history: HistoryEntry[], current?: number) {
   const since = daysAgo(REPEAT_AFTER_DAYS);
   const avoid = history.filter((entry) => entry.day > since).map((entry) => entry.recipeId);
   if (current) avoid.push(current);
-  return pickRandom(type, avoid).id;
+  return pickRandom(recipes, type, avoid).id;
 }
 
-const newMenu = (history: HistoryEntry[], current?: Menu): Menu => ({
-  main: pick('main', history, current?.main),
-  soup: pick('soup', history, current?.soup),
-  salad: pick('salad', history, current?.salad),
+const newMenu = (recipes: Recipe[], history: HistoryEntry[], current?: Menu): Menu => ({
+  main: pick(recipes, 'main', history, current?.main),
+  soup: pick(recipes, 'soup', history, current?.soup),
+  salad: pick(recipes, 'salad', history, current?.salad),
 });
 
 /** Starts a new menu when the calendar day has changed. */
-const forToday = (state: State): State =>
+const forToday = (recipes: Recipe[], state: State): State =>
   state.menuDay === dayKey()
     ? state
-    : { ...state, menu: newMenu(state.history, state.menu), menuDay: dayKey() };
+    : { ...state, menu: newMenu(recipes, state.history, state.menu), menuDay: dayKey() };
 
-function restore(saved: string | null): State {
+function restore({ ingredients, recipes }: Catalog, saved: string | null): State {
   let parsed: Partial<State> = {};
   try {
     parsed = JSON.parse(saved ?? '{}') ?? {};
   } catch {
     // Unreadable data: start fresh.
   }
-  const history = (parsed.history ?? []).filter((entry) => getRecipe(entry.recipeId));
-  const { menu } = parsed;
-  const menuIsValid =
-    menu && getRecipe(menu.main) && getRecipe(menu.soup) && getRecipe(menu.salad);
+  const { menu, history = [], pantry = [] } = parsed;
+  const exists = (id: number) => recipes.some((recipe) => recipe.id === id);
+  const menuIsValid = menu && exists(menu.main) && exists(menu.soup) && exists(menu.salad);
 
-  return forToday({
-    menu: menuIsValid ? menu : newMenu(history),
+  return forToday(recipes, {
+    menu: menuIsValid ? menu : newMenu(recipes, history),
     menuDay: (menuIsValid && parsed.menuDay) || dayKey(),
     history,
-    pantry: parsed.pantry ?? [],
+    pantry: pantry.filter((id) => ingredients.some((ingredient) => ingredient.id === id)),
   });
 }
 
-function useStoreValue(state: State, setState: (update: (state: State) => State) => void) {
+function storeValue(
+  catalog: Catalog,
+  state: State,
+  setState: (update: (state: State) => State) => void,
+) {
+  const { recipes } = catalog;
   return {
     ...state,
+    catalog,
+    getRecipe: (id: number) => recipes.find((recipe) => recipe.id === id),
     isCookedToday: (recipeId: number) =>
       state.history.some((entry) => entry.recipeId === recipeId && entry.day === dayKey()),
     changeDish: (type: RecipeType) =>
       setState((s) => ({
         ...s,
-        menu: { ...s.menu, [type]: pick(type, s.history, s.menu[type]) },
+        menu: { ...s.menu, [type]: pick(recipes, type, s.history, s.menu[type]) },
       })),
-    changeMenu: () => setState((s) => ({ ...s, menu: newMenu(s.history, s.menu) })),
+    changeMenu: () => setState((s) => ({ ...s, menu: newMenu(recipes, s.history, s.menu) })),
     addToHistory: (recipeId: number) =>
       setState((s) => ({ ...s, history: [{ recipeId, day: dayKey() }, ...s.history] })),
     removeFromHistory: (recipeId: number, day: string) =>
@@ -76,48 +84,51 @@ function useStoreValue(state: State, setState: (update: (state: State) => State)
         ...s,
         history: s.history.filter((e) => e.recipeId !== recipeId || e.day !== day),
       })),
-    togglePantry: (name: string) =>
+    togglePantry: (id: string) =>
       setState((s) => ({
         ...s,
-        pantry: s.pantry.includes(name)
-          ? s.pantry.filter((item) => item !== name)
-          : [...s.pantry, name],
+        pantry: s.pantry.includes(id)
+          ? s.pantry.filter((item) => item !== id)
+          : [...s.pantry, id],
       })),
     clearPantry: () => setState((s) => ({ ...s, pantry: [] })),
   };
 }
 
-const StoreContext = createContext<ReturnType<typeof useStoreValue> | null>(null);
+const StoreContext = createContext<ReturnType<typeof storeValue> | null>(null);
 
 export function StoreProvider({ children }: { children: ReactNode }) {
+  const [catalog, setCatalog] = useState<Catalog | null>(null);
   const [state, setState] = useState<State | null>(null);
 
   useEffect(() => {
-    AsyncStorage.getItem(STORAGE_KEY)
-      .catch(() => null)
-      .then((saved) => setState(restore(saved)));
+    async function load() {
+      const loaded = await loadCatalog();
+      const saved = await AsyncStorage.getItem(STORAGE_KEY).catch(() => null);
+      setCatalog(loaded);
+      setState(restore(loaded, saved));
+      refreshCatalog();
+    }
+    load();
+  }, []);
 
+  useEffect(() => {
+    if (!catalog) return;
     const subscription = AppState.addEventListener('change', (status) => {
-      if (status === 'active') setState((s) => s && forToday(s));
+      if (status === 'active') setState((s) => s && forToday(catalog.recipes, s));
     });
     return () => subscription.remove();
-  }, []);
+  }, [catalog]);
 
   useEffect(() => {
     if (state) AsyncStorage.setItem(STORAGE_KEY, JSON.stringify(state)).catch(console.warn);
   }, [state]);
 
-  const value = useStoreValue(state ?? emptyState, (update) => setState((s) => s && update(s)));
+  if (!catalog || !state) return null;
 
-  return state && <StoreContext.Provider value={value}>{children}</StoreContext.Provider>;
+  const value = storeValue(catalog, state, (update) => setState((s) => s && update(s)));
+  return <StoreContext.Provider value={value}>{children}</StoreContext.Provider>;
 }
-
-const emptyState: State = {
-  menu: { main: 0, soup: 0, salad: 0 },
-  menuDay: '',
-  history: [],
-  pantry: [],
-};
 
 export function useStore() {
   const store = useContext(StoreContext);

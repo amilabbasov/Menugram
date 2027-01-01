@@ -4,12 +4,12 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { IconButton } from '@/components/IconButton';
 import { RecipeRow } from '@/components/RecipeRow';
 import { dayLabel } from '@/dates';
-import { getRecipe, type Recipe, typeLabels } from '@/recipes';
+import { type Recipe, typeLabels } from '@/recipes';
 import { useStore } from '@/store';
 import { colors, space, text } from '@/theme';
 
 export default function HistoryScreen() {
-  const { history, removeFromHistory } = useStore();
+  const { history, getRecipe, removeFromHistory } = useStore();
 
   const sections: { day: string; data: Recipe[] }[] = [];
   for (const { recipeId, day } of history) {
@@ -47,7 +47,7 @@ export default function HistoryScreen() {
             action={
               <IconButton
                 icon="trash-outline"
-                label={`Tarixçədən sil: ${item.title}`}
+                label={`Tarixçədən sil: ${item.title.az}`}
                 onPress={() => removeFromHistory(item.id, section.day)}
               />
             }

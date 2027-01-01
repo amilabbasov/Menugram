@@ -1,6 +1,6 @@
 # Menugram
 
-"Bu gün nə bişirək?" sualına cavab verən sadə mobil app. Tam oflayn işləyir: server və hesab yoxdur.
+"Bu gün nə bişirək?" sualına cavab verən sadə mobil app. Oflayn işləyir, hesab tələb etmir. Reseptlər app-in içindədir və internet olanda Supabase-dən gündə bir dəfə yenilənir.
 
 - **Bu gün**: əsas yemək, şorba və salat təklifi
 - **Reseptlər**: axtarış, kateqoriyalar və evdə olan ərzaqlara görə seçim
@@ -15,6 +15,23 @@ npm start
 
 Sonra iOS simulyatoru üçün `i`, Android emulyatoru üçün `a` bas və ya QR kodu Expo Go ilə oxut.
 
+## Supabase
+
+Supabase olmadan da app içindəki reseptlərlə işləyir. Qoşmaq üçün:
+
+1. [supabase.com](https://supabase.com/dashboard)-da layihə yarat.
+2. Bazanı qur:
+
+   ```sh
+   npx supabase login
+   npx supabase link
+   npx supabase db push --remote --include-seed
+   ```
+
+3. `.env.example` faylını `.env.local` adı ilə kopyala, ünvanı və publishable açarı yaz.
+
+Reseptlər Supabase panelində redaktə olunur. Yeni resept `published` işarələnəndə app-də görünür, yeniliklər isə app-in növbəti açılışında tətbiq olunur. Mağazaya yeni versiya göndərməzdən əvvəl `npm run pull-catalog` ilə app-in içindəki nüsxəni yenilə.
+
 ## Yoxlamaq
 
 ```sh
@@ -27,6 +44,8 @@ npm test
 
 - `src/app/`: ekranlar (Expo Router)
 - `src/components/`: təkrar istifadə olunan hissələr
-- `src/data/recipes.json`: 207 resept. `id`-ləri dəyişmə, tarixçə onlara bağlıdır
+- `src/data/catalog.json`: app-lə gələn reseptlər və ərzaqlar. `id`-ləri dəyişmə, tarixçə onlara bağlıdır
+- `src/catalog.ts`: reseptlərin yüklənməsi və yenilənməsi
+- `supabase/`: baza sxemi və başlanğıc data
 - `src/recipes.ts`: axtarış, təsadüfi seçim, ərzaq uyğunluğu
 - `src/store.tsx`: telefonda saxlanan məlumat (AsyncStorage)

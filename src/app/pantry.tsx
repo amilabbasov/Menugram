@@ -6,19 +6,22 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { Button } from '@/components/Button';
 import { SearchInput } from '@/components/SearchInput';
-import { allIngredients, normalize } from '@/recipes';
+import { normalize, pantryChoices } from '@/recipes';
 import { useStore } from '@/store';
 import { colors, space, text } from '@/theme';
 
 export default function PantryScreen() {
-  const { pantry, togglePantry, clearPantry } = useStore();
+  const { catalog, pantry, togglePantry, clearPantry } = useStore();
   const [query, setQuery] = useState('');
   // Selected items come first. The order is fixed on open so rows don't jump when tapped.
-  const [ordered] = useState(() => [
-    ...allIngredients.filter((name) => pantry.includes(name)),
-    ...allIngredients.filter((name) => !pantry.includes(name)),
-  ]);
-  const visible = ordered.filter((name) => normalize(name).includes(normalize(query)));
+  const [ordered] = useState(() => {
+    const choices = pantryChoices(catalog);
+    return [
+      ...choices.filter(({ id }) => pantry.includes(id)),
+      ...choices.filter(({ id }) => !pantry.includes(id)),
+    ];
+  });
+  const visible = ordered.filter(({ name }) => normalize(name.az).includes(normalize(query)));
 
   return (
     <SafeAreaView edges={['bottom']} style={styles.screen}>
@@ -29,20 +32,20 @@ export default function PantryScreen() {
       <FlatList
         data={visible}
         extraData={pantry}
-        keyExtractor={(name) => name}
+        keyExtractor={({ id }) => id}
         contentContainerStyle={styles.list}
         keyboardDismissMode="on-drag"
         keyboardShouldPersistTaps="handled"
         ListEmptyComponent={<Text style={styles.empty}>Belə ərzaq tapılmadı.</Text>}
         renderItem={({ item }) => {
-          const checked = pantry.includes(item);
+          const checked = pantry.includes(item.id);
           return (
             <Pressable
               accessibilityRole="checkbox"
               accessibilityState={{ checked }}
-              onPress={() => togglePantry(item)}
+              onPress={() => togglePantry(item.id)}
               style={styles.row}>
-              <Text style={styles.name}>{item}</Text>
+              <Text style={styles.name}>{item.name.az}</Text>
               <Ionicons
                 name={checked ? 'checkmark-circle' : 'ellipse-outline'}
                 size={24}

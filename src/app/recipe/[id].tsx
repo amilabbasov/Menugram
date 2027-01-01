@@ -4,13 +4,13 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { Button } from '@/components/Button';
 import { dayKey } from '@/dates';
-import { getRecipe, summary, typeLabels } from '@/recipes';
+import { summary, typeLabels } from '@/recipes';
 import { useStore } from '@/store';
 import { colors, space, text } from '@/theme';
 
 export default function RecipeScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
-  const { isCookedToday, addToHistory, removeFromHistory } = useStore();
+  const { getRecipe, isCookedToday, addToHistory, removeFromHistory } = useStore();
   const recipe = getRecipe(Number(id));
 
   if (!recipe) return <Text style={styles.notFound}>Resept tapılmadı.</Text>;
@@ -21,7 +21,7 @@ export default function RecipeScreen() {
     <SafeAreaView edges={['bottom']} style={styles.screen}>
       <ScrollView contentContainerStyle={styles.content}>
         <Text accessibilityRole="header" style={text.title}>
-          {recipe.title}
+          {recipe.title.az}
         </Text>
         <Text style={styles.summary}>
           {typeLabels[recipe.type]} · {summary(recipe)}
@@ -30,17 +30,17 @@ export default function RecipeScreen() {
         <Text accessibilityRole="header" style={styles.heading}>
           Ərzaqlar
         </Text>
-        {recipe.ingredients.map(({ name, amount }) => (
-          <View key={name} style={styles.ingredient}>
-            <Text style={styles.name}>{name}</Text>
-            <Text style={styles.amount}>{amount}</Text>
+        {recipe.ingredients.map(({ name, amount }, index) => (
+          <View key={index} style={styles.ingredient}>
+            <Text style={styles.name}>{name.az}</Text>
+            <Text style={styles.amount}>{amount.az}</Text>
           </View>
         ))}
 
         <Text accessibilityRole="header" style={styles.heading}>
           Hazırlanması
         </Text>
-        {recipe.steps.map((step, index) => (
+        {recipe.steps.az.map((step, index) => (
           <View key={index} style={styles.step}>
             <Text style={styles.number}>{index + 1}</Text>
             <Text style={styles.stepText}>{step}</Text>
