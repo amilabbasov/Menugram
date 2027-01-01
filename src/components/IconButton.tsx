@@ -1,8 +1,10 @@
 import Ionicons from '@expo/vector-icons/Ionicons';
 import type { ComponentProps } from 'react';
-import { Pressable, StyleSheet } from 'react-native';
+import { StyleSheet } from 'react-native';
 
 import { colors } from '@/theme';
+
+import { Touchable } from './Touchable';
 
 type Props = {
   icon: ComponentProps<typeof Ionicons>['name'];
@@ -12,17 +14,12 @@ type Props = {
 
 export function IconButton({ icon, label, onPress }: Props) {
   return (
-    <Pressable
-      accessibilityLabel={label}
-      accessibilityRole="button"
-      onPress={onPress}
-      style={({ pressed }) => [styles.button, pressed && styles.pressed]}>
-      <Ionicons name={icon} size={22} color={colors.muted} />
-    </Pressable>
+    <Touchable accessibilityLabel={label} onPress={onPress} pressedScale={0.85} style={styles.button}>
+      <Ionicons name={icon} size={20} color={colors.muted} />
+    </Touchable>
   );
 }
 
 const styles = StyleSheet.create({
   button: { width: 48, height: 48, alignItems: 'center', justifyContent: 'center' },
-  pressed: { opacity: 0.4 },
 });

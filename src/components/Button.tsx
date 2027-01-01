@@ -1,35 +1,36 @@
-import { Pressable, StyleSheet, Text } from 'react-native';
+import { StyleSheet, Text } from 'react-native';
 
 import { colors, radius, space, text } from '@/theme';
 
-type Props = { label: string; onPress: () => void; secondary?: boolean };
+import { Touchable } from './Touchable';
 
-export function Button({ label, onPress, secondary }: Props) {
+type Props = {
+  label: string;
+  onPress: () => void;
+  secondary?: boolean;
+  /** Replaces the accent color. */
+  color?: { background: string; text: string };
+};
+
+export function Button({ label, onPress, secondary, color }: Props) {
+  const tint = secondary
+    ? { background: colors.fill, text: colors.text }
+    : (color ?? { background: colors.accent, text: colors.onAccent });
+
   return (
-    <Pressable
-      accessibilityRole="button"
-      onPress={onPress}
-      style={({ pressed }) => [
-        styles.button,
-        secondary && styles.secondary,
-        pressed && styles.pressed,
-      ]}>
-      <Text style={[styles.label, secondary && styles.secondaryLabel]}>{label}</Text>
-    </Pressable>
+    <Touchable onPress={onPress} style={[styles.button, { backgroundColor: tint.background }]}>
+      <Text style={[styles.label, { color: tint.text }]}>{label}</Text>
+    </Touchable>
   );
 }
 
 const styles = StyleSheet.create({
   button: {
-    minHeight: 52,
-    paddingHorizontal: space.m,
+    minHeight: 54,
+    paddingHorizontal: space.l,
     alignItems: 'center',
     justifyContent: 'center',
-    borderRadius: radius,
-    backgroundColor: colors.accent,
+    borderRadius: radius.full,
   },
-  secondary: { backgroundColor: colors.fill },
-  pressed: { opacity: 0.6 },
-  label: { ...text.body, fontWeight: '600', color: colors.onAccent },
-  secondaryLabel: { color: colors.text },
+  label: { ...text.body, fontWeight: '600' },
 });

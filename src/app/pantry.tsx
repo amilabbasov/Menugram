@@ -44,11 +44,11 @@ export default function PantryScreen() {
               accessibilityRole="checkbox"
               accessibilityState={{ checked }}
               onPress={() => togglePantry(item.id)}
-              style={styles.row}>
+              style={({ pressed }) => [styles.row, pressed && styles.pressed]}>
               <Text style={styles.name}>{item.name.az}</Text>
               <Ionicons
                 name={checked ? 'checkmark-circle' : 'ellipse-outline'}
-                size={24}
+                size={26}
                 color={checked ? colors.accent : colors.muted}
               />
             </Pressable>
@@ -79,6 +79,7 @@ const styles = StyleSheet.create({
     borderBottomWidth: StyleSheet.hairlineWidth,
     borderColor: colors.line,
   },
+  pressed: { opacity: 0.5 },
   name: { ...text.body, flex: 1 },
   footer: { flexDirection: 'row', gap: space.s, padding: space.m, paddingBottom: space.s },
   done: { flex: 1 },

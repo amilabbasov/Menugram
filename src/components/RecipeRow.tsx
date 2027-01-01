@@ -1,35 +1,46 @@
 import { router } from 'expo-router';
 import type { ReactNode } from 'react';
-import { Pressable, StyleSheet, Text, View } from 'react-native';
+import { StyleSheet, Text, View } from 'react-native';
 
 import type { Recipe } from '@/recipes';
-import { colors, space, text } from '@/theme';
+import { radius, space, text, typeColors } from '@/theme';
+
+import { Touchable } from './Touchable';
+import { TypeIcon } from './TypeIcon';
 
 type Props = { recipe: Recipe; detail: string; action?: ReactNode };
 
 export function RecipeRow({ recipe, detail, action }: Props) {
+  const color = typeColors[recipe.type];
   return (
     <View style={styles.row}>
-      <Pressable
-        accessibilityRole="button"
+      <Touchable
         onPress={() => router.push(`/recipe/${recipe.id}`)}
-        style={({ pressed }) => [styles.main, pressed && styles.pressed]}>
-        <Text style={styles.title}>{recipe.title.az}</Text>
-        <Text style={text.small}>{detail}</Text>
-      </Pressable>
+        pressedScale={0.98}
+        style={styles.main}>
+        <View style={[styles.icon, { backgroundColor: color.soft }]}>
+          <TypeIcon type={recipe.type} size={24} color={color.strong} />
+        </View>
+        <View style={styles.texts}>
+          <Text style={styles.title}>{recipe.title.az}</Text>
+          <Text style={text.small}>{detail}</Text>
+        </View>
+      </Touchable>
       {action}
     </View>
   );
 }
 
 const styles = StyleSheet.create({
-  row: {
-    flexDirection: 'row',
+  row: { flexDirection: 'row', alignItems: 'center' },
+  main: { flex: 1, flexDirection: 'row', alignItems: 'center', gap: 14, paddingVertical: 10 },
+  icon: {
+    width: 52,
+    height: 52,
     alignItems: 'center',
-    borderBottomWidth: StyleSheet.hairlineWidth,
-    borderColor: colors.line,
+    justifyContent: 'center',
+    borderRadius: radius.m,
   },
-  main: { flex: 1, paddingVertical: 14, gap: 2 },
-  pressed: { opacity: 0.5 },
-  title: { ...text.body, fontWeight: '500', marginRight: space.s },
+  texts: { flex: 1, gap: 1 },
+  title: { ...text.body, fontWeight: '600', marginRight: space.s },
 });

@@ -1,32 +1,27 @@
-import Ionicons from '@expo/vector-icons/Ionicons';
-import { Tabs } from 'expo-router';
-import type { ComponentProps } from 'react';
-import type { ColorValue } from 'react-native';
+import { NativeTabs } from 'expo-router/native-tabs';
 
 import { colors } from '@/theme';
 
-type IconName = ComponentProps<typeof Ionicons>['name'];
-
-const tab = (title: string, icon: IconName) => ({
-  title,
-  tabBarIcon: ({ color, size }: { color: ColorValue; size: number }) => (
-    <Ionicons name={icon} color={color as string} size={size} />
-  ),
-});
-
 export default function TabsLayout() {
   return (
-    <Tabs
-      screenOptions={{
-        headerShown: false,
-        sceneStyle: { backgroundColor: colors.background },
-        tabBarActiveTintColor: colors.accent,
-        tabBarInactiveTintColor: colors.muted,
-        tabBarStyle: { backgroundColor: colors.background, borderTopColor: colors.line },
-      }}>
-      <Tabs.Screen name="index" options={tab('Bu gün', 'restaurant-outline')} />
-      <Tabs.Screen name="recipes" options={tab('Reseptlər', 'book-outline')} />
-      <Tabs.Screen name="history" options={tab('Tarixçə', 'time-outline')} />
-    </Tabs>
+    <NativeTabs
+      backgroundColor={colors.background}
+      disableTransparentOnScrollEdge
+      indicatorColor={colors.fill}
+      minimizeBehavior="onScrollDown"
+      tintColor={colors.accent}>
+      <NativeTabs.Trigger name="index" contentStyle={{ backgroundColor: colors.background }}>
+        <NativeTabs.Trigger.Label>Bu gün</NativeTabs.Trigger.Label>
+        <NativeTabs.Trigger.Icon sf="fork.knife" md="restaurant" />
+      </NativeTabs.Trigger>
+      <NativeTabs.Trigger name="recipes" contentStyle={{ backgroundColor: colors.background }}>
+        <NativeTabs.Trigger.Label>Reseptlər</NativeTabs.Trigger.Label>
+        <NativeTabs.Trigger.Icon sf={{ default: 'book', selected: 'book.fill' }} md="menu_book" />
+      </NativeTabs.Trigger>
+      <NativeTabs.Trigger name="history" contentStyle={{ backgroundColor: colors.background }}>
+        <NativeTabs.Trigger.Label>Tarixçə</NativeTabs.Trigger.Label>
+        <NativeTabs.Trigger.Icon sf={{ default: 'clock', selected: 'clock.fill' }} md="history" />
+      </NativeTabs.Trigger>
+    </NativeTabs>
   );
 }
